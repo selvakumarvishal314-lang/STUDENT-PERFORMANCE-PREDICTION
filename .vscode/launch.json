@@ -1,0 +1,58 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Web Dashboard (Flask)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/app.py",
+      "console": "integratedTerminal",
+      "env": {
+        "FLASK_DEBUG": "1"
+      }
+    },
+    {
+      "name": "Train ML Models",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.train",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Generate Dataset",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.generate_dataset",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Predict Sample Student (CLI)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "src.predict",
+      "args": [
+        "--attendance", "88",
+        "--study-hours", "18",
+        "--previous-gpa", "3.4",
+        "--midterm-score", "81",
+        "--assignment-rate", "92",
+        "--sleep-hours", "7.5",
+        "--extracurricular-hours", "4",
+        "--absences", "3",
+        "--parental-education", "Bachelors",
+        "--internet-access", "Yes",
+        "--tutoring", "Yes",
+        "--school-type", "Public"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run Pytest Suite",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["-v"],
+      "console": "integratedTerminal"
+    }
+  ]
+}

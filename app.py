@@ -1,0 +1,182 @@
+"""Flask web dashboard and REST API for Student Academic Performance Prediction."""
+
+import io
+import json
+import os
+from pathlib import Path
+
+import pandas as pd
+from flask import Flask, jsonify, render_template, request, send_file, send_from_directory
+
+from src.config import ALL_FEATURES, CATEGORICAL_OPTIONS, DATA_PATH, FIGURES_DIR, METRICS_PATH
+from src.predict import load_models, predict_dataframe, predict_single
+
+app = Flask(__name__)
+app.config["MAX_CONTENT_LENGTH"] = 5 * 1024 * 1024  # 5 MB CSV upload limit
+
+
+def _ensure_artifacts_hint() -> bool:
+    try:
+        load_models()
+        return True
+    except FileNotFoundError:
+        return False
+
+
+@app.route("/")
+def index():
+    return render_template(
+        "index.html",
+        models_ready=_ensure_artifacts_hint(),
+        categorical_options=CATEGORICAL_OPTIONS,
+    )
+
+
+@app.route("/api/health")
+def health():
+    return jsonify(
+        {
+            "status": "ok",
+            "models_ready": _ensure_artifacts_hint(),
+            "dataset_ready": DATA_PATH.exists(),
+        }
+    )
+
+
+@app.route("/api/metrics")
+def get_metrics():
+    if not METRICS_PATH.exists():
+        return (
+            jsonify({"error": "Metrics not found. Run 'python -m src.train' first."}),
+            404,
+        )
+    data = json.loads(METRICS_PATH.read_text(encoding="utf-8"))
+    return jsonify(data)
+
+
+@app.route("/api/predict", methods=["POST"])
+def api_predict():
+    payload = request.get_json(silent=True)
+    if not isinstance(payload, dict):
+        return jsonify({"error": "Request body must be a JSON object."}), 400
+    try:
+        result = predict_single(payload)
+    except FileNotFoundError as exc:
+        return jsonify({"error": str(exc)}), 503
+    except ValueError as exc:
+        return jsonify({"error": str(exc)}), 400
+    return jsonify(result)
+
+
+@app.route("/api/predict-batch", methods=["POST"])
+def api_predict_batch():
+    if "file" not in request.files:
+        return jsonify({"error": "Please upload a CSV file using the 'file' field."}), 400
+    upload = request.files["file"]
+    if not upload.filename or not upload.filename.lower().endswith(".csv"):
+        return jsonify({"error": "Only .csv files are supported."}), 400
+
+    try:
+        raw_bytes = upload.read()
+        df = pd.read_csv(io.BytesIO(raw_bytes))
+    except Exception as exc:
+        return jsonify({"error": f"Unable to parse CSV file: {exc}"}), 400
+
+    if df.empty:
+        return jsonify({"error": "Uploaded CSV file contains no rows."}), 400
+    if len(df) > 2000:
+        return jsonify({"error": "Please upload at most 2,000 rows per batch."}), 400
+
+    try:
+        pred_df = predict_dataframe(df)
+    except FileNotFoundError as exc:
+        return jsonify({"error": str(exc)}), 503
+    except ValueError as exc:
+        return jsonify({"error": str(exc)}), 400
+
+    summary = {
+        "total_students": int(len(pred_df)),
+        "average_predicted_score": round(float(pred_df["predicted_score"].mean()), 1),
+        "pass_rate": round(float((pred_df["pass_status"] == "Pass").mean() * 100), 1),
+        "at_risk_count": int((pred_df["risk_level"] == "High Risk").sum()),
+        "band_counts": pred_df["predicted_band"].value_counts().to_dict(),
+    }
+
+    csv_buffer = io.StringIO()
+    pred_df.to_csv(csv_buffer, index=False)
+
+    return jsonify(
+        {
+            "summary": summary,
+            "columns": pred_df.columns.tolist(),
+            "rows": pred_df.head(200).fillna("").to_dict(orient="records"),
+            "truncated": len(pred_df) > 200,
+            "csv_content": csv_buffer.getvalue(),
+        }
+    )
+
+
+@app.route("/api/sample-batch-csv")
+def sample_batch_csv():
+    if not DATA_PATH.exists():
+        return jsonify({"error": "Dataset not found. Run 'python -m src.generate_dataset'."}), 404
+    df = pd.read_csv(DATA_PATH)
+    cols = ["student_id"] + ALL_FEATURES
+    sample = df[cols].head(12)
+    buf = io.BytesIO(sample.to_csv(index=False).encode("utf-8"))
+    return send_file(
+        buf,
+        mimetype="text/csv",
+        as_attachment=True,
+        download_name="sample_students_batch.csv",
+    )
+
+
+@app.route("/api/dataset")
+def get_dataset():
+    if not DATA_PATH.exists():
+        return jsonify({"error": "Dataset not found. Run 'python -m src.generate_dataset'."}), 404
+
+    page = max(1, request.args.get("page", 1, type=int))
+    page_size = min(50, max(5, request.args.get("page_size", 12, type=int)))
+    band = request.args.get("band", "").strip()
+    search = request.args.get("search", "").strip().lower()
+
+    df = pd.read_csv(DATA_PATH)
+    if band and band != "All":
+        df = df[df["performance_band"] == band]
+    if search:
+        mask = df["student_id"].astype(str).str.lower().str.contains(search, na=False)
+        df = df[mask]
+
+    total = int(len(df))
+    total_pages = max(1, (total + page_size - 1) // page_size)
+    page = min(page, total_pages)
+    start = (page - 1) * page_size
+    slice_df = df.iloc[start : start + page_size]
+
+    return jsonify(
+        {
+            "total": total,
+            "page": page,
+            "page_size": page_size,
+            "total_pages": total_pages,
+            "columns": df.columns.tolist(),
+            "rows": slice_df.to_dict(orient="records"),
+        }
+    )
+
+
+@app.route("/figures/<path:filename>")
+def serve_figure(filename: str):
+    target = Path(FIGURES_DIR) / filename
+    if not target.exists():
+        return jsonify({"error": "Chart not found."}), 404
+    return send_from_directory(FIGURES_DIR, filename)
+
+
+if __name__ == "__main__":
+    debug_mode = os.environ.get("FLASK_DEBUG", "0") == "1"
+    port = int(os.environ.get("PORT", "5000"))
+    print(f"Starting Student Performance Prediction Dashboard at http://127.0.0.1:{port}")
+    app.run(host="127.0.0.1", port=port, debug=debug_mode)

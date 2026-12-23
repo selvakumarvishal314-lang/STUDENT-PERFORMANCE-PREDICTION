@@ -1,0 +1,1201 @@
+student_id,attendance_rate,study_hours_per_week,previous_gpa,midterm_score,assignment_completion,sleep_hours,extracurricular_hours,absences,parental_education,internet_access,tutoring,school_type,final_score,performance_band
+STU1001,80.6,18.7,2.55,96.9,81.5,7.4,7.8,7,Bachelors,Yes,Yes,Public,77.4,Good
+STU1002,82.0,19.2,2.11,73.3,72.5,7.0,7.5,9,High School,Yes,Yes,Public,63.7,Average
+STU1003,90.9,10.1,3.41,87.7,85.7,8.1,6.9,3,PhD,Yes,Yes,Private,80.4,Good
+STU1004,83.7,23.8,3.33,89.1,97.6,7.8,5.4,7,Bachelors,Yes,No,Public,89.5,Excellent
+STU1005,57.6,4.5,1.55,39.2,52.9,4.0,3.6,16,Bachelors,Yes,No,Public,31.2,At Risk
+STU1006,56.1,10.8,1.9,48.5,51.0,7.7,2.7,18,Bachelors,No,No,Private,35.4,At Risk
+STU1007,85.7,6.2,2.67,89.0,99.1,5.9,9.2,6,Masters,Yes,No,Private,78.2,Good
+STU1008,76.1,18.2,2.37,73.1,68.6,5.5,7.6,6,High School,Yes,No,Public,73.0,Good
+STU1009,60.5,16.5,3.64,74.0,72.1,6.9,3.1,17,Masters,No,Yes,Public,79.9,Good
+STU1010,69.9,9.0,2.48,59.7,68.4,7.6,5.3,11,Masters,Yes,Yes,Public,65.7,Average
+STU1011,81.4,19.9,3.64,82.8,87.9,5.2,4.3,9,Masters,No,No,Private,78.7,Good
+STU1012,100.0,13.1,3.11,76.3,82.3,7.9,1.7,1,High School,No,No,Public,79.5,Good
+STU1013,67.2,10.7,2.82,84.9,78.5,8.0,5.8,11,High School,Yes,No,Public,78.4,Good
+STU1014,78.6,16.0,3.22,81.5,89.4,7.2,3.9,6,Bachelors,Yes,Yes,Public,72.6,Good
+STU1015,96.0,6.8,2.18,62.0,84.7,6.1,2.2,3,Masters,Yes,No,Public,71.3,Good
+STU1016,86.9,13.0,1.9,60.4,45.4,6.0,0.6,4,PhD,No,No,Public,51.0,At Risk
+STU1017,78.4,20.0,2.42,77.1,100.0,8.3,0.4,10,Bachelors,No,No,Private,68.9,Average
+STU1018,68.2,5.5,1.54,45.5,66.5,5.4,4.0,12,High School,Yes,Yes,Public,39.9,At Risk
+STU1019,95.0,18.5,2.91,84.5,93.0,8.3,4.9,4,High School,Yes,No,Public,85.0,Excellent
+STU1020,60.6,11.6,3.29,82.0,63.7,6.9,2.5,16,Bachelors,Yes,No,Private,62.8,Average
+STU1021,63.7,13.6,2.73,69.5,71.3,7.0,7.2,14,High School,Yes,No,Public,60.5,Average
+STU1022,73.7,7.1,2.93,63.7,64.1,5.1,5.0,9,Bachelors,Yes,No,Public,61.0,Average
+STU1023,100.0,14.5,3.67,86.8,100.0,6.9,7.0,0,Masters,No,No,Private,91.6,Excellent
+STU1024,76.8,17.0,3.04,64.3,70.5,7.8,4.6,11,Bachelors,Yes,No,Public,69.4,Average
+STU1025,79.3,10.8,2.3,68.9,81.1,5.6,2.8,8,Bachelors,Yes,No,Private,62.0,Average
+STU1026,89.2,20.5,2.84,78.3,67.8,7.7,5.6,5,High School,Yes,No,Public,80.6,Good
+STU1027,100.0,15.6,3.4,79.1,79.1,7.2,1.3,0,High School,Yes,Yes,Public,90.4,Excellent
+STU1028,79.9,10.5,2.85,90.5,79.4,6.4,6.9,8,Masters,Yes,Yes,Public,85.6,Excellent
+STU1029,85.4,20.4,3.27,88.9,95.2,8.1,2.3,9,Bachelors,No,No,Public,84.7,Good
+STU1030,100.0,17.8,3.29,69.6,63.6,4.6,8.0,2,High School,Yes,Yes,Public,79.1,Good
+STU1031,86.5,25.9,3.84,79.0,87.3,7.5,4.2,5,High School,Yes,Yes,Public,93.9,Excellent
+STU1032,87.8,16.5,2.23,59.2,54.3,9.0,8.5,5,High School,Yes,No,Public,72.3,Good
+STU1033,68.5,7.8,2.15,72.1,61.7,8.8,1.7,11,Bachelors,Yes,No,Public,63.2,Average
+STU1034,76.0,8.8,2.43,74.3,61.3,7.5,3.1,9,Bachelors,Yes,Yes,Private,67.3,Average
+STU1035,85.1,15.0,3.3,90.5,68.3,6.8,6.4,6,Bachelors,No,Yes,Public,77.2,Good
+STU1036,83.0,12.3,3.19,79.3,82.5,6.4,8.8,8,Bachelors,Yes,No,Public,73.2,Good
+STU1037,72.2,11.3,2.8,65.8,56.7,6.8,10.4,12,High School,Yes,No,Public,55.8,Average
+STU1038,77.3,15.2,2.59,60.4,59.0,7.7,5.3,7,Bachelors,Yes,No,Public,65.5,Average
+STU1039,84.0,10.4,2.61,74.1,81.3,6.2,10.9,8,High School,Yes,No,Public,62.0,Average
+STU1040,86.4,9.9,3.75,87.3,88.9,8.0,4.3,5,PhD,Yes,Yes,Public,95.1,Excellent
+STU1041,88.9,9.3,3.71,82.2,87.7,9.6,8.6,2,High School,Yes,No,Public,71.5,Good
+STU1042,91.8,22.9,2.8,92.3,73.7,7.0,2.3,6,Bachelors,Yes,Yes,Public,78.4,Good
+STU1043,67.6,9.6,3.07,65.2,55.7,5.6,6.5,15,High School,No,No,Public,52.7,At Risk
+STU1044,90.6,11.1,2.79,87.0,69.0,5.6,0.0,4,Masters,Yes,Yes,Private,74.2,Good
+STU1045,90.4,12.3,3.28,69.8,78.8,8.0,1.7,5,High School,Yes,Yes,Public,68.7,Average
+STU1046,100.0,7.3,2.99,100.0,89.0,7.0,6.6,1,PhD,Yes,Yes,Public,89.7,Excellent
+STU1047,86.0,23.3,3.19,79.7,96.2,8.1,1.1,8,High School,No,No,Public,74.0,Good
+STU1048,79.8,12.2,2.34,79.5,86.7,6.5,6.5,9,Masters,Yes,Yes,Private,75.6,Good
+STU1049,94.7,22.2,3.16,89.4,77.8,8.1,8.0,0,Bachelors,No,Yes,Public,84.7,Good
+STU1050,89.9,13.5,2.34,68.9,79.0,6.9,3.6,7,High School,Yes,Yes,Public,67.3,Average
+STU1051,79.6,20.7,3.35,84.7,77.8,6.3,2.2,10,High School,No,No,Public,75.0,Good
+STU1052,83.7,17.0,3.73,92.6,82.6,6.6,3.7,5,Bachelors,Yes,No,Public,92.9,Excellent
+STU1053,74.5,10.3,1.77,58.7,83.1,5.7,2.2,8,Masters,Yes,No,Public,63.3,Average
+STU1054,71.8,14.8,2.78,65.5,57.0,9.4,4.9,12,Masters,Yes,No,Public,61.7,Average
+STU1055,74.3,13.7,2.34,67.8,70.7,7.0,5.5,9,High School,Yes,No,Private,65.2,Average
+STU1056,77.4,11.7,2.28,69.2,83.4,7.8,4.3,9,Bachelors,Yes,No,Private,65.9,Average
+STU1057,88.6,10.7,2.97,84.2,60.5,6.5,10.4,6,High School,Yes,Yes,Public,76.5,Good
+STU1058,89.3,28.3,3.66,94.6,87.3,5.9,3.0,3,High School,Yes,No,Public,93.5,Excellent
+STU1059,58.1,5.0,2.98,65.3,63.6,6.8,9.5,14,Bachelors,Yes,No,Public,61.5,Average
+STU1060,73.0,17.4,3.21,85.9,85.9,8.4,2.0,11,Bachelors,Yes,Yes,Public,70.8,Good
+STU1061,56.4,5.5,2.27,39.6,44.4,6.5,5.4,16,High School,Yes,No,Public,34.8,At Risk
+STU1062,67.3,13.3,2.7,68.3,80.4,6.1,8.9,13,Masters,No,Yes,Private,65.7,Average
+STU1063,82.0,11.8,3.22,82.7,86.4,7.3,8.7,4,Masters,Yes,No,Public,80.1,Good
+STU1064,76.3,17.1,3.02,88.0,89.2,7.7,3.9,9,Masters,Yes,No,Public,77.1,Good
+STU1065,81.7,15.4,3.22,77.6,76.8,9.0,6.9,8,High School,No,No,Public,64.0,Average
+STU1066,81.8,9.5,3.25,93.8,87.2,7.5,6.5,8,PhD,Yes,Yes,Private,92.8,Excellent
+STU1067,75.1,11.5,2.37,72.7,65.3,7.8,3.5,8,Bachelors,Yes,No,Public,60.9,Average
+STU1068,90.0,6.0,2.83,69.3,69.8,7.9,7.1,2,Bachelors,Yes,No,Private,60.3,Average
+STU1069,95.3,9.1,3.55,87.0,100.0,5.8,11.0,2,High School,Yes,Yes,Private,90.0,Excellent
+STU1070,80.5,12.8,2.95,79.5,76.9,6.0,6.7,8,Masters,Yes,No,Public,76.1,Good
+STU1071,67.0,9.5,2.69,61.8,52.7,5.9,7.0,13,Bachelors,Yes,No,Public,53.4,At Risk
+STU1072,68.5,10.3,2.73,80.6,67.9,5.6,7.3,11,Masters,Yes,No,Public,61.7,Average
+STU1073,77.1,11.4,2.21,55.5,54.8,8.0,0.7,9,Bachelors,Yes,No,Public,53.0,At Risk
+STU1074,91.5,6.5,3.25,81.7,71.2,7.4,6.6,6,Masters,Yes,Yes,Public,86.2,Excellent
+STU1075,75.0,7.5,2.71,76.4,69.1,7.2,2.0,10,Masters,Yes,Yes,Public,60.9,Average
+STU1076,88.2,25.0,3.24,85.5,80.8,4.1,3.4,2,PhD,Yes,Yes,Public,78.0,Good
+STU1077,60.1,6.4,2.41,59.8,82.9,9.5,11.9,16,High School,No,Yes,Private,45.5,At Risk
+STU1078,85.3,16.5,3.5,83.0,85.4,6.1,4.4,9,High School,Yes,No,Public,79.2,Good
+STU1079,94.2,12.7,3.32,90.8,89.8,9.5,2.9,0,Masters,Yes,No,Public,83.8,Good
+STU1080,76.8,12.0,2.6,65.4,63.8,5.4,8.8,9,Bachelors,Yes,No,Public,62.8,Average
+STU1081,100.0,12.2,3.52,74.9,77.4,6.2,2.3,0,Bachelors,No,No,Public,82.1,Good
+STU1082,68.4,12.5,1.73,69.9,73.8,4.6,3.8,12,Masters,Yes,No,Public,57.6,Average
+STU1083,80.9,12.0,1.95,68.5,67.9,7.5,9.1,8,Bachelors,Yes,Yes,Public,67.6,Average
+STU1084,78.4,9.3,2.92,81.6,71.2,5.8,5.3,10,Masters,Yes,No,Private,73.0,Good
+STU1085,70.9,2.9,2.21,65.8,69.9,5.9,0.4,11,Bachelors,Yes,No,Public,51.7,At Risk
+STU1086,85.1,16.4,3.21,98.3,79.6,5.5,6.9,8,Masters,Yes,No,Private,79.2,Good
+STU1087,79.0,5.4,2.13,70.5,75.3,8.0,4.0,8,High School,Yes,No,Public,55.0,Average
+STU1088,89.7,15.0,2.85,74.9,94.1,7.9,10.0,3,Bachelors,Yes,No,Public,70.0,Good
+STU1089,98.5,27.0,3.82,99.5,81.3,9.2,3.3,0,Masters,Yes,Yes,Private,100.0,Excellent
+STU1090,85.8,21.1,3.38,81.4,94.5,6.3,8.5,2,High School,Yes,No,Public,84.5,Good
+STU1091,95.0,19.2,3.28,82.8,90.6,7.4,10.7,2,Bachelors,Yes,No,Public,77.6,Good
+STU1092,74.8,12.2,2.64,59.6,62.3,5.6,2.6,13,Bachelors,Yes,No,Private,57.0,Average
+STU1093,85.3,2.4,2.48,61.9,62.5,6.7,4.6,6,Bachelors,Yes,No,Public,52.2,At Risk
+STU1094,74.5,6.7,2.06,65.6,68.8,6.5,6.4,11,Bachelors,Yes,No,Public,51.0,At Risk
+STU1095,77.5,11.2,2.01,59.3,51.7,7.6,2.5,8,High School,Yes,No,Public,50.9,At Risk
+STU1096,89.6,2.9,2.35,56.8,61.9,8.3,6.0,4,Masters,Yes,No,Public,51.2,At Risk
+STU1097,69.7,3.9,1.57,40.3,70.3,8.2,4.5,13,High School,No,No,Public,39.0,At Risk
+STU1098,53.8,7.8,2.07,76.4,80.1,6.1,4.4,21,Bachelors,Yes,No,Private,55.7,Average
+STU1099,80.5,10.0,2.66,77.1,85.3,8.2,5.4,10,Bachelors,Yes,Yes,Public,77.8,Good
+STU1100,85.4,3.4,2.01,53.4,64.0,7.0,5.4,7,High School,Yes,No,Public,48.7,At Risk
+STU1101,83.8,11.1,2.66,68.7,53.2,6.7,5.7,6,High School,No,No,Public,58.9,Average
+STU1102,95.3,14.8,2.84,99.7,92.3,6.3,3.3,2,PhD,Yes,Yes,Public,100.0,Excellent
+STU1103,88.0,8.1,2.87,79.2,74.5,6.5,3.5,3,Bachelors,Yes,No,Private,65.5,Average
+STU1104,92.6,12.8,3.52,65.7,87.6,9.1,4.8,0,High School,Yes,Yes,Public,84.5,Good
+STU1105,85.0,11.1,2.25,92.7,89.3,7.5,5.1,4,Masters,Yes,Yes,Public,92.8,Excellent
+STU1106,88.5,11.0,1.87,54.5,88.2,7.3,3.8,4,Bachelors,Yes,No,Public,65.4,Average
+STU1107,87.6,7.9,1.98,65.0,75.9,6.8,6.2,4,High School,Yes,Yes,Private,63.8,Average
+STU1108,82.3,14.2,3.1,68.6,64.8,9.9,0.0,4,Masters,Yes,No,Public,74.5,Good
+STU1109,97.3,16.1,2.34,69.5,81.7,8.6,2.9,1,Bachelors,Yes,No,Public,70.8,Good
+STU1110,64.6,4.0,1.78,54.9,58.9,6.3,4.3,13,High School,No,Yes,Private,40.1,At Risk
+STU1111,80.3,17.1,2.68,61.7,74.8,6.8,2.5,5,Masters,Yes,Yes,Public,67.9,Average
+STU1112,99.4,17.1,3.26,81.3,85.5,6.9,10.3,0,High School,No,No,Public,76.9,Good
+STU1113,78.9,9.7,2.29,74.7,75.3,7.3,5.3,7,High School,No,Yes,Private,62.6,Average
+STU1114,77.0,6.9,2.2,52.2,51.9,6.3,5.7,8,High School,No,No,Private,53.1,At Risk
+STU1115,83.7,9.8,3.09,69.6,90.7,7.6,3.7,8,Masters,Yes,No,Public,69.1,Average
+STU1116,72.2,6.7,3.2,74.1,73.5,8.8,5.2,7,Masters,Yes,No,Private,69.4,Average
+STU1117,84.1,17.5,2.91,74.5,63.2,5.6,1.4,2,PhD,Yes,No,Public,65.2,Average
+STU1118,95.1,15.1,2.99,75.2,77.7,5.8,4.7,2,High School,Yes,No,Private,76.4,Good
+STU1119,100.0,22.3,3.21,82.5,97.6,6.5,2.3,0,Masters,Yes,Yes,Public,85.8,Excellent
+STU1120,64.6,13.2,3.13,79.7,85.2,6.6,4.3,14,Bachelors,Yes,No,Public,65.1,Average
+STU1121,71.4,8.6,2.02,65.1,63.9,9.4,0.0,10,Bachelors,Yes,No,Public,52.4,At Risk
+STU1122,99.6,16.9,2.75,72.7,88.2,8.3,1.7,0,High School,Yes,No,Private,83.6,Good
+STU1123,81.9,18.2,2.96,75.5,82.2,8.2,9.7,7,Masters,Yes,Yes,Private,81.0,Good
+STU1124,77.3,23.2,3.05,81.2,79.1,6.8,7.8,8,High School,Yes,Yes,Public,82.7,Good
+STU1125,100.0,16.3,3.39,77.2,72.6,6.8,9.3,3,Bachelors,Yes,No,Public,79.1,Good
+STU1126,91.2,20.8,3.38,90.3,93.0,5.4,9.5,3,Bachelors,Yes,Yes,Public,87.4,Excellent
+STU1127,93.8,20.6,3.76,100.0,100.0,8.0,7.3,2,High School,Yes,No,Public,100.0,Excellent
+STU1128,68.6,10.5,1.64,60.4,68.7,7.7,3.8,16,PhD,Yes,No,Private,51.4,At Risk
+STU1129,86.3,11.4,2.45,65.1,86.2,8.6,2.0,5,Masters,Yes,No,Public,71.5,Good
+STU1130,69.2,9.9,2.6,73.0,78.8,6.9,8.8,13,Bachelors,Yes,No,Private,71.0,Good
+STU1131,89.0,7.9,1.98,68.4,80.7,6.9,5.4,5,Masters,Yes,Yes,Private,65.2,Average
+STU1132,75.2,10.0,1.72,56.5,54.4,7.3,12.9,11,Bachelors,Yes,No,Public,44.5,At Risk
+STU1133,89.6,28.7,3.51,93.8,100.0,8.1,4.1,4,Masters,No,No,Public,90.2,Excellent
+STU1134,81.4,10.3,2.82,78.4,81.0,5.4,11.3,7,High School,No,Yes,Private,60.3,Average
+STU1135,67.9,6.7,2.19,61.1,58.7,7.9,4.7,12,Bachelors,Yes,No,Private,51.4,At Risk
+STU1136,82.8,6.4,2.94,70.0,60.7,7.1,9.3,6,Bachelors,Yes,No,Public,71.2,Good
+STU1137,76.9,12.2,3.19,94.7,83.9,5.9,10.5,9,Bachelors,Yes,Yes,Public,75.7,Good
+STU1138,74.5,23.7,3.54,91.3,70.1,4.7,2.0,13,Bachelors,Yes,No,Public,85.1,Excellent
+STU1139,100.0,19.0,4.0,100.0,100.0,6.9,3.7,2,High School,Yes,Yes,Private,100.0,Excellent
+STU1140,100.0,24.0,4.0,97.5,99.1,8.8,2.0,1,PhD,No,No,Public,100.0,Excellent
+STU1141,89.8,7.7,2.8,66.9,86.1,9.0,1.4,5,High School,Yes,No,Public,62.1,Average
+STU1142,77.3,5.1,2.46,72.0,62.4,7.5,7.3,7,High School,Yes,No,Private,61.7,Average
+STU1143,61.0,1.0,1.83,50.9,53.0,9.4,4.6,14,Bachelors,Yes,No,Public,32.0,At Risk
+STU1144,91.4,17.0,2.81,72.5,73.2,7.1,5.4,5,Bachelors,No,Yes,Public,71.2,Good
+STU1145,74.7,21.9,2.04,64.2,67.9,8.2,6.9,12,High School,Yes,No,Public,67.7,Average
+STU1146,74.1,9.5,3.43,76.0,92.5,6.6,0.0,8,Bachelors,Yes,Yes,Private,79.0,Good
+STU1147,74.0,2.7,2.63,76.0,85.4,6.5,9.2,9,Masters,Yes,No,Public,69.2,Average
+STU1148,99.0,16.4,2.52,82.1,80.1,6.3,4.1,4,High School,Yes,Yes,Public,73.0,Good
+STU1149,75.4,14.5,3.76,90.8,88.9,4.7,6.9,10,PhD,Yes,Yes,Private,89.5,Excellent
+STU1150,87.8,19.6,2.9,79.9,88.1,8.6,7.1,8,Bachelors,No,Yes,Public,73.4,Good
+STU1151,65.5,11.0,2.67,67.9,87.6,6.4,9.4,13,Bachelors,Yes,Yes,Public,57.6,Average
+STU1152,72.2,5.5,2.48,49.0,58.8,6.2,4.9,11,High School,Yes,Yes,Private,52.0,At Risk
+STU1153,63.9,4.7,1.48,43.6,59.6,5.7,0.0,13,Masters,Yes,Yes,Public,40.2,At Risk
+STU1154,59.1,14.2,2.71,62.4,54.7,6.9,5.4,17,Masters,Yes,No,Private,58.0,Average
+STU1155,85.0,11.7,3.49,74.5,88.7,9.1,5.8,8,High School,No,No,Private,76.4,Good
+STU1156,93.6,18.7,3.99,96.7,100.0,9.5,2.0,1,High School,Yes,Yes,Public,100.0,Excellent
+STU1157,64.2,12.7,2.79,76.1,80.2,5.2,5.7,13,High School,Yes,No,Public,71.9,Good
+STU1158,97.9,11.7,3.21,77.3,67.1,6.7,4.1,2,High School,Yes,No,Public,69.9,Average
+STU1159,90.7,12.5,2.43,84.6,78.8,5.9,1.0,3,PhD,Yes,No,Public,83.8,Good
+STU1160,85.3,1.0,2.11,51.6,56.5,8.2,7.3,5,Bachelors,No,Yes,Public,57.7,Average
+STU1161,77.0,6.7,2.19,61.1,61.2,7.4,3.5,11,Bachelors,Yes,No,Public,53.5,At Risk
+STU1162,76.3,13.2,2.77,75.4,76.7,6.4,3.9,11,PhD,Yes,No,Private,62.4,Average
+STU1163,100.0,23.9,3.41,99.6,100.0,7.2,3.8,0,Masters,No,Yes,Public,92.9,Excellent
+STU1164,90.2,12.0,2.7,75.2,64.5,6.6,9.0,4,Masters,Yes,No,Private,69.3,Average
+STU1165,99.3,16.5,3.18,84.3,80.3,9.0,5.1,0,Bachelors,Yes,No,Public,94.8,Excellent
+STU1166,65.9,14.2,2.49,55.7,69.8,7.7,5.4,11,Bachelors,Yes,No,Public,58.2,Average
+STU1167,91.7,21.4,2.97,74.3,83.7,7.9,3.8,3,High School,Yes,No,Public,75.6,Good
+STU1168,89.2,16.7,3.53,91.2,70.9,4.0,6.6,4,Bachelors,Yes,No,Public,78.0,Good
+STU1169,64.4,16.5,3.2,60.7,73.0,7.0,9.4,12,Bachelors,Yes,No,Public,56.0,Average
+STU1170,85.9,16.2,3.16,90.7,81.0,9.5,7.2,4,High School,Yes,Yes,Public,88.4,Excellent
+STU1171,96.9,8.1,1.96,71.9,69.3,8.6,7.3,0,Bachelors,Yes,Yes,Private,69.8,Average
+STU1172,91.6,9.0,3.39,73.6,68.5,5.0,7.1,4,Bachelors,Yes,No,Public,81.9,Good
+STU1173,91.4,12.8,2.74,72.4,83.1,6.7,0.9,0,Bachelors,Yes,Yes,Public,80.1,Good
+STU1174,73.2,9.9,1.61,66.7,37.7,5.7,2.5,8,High School,Yes,No,Private,54.5,At Risk
+STU1175,70.5,12.2,2.14,74.5,60.1,9.1,4.6,8,Bachelors,Yes,Yes,Public,63.1,Average
+STU1176,86.9,9.6,3.07,75.3,73.6,7.4,2.9,6,Bachelors,Yes,No,Public,67.3,Average
+STU1177,88.1,16.0,3.91,92.8,96.1,6.2,1.9,1,Masters,Yes,No,Public,87.5,Excellent
+STU1178,74.7,15.8,3.0,73.8,85.3,7.1,0.0,10,Masters,Yes,No,Public,65.2,Average
+STU1179,92.4,12.1,2.89,78.7,88.0,4.1,1.0,6,High School,Yes,No,Public,75.4,Good
+STU1180,96.8,5.8,3.52,74.6,73.9,5.9,4.4,4,High School,Yes,No,Public,70.4,Good
+STU1181,84.2,20.6,4.0,92.2,97.6,7.1,5.0,3,Bachelors,Yes,No,Public,99.4,Excellent
+STU1182,92.6,5.7,1.97,77.8,82.3,8.1,2.7,3,High School,Yes,No,Public,68.1,Average
+STU1183,77.7,6.9,2.51,64.1,56.6,4.9,5.4,7,Bachelors,Yes,No,Public,54.6,At Risk
+STU1184,94.5,24.1,3.4,86.9,100.0,6.7,3.9,0,PhD,Yes,Yes,Private,91.1,Excellent
+STU1185,89.8,23.1,2.47,63.6,68.1,8.3,8.6,4,High School,Yes,No,Public,69.3,Average
+STU1186,100.0,14.4,3.73,92.1,98.3,5.4,4.7,2,Bachelors,Yes,No,Public,89.8,Excellent
+STU1187,84.3,12.3,3.39,78.0,83.8,7.4,7.4,7,Masters,Yes,No,Private,84.6,Good
+STU1188,84.3,7.7,1.8,63.1,67.9,7.2,5.8,5,Bachelors,Yes,No,Public,55.8,Average
+STU1189,73.2,14.9,2.22,51.8,58.7,9.1,0.9,11,High School,Yes,No,Public,53.1,At Risk
+STU1190,100.0,18.2,3.44,93.7,100.0,6.8,4.9,0,High School,Yes,No,Public,100.0,Excellent
+STU1191,89.2,18.6,3.56,80.9,80.5,6.9,1.4,3,PhD,Yes,No,Private,86.9,Excellent
+STU1192,99.9,19.2,3.27,83.5,75.5,8.1,4.9,0,High School,Yes,No,Public,89.1,Excellent
+STU1193,83.0,9.6,2.45,63.9,68.3,5.6,2.9,7,Bachelors,No,No,Public,60.1,Average
+STU1194,100.0,22.8,3.82,100.0,86.6,6.8,6.4,0,Masters,Yes,Yes,Private,100.0,Excellent
+STU1195,58.1,1.4,1.59,50.4,70.7,6.6,1.0,16,High School,Yes,No,Public,38.3,At Risk
+STU1196,67.0,8.2,3.01,88.6,79.4,6.9,5.2,12,Masters,Yes,Yes,Public,80.5,Good
+STU1197,98.6,8.4,3.41,87.0,81.3,8.1,7.0,1,High School,Yes,Yes,Public,85.6,Excellent
+STU1198,81.2,6.5,2.57,80.7,81.7,7.7,8.0,8,High School,Yes,Yes,Public,67.9,Average
+STU1199,64.7,16.8,3.05,74.7,78.4,6.2,2.8,14,Bachelors,Yes,No,Private,62.5,Average
+STU1200,90.0,12.0,2.27,75.5,67.4,7.3,5.3,3,PhD,Yes,Yes,Private,82.9,Good
+STU1201,80.0,13.1,3.45,90.1,79.0,8.8,5.8,8,High School,Yes,Yes,Public,77.5,Good
+STU1202,100.0,16.0,3.51,95.1,89.8,6.1,10.0,1,High School,Yes,Yes,Public,95.6,Excellent
+STU1203,82.0,12.4,2.83,79.3,72.0,7.3,0.6,6,PhD,Yes,No,Public,76.4,Good
+STU1204,89.3,17.3,3.03,78.2,89.0,6.9,2.4,4,High School,Yes,No,Public,83.4,Good
+STU1205,75.2,8.2,1.52,56.2,58.8,7.0,13.9,12,Masters,Yes,No,Private,44.4,At Risk
+STU1206,73.5,1.0,3.07,74.0,61.6,5.2,4.4,8,Bachelors,Yes,No,Public,54.3,At Risk
+STU1207,65.9,5.5,2.48,72.0,52.6,8.7,0.0,16,Bachelors,Yes,Yes,Public,57.6,Average
+STU1208,69.9,8.2,2.41,60.5,69.4,6.2,3.4,9,Masters,No,No,Private,53.4,At Risk
+STU1209,82.0,8.6,2.36,63.7,60.6,8.3,0.0,6,Masters,Yes,Yes,Private,56.8,Average
+STU1210,67.2,13.3,2.85,64.7,77.5,6.4,5.9,11,High School,Yes,No,Public,72.8,Good
+STU1211,74.8,18.3,3.21,90.7,95.4,6.4,7.7,14,PhD,Yes,No,Private,79.2,Good
+STU1212,78.1,5.7,2.9,62.1,51.4,8.5,2.4,7,PhD,Yes,No,Public,53.8,At Risk
+STU1213,76.8,10.8,2.32,74.2,64.2,8.2,3.7,8,Masters,Yes,Yes,Public,66.8,Average
+STU1214,74.4,9.7,3.03,81.7,89.7,7.3,8.1,9,Bachelors,Yes,Yes,Public,84.0,Good
+STU1215,62.5,16.7,3.15,72.7,78.1,8.0,0.0,14,Bachelors,Yes,No,Private,57.0,Average
+STU1216,84.4,14.2,3.1,90.9,84.3,6.8,1.1,5,Bachelors,Yes,No,Public,88.1,Excellent
+STU1217,86.5,15.1,3.93,75.0,74.3,7.1,4.5,5,High School,Yes,No,Public,74.6,Good
+STU1218,100.0,19.8,3.93,100.0,86.9,6.3,2.9,0,Bachelors,Yes,No,Private,99.6,Excellent
+STU1219,73.7,19.3,3.1,78.3,64.5,8.1,4.3,10,Bachelors,Yes,No,Public,69.6,Average
+STU1220,91.0,8.5,2.48,58.3,79.5,6.3,1.3,3,Bachelors,Yes,Yes,Public,75.2,Good
+STU1221,73.9,16.3,2.65,82.7,67.9,8.8,5.9,12,Bachelors,Yes,No,Public,71.4,Good
+STU1222,77.9,19.6,2.91,89.1,91.5,6.7,4.7,11,Bachelors,Yes,Yes,Private,81.1,Good
+STU1223,97.3,13.5,3.08,77.2,75.8,7.1,6.9,1,Bachelors,Yes,No,Public,78.1,Good
+STU1224,74.7,7.2,2.74,60.5,56.2,8.0,5.8,11,Bachelors,Yes,No,Private,58.8,Average
+STU1225,77.8,11.9,2.96,64.9,74.7,7.1,5.8,6,PhD,Yes,No,Public,70.7,Good
+STU1226,82.5,12.9,2.66,87.6,54.2,6.8,0.7,8,Masters,Yes,No,Public,74.6,Good
+STU1227,100.0,28.2,4.0,92.9,100.0,7.1,6.7,0,High School,Yes,Yes,Private,100.0,Excellent
+STU1228,100.0,22.5,4.0,85.8,96.0,8.1,4.2,0,High School,Yes,No,Public,86.7,Excellent
+STU1229,67.4,10.2,2.61,71.7,77.3,6.3,4.7,12,Masters,Yes,No,Public,62.4,Average
+STU1230,79.2,6.6,2.95,57.4,56.1,7.0,8.4,10,Bachelors,Yes,No,Public,59.7,Average
+STU1231,70.4,2.1,1.95,51.5,74.3,7.1,3.0,12,Masters,Yes,No,Public,43.5,At Risk
+STU1232,68.1,20.0,2.2,74.9,80.0,8.1,9.4,15,High School,Yes,No,Public,67.6,Average
+STU1233,84.2,13.6,2.72,81.9,93.8,7.0,9.7,5,High School,Yes,Yes,Private,79.9,Good
+STU1234,92.3,14.9,2.94,78.0,90.1,9.2,7.5,5,Bachelors,Yes,No,Public,76.2,Good
+STU1235,86.1,16.2,2.53,75.5,80.5,6.9,2.2,4,Masters,Yes,No,Public,80.6,Good
+STU1236,87.3,11.3,2.46,68.2,56.4,6.8,0.0,5,PhD,Yes,Yes,Public,58.6,Average
+STU1237,60.8,5.9,1.51,52.7,62.6,6.9,8.5,15,Masters,Yes,No,Public,39.6,At Risk
+STU1238,78.7,11.6,1.73,53.8,68.6,5.6,5.5,9,Bachelors,No,No,Public,55.7,Average
+STU1239,78.9,6.8,1.83,56.4,50.3,5.9,2.9,8,Masters,Yes,Yes,Private,62.6,Average
+STU1240,72.2,9.9,2.95,66.2,61.2,6.5,8.8,9,High School,Yes,Yes,Public,74.7,Good
+STU1241,79.8,2.8,2.14,56.7,68.8,8.4,2.5,9,Bachelors,Yes,No,Private,52.3,At Risk
+STU1242,80.4,12.2,2.92,83.0,68.8,7.1,3.9,11,PhD,Yes,No,Public,76.8,Good
+STU1243,58.3,6.4,1.4,58.2,63.3,6.5,6.8,15,Bachelors,Yes,Yes,Public,51.4,At Risk
+STU1244,60.9,14.7,2.55,60.6,44.5,8.5,1.7,12,PhD,Yes,Yes,Private,65.1,Average
+STU1245,100.0,23.0,3.97,84.8,79.1,8.9,4.9,1,High School,Yes,Yes,Public,93.9,Excellent
+STU1246,69.6,1.0,2.24,59.1,78.2,8.5,8.6,11,High School,Yes,Yes,Public,55.7,Average
+STU1247,87.4,7.6,3.06,92.0,75.5,6.1,5.9,5,Bachelors,Yes,No,Private,82.3,Good
+STU1248,93.0,33.6,4.0,92.8,86.8,6.5,9.1,4,PhD,Yes,Yes,Private,100.0,Excellent
+STU1249,100.0,30.0,4.0,97.0,100.0,9.2,8.7,0,Bachelors,No,Yes,Public,95.3,Excellent
+STU1250,93.6,4.1,2.0,67.5,75.9,7.4,5.2,2,Masters,Yes,Yes,Public,66.1,Average
+STU1251,69.4,14.0,2.53,68.2,78.3,6.8,0.0,11,High School,Yes,No,Public,59.1,Average
+STU1252,67.8,11.2,3.22,74.8,83.1,7.9,1.8,15,Masters,Yes,No,Private,63.9,Average
+STU1253,100.0,14.7,3.76,100.0,100.0,8.3,7.6,0,Bachelors,Yes,No,Public,88.8,Excellent
+STU1254,66.2,7.0,2.17,62.0,60.3,6.4,0.4,11,High School,Yes,No,Public,48.0,At Risk
+STU1255,79.7,12.3,3.23,84.8,75.7,7.4,4.2,6,Masters,Yes,No,Public,78.3,Good
+STU1256,83.3,8.1,3.24,83.7,86.0,8.2,6.2,7,Masters,Yes,No,Public,79.2,Good
+STU1257,88.1,9.8,3.89,92.1,79.8,5.8,9.8,2,Bachelors,Yes,No,Public,86.9,Excellent
+STU1258,70.2,11.4,2.67,79.5,70.2,7.1,3.4,8,High School,Yes,No,Public,69.2,Average
+STU1259,79.2,10.6,3.4,89.0,77.3,5.8,3.2,9,High School,Yes,Yes,Public,77.3,Good
+STU1260,74.4,8.6,2.22,82.7,63.9,6.0,5.0,11,PhD,Yes,No,Private,61.9,Average
+STU1261,70.9,6.5,3.06,76.6,65.0,6.5,6.3,10,Bachelors,No,No,Public,67.7,Average
+STU1262,73.4,15.0,2.45,67.4,83.2,7.6,4.7,11,Masters,Yes,No,Public,66.8,Average
+STU1263,80.8,8.7,2.68,76.7,70.7,6.7,8.5,8,Masters,No,Yes,Public,66.1,Average
+STU1264,64.4,17.9,2.71,74.7,70.0,6.4,2.7,15,Masters,No,No,Public,62.0,Average
+STU1265,82.2,7.4,3.46,91.7,80.0,7.2,5.6,8,High School,Yes,No,Public,76.3,Good
+STU1266,91.7,12.6,3.42,79.6,92.2,5.8,6.6,0,Bachelors,Yes,Yes,Public,82.1,Good
+STU1267,79.7,15.6,2.49,74.4,58.4,7.6,4.0,7,Bachelors,Yes,Yes,Public,68.4,Average
+STU1268,82.5,22.1,2.57,73.2,90.6,8.4,7.8,8,High School,Yes,Yes,Public,74.2,Good
+STU1269,82.3,14.7,2.38,72.7,71.8,7.0,5.7,6,High School,Yes,No,Public,72.0,Good
+STU1270,76.1,15.5,2.23,69.5,90.2,6.9,7.6,9,Bachelors,Yes,No,Public,69.5,Average
+STU1271,82.1,9.8,2.49,72.7,65.6,7.5,5.8,8,Masters,Yes,No,Public,76.1,Good
+STU1272,97.6,9.8,3.42,70.6,80.8,4.8,6.4,1,Bachelors,No,No,Public,77.8,Good
+STU1273,77.0,10.4,2.79,80.2,96.1,7.7,3.2,11,High School,Yes,No,Public,82.9,Good
+STU1274,100.0,17.0,3.21,87.8,97.2,10.0,3.2,2,PhD,No,No,Public,87.5,Excellent
+STU1275,93.2,14.3,3.65,90.9,100.0,7.0,9.0,2,High School,Yes,Yes,Public,94.7,Excellent
+STU1276,88.6,16.5,3.01,94.4,82.4,7.0,7.2,4,High School,Yes,Yes,Public,85.2,Excellent
+STU1277,89.6,4.5,3.16,74.9,74.1,8.0,2.0,0,PhD,Yes,No,Private,79.0,Good
+STU1278,77.1,9.4,1.73,62.8,67.0,9.0,5.8,8,Masters,No,Yes,Public,53.0,At Risk
+STU1279,76.2,12.5,3.37,84.4,99.0,8.2,0.0,7,PhD,No,Yes,Public,73.5,Good
+STU1280,88.3,15.5,3.59,84.1,73.9,4.6,3.4,5,Masters,No,No,Public,84.6,Good
+STU1281,97.2,13.0,3.27,97.4,73.2,7.7,8.2,1,Bachelors,Yes,No,Public,82.0,Good
+STU1282,65.2,11.5,2.09,61.5,53.3,10.0,4.8,14,High School,Yes,Yes,Private,54.6,At Risk
+STU1283,98.8,18.6,3.4,83.5,88.7,7.8,5.6,3,Bachelors,Yes,No,Public,83.4,Good
+STU1284,79.7,20.6,3.22,94.3,80.6,5.8,0.0,8,PhD,No,No,Public,86.6,Excellent
+STU1285,59.2,4.6,2.51,62.4,73.4,7.4,4.0,20,Masters,Yes,No,Private,60.4,Average
+STU1286,79.3,11.1,2.31,58.5,86.1,5.6,6.2,8,Bachelors,Yes,No,Public,63.0,Average
+STU1287,68.4,9.8,3.3,70.8,71.0,8.5,6.6,10,Bachelors,Yes,Yes,Public,76.0,Good
+STU1288,80.3,11.4,2.4,60.1,71.2,6.0,8.2,6,High School,Yes,Yes,Public,61.4,Average
+STU1289,91.1,10.5,2.8,62.1,60.6,7.2,4.5,3,Bachelors,Yes,Yes,Private,81.5,Good
+STU1290,63.9,9.3,2.86,71.9,97.2,6.1,4.7,15,Masters,Yes,No,Public,69.9,Average
+STU1291,68.3,6.4,2.5,64.6,78.4,6.5,1.1,10,High School,Yes,No,Public,51.8,At Risk
+STU1292,74.0,7.3,2.93,81.6,84.4,8.8,4.6,9,Bachelors,Yes,No,Public,71.2,Good
+STU1293,93.9,9.1,3.44,88.2,80.0,7.2,1.3,2,PhD,Yes,No,Public,84.0,Good
+STU1294,56.9,1.0,1.06,47.0,51.0,6.5,0.0,16,Bachelors,Yes,Yes,Public,30.3,At Risk
+STU1295,92.6,14.8,2.6,71.0,80.6,5.8,1.8,4,Bachelors,Yes,Yes,Public,64.7,Average
+STU1296,92.1,6.6,2.56,79.3,77.3,4.9,9.9,4,Bachelors,Yes,Yes,Public,72.3,Good
+STU1297,89.0,8.2,3.13,88.4,91.9,5.7,4.4,6,High School,Yes,No,Public,70.8,Good
+STU1298,80.1,19.4,2.24,76.0,97.2,7.2,5.9,7,High School,Yes,No,Public,61.4,Average
+STU1299,70.6,2.2,2.13,57.4,50.1,8.2,3.6,13,High School,Yes,No,Public,42.8,At Risk
+STU1300,77.0,15.9,2.62,61.9,71.2,6.5,0.0,6,High School,No,Yes,Private,58.7,Average
+STU1301,100.0,23.7,3.6,98.3,87.4,8.9,8.1,0,High School,Yes,No,Private,91.0,Excellent
+STU1302,59.0,9.1,1.79,74.1,78.0,6.3,0.0,13,Bachelors,Yes,Yes,Private,43.5,At Risk
+STU1303,96.9,10.0,3.79,90.5,97.5,6.8,3.5,1,High School,Yes,No,Public,84.6,Good
+STU1304,89.9,10.5,2.78,73.3,73.2,5.9,5.0,6,PhD,Yes,Yes,Public,73.1,Good
+STU1305,83.4,5.4,2.74,68.5,77.7,8.2,5.9,5,High School,Yes,No,Public,62.0,Average
+STU1306,71.5,19.3,2.45,65.4,58.8,9.5,2.9,10,Bachelors,No,Yes,Private,62.8,Average
+STU1307,82.8,4.3,1.93,63.0,83.4,5.1,0.0,6,Masters,Yes,Yes,Public,65.2,Average
+STU1308,67.3,14.1,3.55,82.7,87.9,6.7,2.7,13,High School,No,No,Public,74.8,Good
+STU1309,89.7,10.9,3.87,88.5,81.5,8.6,2.9,3,Bachelors,Yes,No,Public,90.3,Excellent
+STU1310,95.7,14.1,3.85,100.0,100.0,5.4,2.8,1,Masters,Yes,No,Private,100.0,Excellent
+STU1311,91.6,24.4,3.52,94.2,88.5,7.8,8.2,1,Bachelors,Yes,Yes,Private,92.2,Excellent
+STU1312,92.1,25.9,3.28,79.3,80.3,8.5,1.4,2,High School,Yes,No,Private,85.4,Excellent
+STU1313,96.2,18.7,4.0,93.2,96.4,7.2,6.1,4,Masters,Yes,Yes,Public,100.0,Excellent
+STU1314,75.5,9.0,2.39,66.8,90.6,7.7,5.7,9,Masters,Yes,No,Public,64.3,Average
+STU1315,87.8,6.7,2.72,75.5,100.0,9.1,8.2,3,Bachelors,Yes,No,Private,69.1,Average
+STU1316,80.1,10.6,2.76,85.2,80.7,9.3,4.8,10,High School,Yes,No,Public,74.2,Good
+STU1317,83.6,11.9,2.64,88.9,86.7,7.0,7.7,5,High School,Yes,Yes,Public,73.1,Good
+STU1318,77.5,6.9,2.93,77.8,68.7,6.5,4.7,11,Masters,Yes,No,Public,62.1,Average
+STU1319,99.8,18.4,3.28,87.7,81.3,6.0,6.5,3,Bachelors,Yes,Yes,Public,85.5,Excellent
+STU1320,62.2,9.5,1.52,45.0,72.2,8.2,0.5,14,High School,Yes,No,Public,43.5,At Risk
+STU1321,90.2,18.0,2.84,81.6,87.9,5.5,0.0,1,Bachelors,Yes,No,Public,79.7,Good
+STU1322,92.0,10.7,1.78,59.9,61.8,6.8,6.4,7,PhD,Yes,No,Private,66.2,Average
+STU1323,76.3,13.3,3.41,92.7,87.0,7.2,6.5,10,High School,Yes,No,Private,78.5,Good
+STU1324,90.0,19.4,3.2,72.3,85.1,6.5,6.7,3,High School,Yes,Yes,Public,75.6,Good
+STU1325,92.2,21.2,3.7,95.0,92.0,7.4,3.6,5,Bachelors,Yes,Yes,Public,99.4,Excellent
+STU1326,84.9,20.3,3.63,81.1,100.0,10.0,9.8,7,Bachelors,No,No,Public,74.3,Good
+STU1327,60.5,9.5,2.4,63.3,66.3,7.0,3.8,17,Bachelors,Yes,No,Public,51.0,At Risk
+STU1328,79.9,6.3,2.75,78.8,91.0,6.6,6.5,6,Masters,Yes,No,Public,63.3,Average
+STU1329,88.6,1.3,1.46,61.5,68.3,8.3,7.0,5,High School,Yes,No,Private,52.9,At Risk
+STU1330,66.2,7.3,2.78,67.8,73.4,7.4,10.5,11,Bachelors,Yes,No,Public,68.3,Average
+STU1331,84.3,15.0,3.88,93.0,84.5,8.8,4.2,7,Bachelors,Yes,No,Public,81.6,Good
+STU1332,75.7,19.3,3.31,77.9,84.8,7.3,3.2,9,Bachelors,Yes,No,Private,84.3,Good
+STU1333,91.6,11.4,2.81,79.1,70.8,6.8,0.6,4,Bachelors,Yes,Yes,Private,76.8,Good
+STU1334,69.2,13.4,1.88,66.9,53.7,5.0,10.0,11,Masters,No,Yes,Public,43.6,At Risk
+STU1335,82.0,14.9,3.57,84.5,72.9,5.2,6.5,6,Bachelors,Yes,No,Public,73.9,Good
+STU1336,68.0,8.5,1.85,56.8,62.0,5.0,6.6,11,Masters,Yes,Yes,Public,46.5,At Risk
+STU1337,67.8,15.4,2.74,70.2,75.1,7.5,14.9,14,High School,Yes,Yes,Public,61.9,Average
+STU1338,82.5,16.5,2.43,82.7,85.9,5.5,6.2,9,Bachelors,Yes,Yes,Public,78.6,Good
+STU1339,100.0,18.5,3.16,74.6,84.3,8.5,1.2,0,Bachelors,No,No,Public,87.5,Excellent
+STU1340,99.7,22.4,3.72,85.2,89.1,7.1,4.6,1,Bachelors,Yes,No,Public,84.8,Good
+STU1341,54.8,3.2,1.5,50.6,52.1,6.8,2.2,18,High School,Yes,No,Public,32.0,At Risk
+STU1342,90.4,13.0,3.31,75.0,52.5,6.1,4.0,4,PhD,No,Yes,Public,69.0,Average
+STU1343,75.1,9.6,2.97,64.2,73.9,7.8,4.0,7,PhD,Yes,No,Public,60.4,Average
+STU1344,69.5,18.0,3.04,89.7,93.1,6.2,3.4,9,Masters,Yes,No,Public,81.2,Good
+STU1345,100.0,25.8,4.0,86.9,78.2,6.0,0.9,0,Masters,Yes,No,Public,92.1,Excellent
+STU1346,74.9,3.5,1.63,51.1,57.5,8.5,10.1,6,High School,Yes,No,Public,33.4,At Risk
+STU1347,86.4,16.2,1.9,66.0,87.6,7.5,6.1,8,Bachelors,Yes,No,Private,68.8,Average
+STU1348,82.8,6.8,2.89,70.7,76.6,6.8,4.5,7,Bachelors,Yes,No,Public,61.3,Average
+STU1349,67.1,5.6,2.17,54.1,61.4,7.8,7.5,12,Masters,Yes,No,Public,50.1,At Risk
+STU1350,100.0,19.5,3.8,94.0,80.5,7.1,6.7,0,High School,No,Yes,Public,100.0,Excellent
+STU1351,88.7,11.4,2.5,76.4,98.1,7.5,6.1,1,High School,Yes,No,Private,80.5,Good
+STU1352,85.7,27.5,3.06,91.8,86.1,6.2,7.3,5,Masters,Yes,No,Public,88.9,Excellent
+STU1353,62.6,10.1,2.33,56.6,72.5,9.5,5.6,18,High School,No,No,Public,43.7,At Risk
+STU1354,89.9,14.8,3.17,100.0,100.0,6.4,7.3,3,Masters,Yes,No,Private,93.2,Excellent
+STU1355,100.0,17.9,2.96,71.1,95.8,8.9,7.5,2,High School,Yes,Yes,Public,83.7,Good
+STU1356,73.2,5.0,2.76,56.4,71.7,6.9,5.7,9,Bachelors,Yes,No,Public,59.4,Average
+STU1357,89.7,10.6,2.72,88.9,74.0,8.0,4.5,4,Masters,Yes,Yes,Public,81.8,Good
+STU1358,87.3,18.6,3.27,89.5,85.8,7.9,9.9,7,Bachelors,Yes,Yes,Private,88.7,Excellent
+STU1359,81.4,6.3,2.66,69.8,62.7,8.4,3.7,6,High School,Yes,No,Private,56.0,Average
+STU1360,88.6,8.6,2.72,71.4,55.3,6.1,6.4,3,High School,Yes,No,Public,61.5,Average
+STU1361,74.5,18.2,2.63,76.9,75.9,8.3,6.5,12,High School,Yes,No,Private,74.0,Good
+STU1362,70.7,20.8,3.11,78.9,67.2,9.2,3.3,11,High School,Yes,Yes,Public,77.3,Good
+STU1363,85.7,19.8,3.11,79.2,100.0,6.8,2.7,7,Bachelors,Yes,Yes,Public,84.6,Good
+STU1364,81.0,6.2,1.87,66.6,68.7,7.1,4.1,6,Bachelors,Yes,No,Public,66.9,Average
+STU1365,76.1,11.4,2.45,71.3,67.6,6.5,3.7,12,High School,Yes,No,Public,64.2,Average
+STU1366,88.3,16.0,3.44,93.9,86.6,6.7,0.7,5,High School,Yes,No,Public,84.3,Good
+STU1367,59.3,5.2,2.03,69.1,51.3,9.1,3.2,16,PhD,Yes,No,Public,43.6,At Risk
+STU1368,90.8,4.6,2.45,67.8,58.4,5.9,6.0,4,High School,Yes,No,Private,68.6,Average
+STU1369,91.2,11.1,3.22,73.1,90.3,6.0,9.1,2,Bachelors,Yes,No,Public,79.4,Good
+STU1370,96.1,12.1,2.76,93.2,100.0,9.0,6.9,1,Bachelors,Yes,No,Public,95.5,Excellent
+STU1371,90.8,6.0,2.87,64.5,85.4,7.8,0.0,3,High School,No,No,Public,74.7,Good
+STU1372,98.5,20.0,3.5,93.4,91.0,9.5,7.2,2,PhD,Yes,No,Public,85.7,Excellent
+STU1373,87.1,17.9,3.44,81.4,82.7,6.6,3.5,5,High School,Yes,No,Public,74.0,Good
+STU1374,87.7,24.4,3.31,82.1,77.3,7.2,6.6,2,Masters,Yes,No,Public,71.5,Good
+STU1375,82.9,12.5,2.65,82.4,100.0,6.3,5.2,3,Bachelors,Yes,No,Public,83.5,Good
+STU1376,100.0,24.8,3.69,94.9,100.0,7.3,4.6,0,Masters,No,No,Public,100.0,Excellent
+STU1377,85.3,13.5,2.75,81.9,97.0,5.1,4.9,7,Bachelors,Yes,No,Public,76.3,Good
+STU1378,60.8,2.8,2.11,53.4,70.9,7.9,5.1,13,Masters,Yes,No,Private,42.3,At Risk
+STU1379,99.8,23.6,2.96,81.7,77.4,7.5,9.4,1,Bachelors,Yes,No,Public,84.0,Good
+STU1380,69.0,14.4,2.72,66.1,66.5,7.0,5.1,12,Bachelors,Yes,Yes,Public,66.9,Average
+STU1381,96.5,15.0,3.33,83.5,72.4,6.7,8.6,1,Masters,Yes,Yes,Public,89.7,Excellent
+STU1382,87.2,17.7,3.52,85.7,91.0,6.1,8.1,6,Bachelors,Yes,No,Public,85.3,Excellent
+STU1383,72.9,4.2,2.16,72.8,60.6,7.9,7.3,11,Bachelors,Yes,No,Public,61.0,Average
+STU1384,81.0,1.2,1.92,58.8,94.8,5.8,0.0,2,High School,Yes,No,Public,51.8,At Risk
+STU1385,71.9,2.2,1.93,38.8,50.4,7.7,8.7,10,High School,Yes,Yes,Public,45.7,At Risk
+STU1386,76.1,6.6,1.85,71.4,72.0,9.5,3.8,10,Bachelors,Yes,No,Private,61.1,Average
+STU1387,85.8,9.9,2.27,72.9,88.8,8.8,7.4,8,High School,Yes,No,Public,60.2,Average
+STU1388,85.9,17.3,3.47,85.1,83.5,5.4,2.2,8,Bachelors,Yes,Yes,Public,89.7,Excellent
+STU1389,79.2,19.6,2.66,73.0,82.0,6.5,1.5,5,High School,Yes,Yes,Public,80.2,Good
+STU1390,65.9,2.6,1.91,46.4,52.7,7.6,11.3,12,Bachelors,Yes,No,Public,41.4,At Risk
+STU1391,75.7,3.9,1.09,62.7,54.8,7.0,2.2,6,Masters,No,Yes,Public,50.1,At Risk
+STU1392,81.5,8.6,2.39,71.0,83.7,5.5,8.8,10,Bachelors,Yes,No,Private,72.1,Good
+STU1393,70.9,9.5,2.53,56.6,76.3,7.5,5.6,13,Masters,Yes,No,Public,50.4,At Risk
+STU1394,81.3,12.0,2.85,78.5,88.5,7.1,3.9,8,High School,Yes,No,Private,81.0,Good
+STU1395,97.9,18.9,3.37,98.1,99.5,9.3,5.1,1,High School,Yes,Yes,Public,93.1,Excellent
+STU1396,89.3,10.6,3.08,80.5,88.8,6.8,1.2,7,Masters,No,No,Private,81.2,Good
+STU1397,93.5,21.0,3.38,82.0,86.7,8.4,5.2,5,Masters,Yes,No,Private,87.3,Excellent
+STU1398,81.6,12.9,3.06,70.3,68.7,5.6,1.8,9,Masters,Yes,No,Private,61.6,Average
+STU1399,91.7,12.5,3.69,78.4,77.6,5.9,4.0,4,Bachelors,Yes,No,Public,76.6,Good
+STU1400,70.2,4.2,2.09,72.4,68.4,7.9,8.1,11,Masters,Yes,No,Private,64.4,Average
+STU1401,78.1,13.3,2.73,73.9,78.6,8.3,6.0,10,Masters,Yes,No,Public,69.7,Average
+STU1402,92.4,17.9,3.35,72.2,75.3,6.0,0.6,4,Masters,Yes,No,Public,73.1,Good
+STU1403,96.8,17.9,3.74,92.0,77.3,7.1,7.8,1,Masters,Yes,No,Public,88.7,Excellent
+STU1404,69.8,21.3,2.14,67.3,62.0,5.5,5.2,11,High School,Yes,Yes,Public,65.4,Average
+STU1405,78.7,21.8,3.03,74.5,67.0,6.9,3.5,10,High School,Yes,Yes,Public,83.5,Good
+STU1406,80.7,10.4,3.18,66.8,72.9,8.1,7.5,10,Bachelors,No,No,Public,53.2,At Risk
+STU1407,96.5,11.0,2.96,69.5,62.1,6.6,4.7,0,Bachelors,Yes,Yes,Public,89.3,Excellent
+STU1408,71.8,18.8,3.37,88.9,76.7,6.8,1.6,10,Masters,Yes,No,Public,81.4,Good
+STU1409,67.6,1.0,1.68,51.4,53.1,5.8,10.9,13,Bachelors,Yes,No,Public,38.7,At Risk
+STU1410,58.6,12.4,2.0,58.6,51.0,6.4,5.1,17,High School,No,No,Private,43.0,At Risk
+STU1411,63.7,8.0,2.14,65.8,66.2,9.1,4.9,13,Masters,Yes,Yes,Private,58.2,Average
+STU1412,58.9,3.7,1.48,51.9,60.9,7.2,3.9,19,High School,Yes,No,Private,40.0,At Risk
+STU1413,72.5,13.0,2.46,67.5,65.4,5.9,8.9,11,Masters,Yes,Yes,Private,58.6,Average
+STU1414,83.6,24.1,3.29,81.3,81.5,6.7,3.6,7,High School,Yes,No,Public,76.5,Good
+STU1415,79.6,12.5,2.46,79.5,80.4,5.3,0.4,11,Bachelors,Yes,No,Public,72.7,Good
+STU1416,78.9,13.4,3.15,84.8,72.9,5.9,3.1,7,Bachelors,No,No,Public,64.4,Average
+STU1417,78.1,24.7,4.0,80.1,81.6,8.7,9.3,8,High School,Yes,No,Public,83.6,Good
+STU1418,100.0,23.3,2.96,84.1,100.0,6.9,7.8,0,High School,Yes,No,Public,86.2,Excellent
+STU1419,88.2,11.2,2.93,85.2,86.1,9.3,4.4,4,High School,Yes,Yes,Private,75.6,Good
+STU1420,100.0,19.1,3.33,100.0,98.2,7.0,9.5,0,Bachelors,Yes,Yes,Public,100.0,Excellent
+STU1421,68.9,14.3,3.1,91.2,88.2,7.1,7.5,13,Bachelors,Yes,No,Private,74.5,Good
+STU1422,77.6,10.9,2.41,59.5,49.4,7.8,4.4,9,Masters,Yes,No,Public,51.9,At Risk
+STU1423,83.0,4.2,2.79,82.3,85.3,4.0,4.7,6,High School,Yes,Yes,Private,69.3,Average
+STU1424,60.1,1.0,2.45,60.0,66.4,7.3,6.2,15,Bachelors,Yes,Yes,Public,47.4,At Risk
+STU1425,74.5,5.0,2.43,74.9,78.8,7.0,2.6,11,High School,Yes,Yes,Private,65.6,Average
+STU1426,77.9,7.0,3.05,81.2,78.1,8.8,5.2,6,PhD,Yes,No,Public,74.6,Good
+STU1427,100.0,13.7,2.47,70.1,86.9,8.2,6.2,0,Masters,Yes,Yes,Public,80.5,Good
+STU1428,100.0,23.6,4.0,99.4,93.3,5.8,0.0,1,PhD,No,No,Public,95.4,Excellent
+STU1429,55.3,6.0,2.22,69.5,67.2,8.5,4.6,14,PhD,Yes,Yes,Public,54.6,At Risk
+STU1430,100.0,15.7,3.44,85.4,79.0,6.8,4.3,1,Bachelors,Yes,No,Public,89.8,Excellent
+STU1431,64.9,2.8,1.85,57.3,75.8,6.1,8.4,10,Masters,Yes,Yes,Public,50.1,At Risk
+STU1432,94.9,13.1,2.82,64.2,67.1,7.3,0.0,2,Bachelors,Yes,No,Public,66.5,Average
+STU1433,89.6,15.1,2.83,84.4,71.2,6.9,4.0,2,Masters,Yes,Yes,Private,91.3,Excellent
+STU1434,57.5,7.4,1.84,59.9,79.2,8.9,3.7,19,Bachelors,Yes,No,Public,47.3,At Risk
+STU1435,94.3,13.9,3.46,75.7,81.5,7.5,8.2,0,Bachelors,No,No,Public,84.8,Good
+STU1436,75.9,11.0,2.9,74.1,69.3,7.3,5.1,6,PhD,Yes,Yes,Private,82.0,Good
+STU1437,82.5,20.5,1.94,68.4,63.6,8.1,10.8,7,Masters,Yes,No,Public,70.7,Good
+STU1438,75.0,8.1,2.6,68.2,70.1,8.4,7.3,9,PhD,Yes,Yes,Private,71.0,Good
+STU1439,87.2,6.9,2.49,66.5,63.8,8.0,3.9,2,High School,Yes,No,Public,63.3,Average
+STU1440,86.3,14.1,3.01,64.7,80.6,8.7,5.9,6,High School,Yes,No,Public,68.8,Average
+STU1441,78.9,12.6,2.23,78.7,84.5,7.8,4.1,4,Bachelors,No,Yes,Public,71.2,Good
+STU1442,94.7,13.8,3.21,80.9,74.5,7.3,7.9,0,Bachelors,Yes,No,Public,70.4,Good
+STU1443,90.3,14.5,2.2,66.7,89.7,8.5,1.1,3,Bachelors,Yes,Yes,Public,75.1,Good
+STU1444,99.8,12.4,3.8,73.5,100.0,7.0,2.6,2,High School,Yes,No,Private,85.3,Excellent
+STU1445,73.1,7.1,2.14,73.5,85.0,7.1,6.6,13,Masters,Yes,No,Public,68.2,Average
+STU1446,60.0,5.7,2.06,61.2,63.9,9.1,9.0,17,High School,Yes,No,Private,45.5,At Risk
+STU1447,86.0,17.1,3.4,90.5,100.0,9.0,0.0,5,Masters,Yes,Yes,Public,92.6,Excellent
+STU1448,73.6,9.0,3.08,82.5,85.1,7.1,9.5,6,Masters,Yes,No,Public,67.8,Average
+STU1449,98.5,17.2,3.4,96.5,93.0,6.6,4.8,1,Bachelors,Yes,Yes,Private,90.8,Excellent
+STU1450,94.0,15.0,2.82,79.4,73.3,8.8,0.0,5,Bachelors,Yes,No,Private,62.4,Average
+STU1451,79.5,16.4,2.6,71.7,75.7,8.0,0.0,10,High School,Yes,Yes,Public,68.6,Average
+STU1452,97.8,14.1,3.49,85.3,95.9,7.5,0.5,2,High School,Yes,Yes,Public,85.1,Excellent
+STU1453,100.0,23.6,4.0,100.0,100.0,6.7,5.1,0,Masters,Yes,Yes,Public,100.0,Excellent
+STU1454,100.0,19.9,3.86,100.0,100.0,7.5,5.0,0,Bachelors,No,No,Public,100.0,Excellent
+STU1455,75.2,15.9,2.81,76.5,86.6,7.1,7.2,13,High School,Yes,Yes,Private,72.5,Good
+STU1456,97.5,15.4,2.39,82.8,67.1,6.3,3.5,0,PhD,No,No,Public,68.0,Average
+STU1457,90.6,21.7,3.58,92.3,94.2,7.2,1.8,2,Bachelors,Yes,No,Public,100.0,Excellent
+STU1458,75.9,12.4,1.77,64.9,56.7,7.4,3.9,11,Masters,Yes,Yes,Public,60.2,Average
+STU1459,81.8,17.1,3.3,98.0,66.6,6.7,5.3,6,Bachelors,Yes,Yes,Public,82.3,Good
+STU1460,73.8,12.4,2.88,89.3,80.1,8.1,5.9,8,PhD,Yes,Yes,Public,78.5,Good
+STU1461,71.5,15.5,3.86,97.9,86.5,8.6,2.8,14,High School,Yes,Yes,Public,85.3,Excellent
+STU1462,80.6,14.0,2.01,60.2,78.3,8.2,8.0,8,High School,Yes,No,Public,58.5,Average
+STU1463,61.4,2.9,1.94,70.6,66.3,6.8,3.3,14,Masters,No,No,Private,57.3,Average
+STU1464,91.9,1.0,2.34,62.8,61.5,8.0,2.5,1,Masters,No,Yes,Private,58.6,Average
+STU1465,62.7,8.8,2.65,64.2,56.4,7.2,3.5,18,Bachelors,Yes,Yes,Public,66.7,Average
+STU1466,66.8,12.8,2.35,49.6,72.1,5.7,8.5,13,High School,Yes,No,Public,46.8,At Risk
+STU1467,84.1,8.0,2.77,74.4,59.9,7.9,4.8,9,Bachelors,Yes,Yes,Private,72.6,Good
+STU1468,100.0,21.4,3.92,85.9,78.3,7.3,3.0,2,Masters,Yes,No,Private,98.1,Excellent
+STU1469,92.0,17.6,3.56,93.6,97.0,10.0,8.1,2,Masters,Yes,No,Private,96.9,Excellent
+STU1470,79.0,1.0,2.08,50.2,60.4,8.8,11.8,7,Bachelors,Yes,Yes,Public,52.2,At Risk
+STU1471,68.4,13.6,3.01,88.3,90.4,7.9,5.9,15,High School,Yes,No,Public,74.3,Good
+STU1472,72.4,10.5,2.07,70.7,84.8,7.4,9.0,13,Bachelors,Yes,No,Private,63.0,Average
+STU1473,69.9,11.0,2.74,86.8,68.8,7.3,8.4,8,Masters,Yes,No,Public,60.3,Average
+STU1474,66.5,20.2,3.11,69.1,85.8,5.9,3.3,14,Bachelors,No,No,Public,64.3,Average
+STU1475,88.3,10.3,3.11,89.0,77.9,5.1,5.3,4,Bachelors,Yes,No,Public,84.1,Good
+STU1476,58.9,7.8,2.1,46.2,56.0,6.1,1.2,14,PhD,Yes,No,Public,47.4,At Risk
+STU1477,79.1,6.0,3.78,83.1,90.4,7.0,4.6,8,High School,Yes,No,Public,77.3,Good
+STU1478,67.5,5.7,2.35,56.8,61.3,4.7,3.3,10,Bachelors,Yes,No,Public,57.0,Average
+STU1479,74.6,11.2,2.6,66.7,73.7,6.5,4.0,9,Bachelors,Yes,No,Public,61.3,Average
+STU1480,100.0,22.4,4.0,93.0,100.0,6.8,2.9,0,Bachelors,Yes,No,Public,94.4,Excellent
+STU1481,86.6,19.0,2.45,64.2,65.1,6.9,4.3,4,Masters,No,No,Public,63.2,Average
+STU1482,100.0,23.3,3.28,81.2,96.9,6.3,6.8,0,Bachelors,Yes,No,Private,83.8,Good
+STU1483,89.5,13.8,2.71,72.5,69.0,6.7,4.8,2,Bachelors,Yes,Yes,Public,78.5,Good
+STU1484,97.2,13.9,3.6,89.6,93.2,9.1,0.0,4,High School,Yes,Yes,Public,89.2,Excellent
+STU1485,81.5,17.4,2.59,81.7,80.4,7.9,2.9,8,Masters,No,No,Public,76.7,Good
+STU1486,83.3,12.1,2.98,79.3,80.0,6.5,0.5,10,High School,Yes,Yes,Public,71.4,Good
+STU1487,80.0,5.8,2.23,69.7,60.4,7.0,6.0,7,High School,Yes,No,Public,59.6,Average
+STU1488,86.9,7.2,3.17,65.1,74.9,7.1,6.8,4,Bachelors,No,Yes,Public,57.5,Average
+STU1489,71.2,7.2,2.33,63.4,78.3,6.2,6.0,14,Bachelors,Yes,No,Private,59.7,Average
+STU1490,84.7,19.4,3.52,95.0,100.0,6.2,2.8,5,PhD,Yes,No,Public,92.2,Excellent
+STU1491,83.9,28.1,3.26,92.8,94.2,8.3,6.0,6,Masters,Yes,Yes,Private,89.8,Excellent
+STU1492,88.9,14.9,2.5,69.2,72.9,6.6,3.7,6,Masters,Yes,Yes,Public,71.9,Good
+STU1493,78.7,8.3,2.21,71.0,78.4,5.8,1.7,6,Bachelors,No,No,Public,58.1,Average
+STU1494,79.9,9.7,2.91,74.0,100.0,7.1,7.5,9,Bachelors,Yes,No,Public,82.2,Good
+STU1495,73.4,14.1,2.24,63.7,75.8,7.2,7.7,11,PhD,Yes,No,Public,57.6,Average
+STU1496,79.1,9.3,3.51,89.3,100.0,4.8,8.1,10,Bachelors,Yes,Yes,Private,83.7,Good
+STU1497,75.2,7.2,1.68,58.9,51.4,7.1,3.3,11,Masters,Yes,Yes,Private,48.3,At Risk
+STU1498,79.9,15.2,3.5,79.1,74.1,8.1,8.9,10,Bachelors,Yes,Yes,Public,75.4,Good
+STU1499,57.3,6.0,1.15,42.4,63.3,7.6,3.7,16,High School,No,Yes,Public,36.6,At Risk
+STU1500,76.6,5.3,2.1,54.5,66.3,9.7,7.2,7,Bachelors,Yes,No,Private,50.0,At Risk
+STU1501,88.5,21.7,3.21,79.3,84.7,8.5,3.6,8,High School,No,Yes,Public,78.9,Good
+STU1502,77.0,17.8,3.17,87.6,79.3,8.8,4.5,6,High School,Yes,Yes,Public,83.7,Good
+STU1503,85.1,6.3,2.5,70.3,80.3,10.0,0.0,3,High School,Yes,No,Public,59.3,Average
+STU1504,64.4,14.6,1.21,61.4,74.1,8.0,4.3,15,High School,Yes,No,Public,55.5,Average
+STU1505,53.1,1.0,1.3,48.4,62.0,7.3,5.5,21,Bachelors,Yes,No,Public,31.6,At Risk
+STU1506,77.8,14.0,3.22,77.0,90.3,8.2,3.9,9,Masters,Yes,No,Public,76.1,Good
+STU1507,100.0,13.0,4.0,82.7,100.0,6.5,10.6,2,Bachelors,Yes,No,Private,90.2,Excellent
+STU1508,85.9,20.7,3.18,77.8,79.5,7.2,1.6,2,Masters,Yes,Yes,Public,85.3,Excellent
+STU1509,66.5,17.1,2.9,72.3,85.6,6.4,3.5,12,Bachelors,Yes,Yes,Public,74.7,Good
+STU1510,90.8,15.2,3.05,75.1,90.0,7.6,2.4,0,High School,Yes,No,Public,81.1,Good
+STU1511,64.4,8.5,1.79,61.9,51.8,6.4,3.5,15,High School,Yes,No,Private,50.1,At Risk
+STU1512,96.5,14.2,1.89,75.4,64.5,6.3,8.4,0,PhD,Yes,No,Public,69.0,Average
+STU1513,82.8,10.6,3.13,96.6,84.0,7.6,9.8,4,Bachelors,Yes,Yes,Private,81.9,Good
+STU1514,61.2,15.1,2.76,66.9,75.3,6.9,3.0,16,PhD,Yes,No,Public,55.8,Average
+STU1515,91.9,12.9,2.93,90.7,86.0,4.9,3.0,5,Bachelors,Yes,No,Public,70.9,Good
+STU1516,100.0,11.8,3.08,96.2,92.3,5.4,1.6,0,Masters,Yes,No,Private,97.8,Excellent
+STU1517,100.0,21.1,3.01,83.4,92.6,5.8,9.2,1,Masters,No,No,Private,71.8,Good
+STU1518,92.6,14.3,2.29,79.9,84.1,6.1,8.7,4,PhD,Yes,Yes,Public,84.1,Good
+STU1519,80.5,13.9,3.56,89.8,68.1,7.6,4.9,7,High School,Yes,Yes,Public,79.8,Good
+STU1520,100.0,17.0,3.28,86.7,97.6,7.4,0.9,0,PhD,No,No,Public,94.4,Excellent
+STU1521,67.3,5.7,2.68,65.9,74.8,8.3,1.1,13,Bachelors,Yes,No,Public,45.8,At Risk
+STU1522,76.5,12.3,1.87,59.0,53.4,8.0,5.7,10,Masters,Yes,Yes,Private,58.0,Average
+STU1523,81.9,14.5,3.35,65.9,85.5,8.3,6.9,8,Bachelors,Yes,No,Private,80.6,Good
+STU1524,74.6,13.7,3.42,78.4,67.6,7.8,0.0,10,Bachelors,Yes,No,Public,76.1,Good
+STU1525,87.8,22.7,4.0,89.1,93.0,7.3,4.2,3,Bachelors,Yes,No,Private,92.8,Excellent
+STU1526,86.3,10.6,2.64,69.8,89.6,8.4,10.2,6,Masters,Yes,Yes,Public,62.0,Average
+STU1527,100.0,24.1,3.32,93.3,100.0,8.2,4.5,0,High School,Yes,No,Private,88.7,Excellent
+STU1528,85.6,12.2,2.74,63.2,71.2,7.5,9.8,5,Bachelors,No,Yes,Private,74.1,Good
+STU1529,72.0,13.2,3.02,83.1,86.0,8.6,7.2,10,Bachelors,Yes,No,Private,73.7,Good
+STU1530,92.5,15.6,3.72,97.3,100.0,4.4,1.8,2,Masters,Yes,Yes,Private,94.1,Excellent
+STU1531,72.2,15.9,2.62,70.2,78.1,6.8,4.3,12,Bachelors,Yes,No,Private,68.9,Average
+STU1532,81.8,5.3,2.32,65.9,72.1,6.7,4.8,4,Masters,Yes,No,Public,55.8,Average
+STU1533,88.8,12.6,2.53,65.9,76.3,8.4,2.2,2,Bachelors,Yes,Yes,Public,72.8,Good
+STU1534,95.4,14.7,2.59,84.4,99.6,8.9,2.2,1,Bachelors,No,Yes,Public,79.2,Good
+STU1535,61.9,1.2,1.81,55.7,72.6,5.4,9.9,17,Bachelors,Yes,No,Private,41.4,At Risk
+STU1536,62.8,13.1,3.52,80.3,74.1,8.7,2.2,16,Masters,Yes,No,Public,67.4,Average
+STU1537,61.5,16.8,2.07,68.7,80.3,5.8,8.5,12,Masters,No,No,Private,50.2,At Risk
+STU1538,100.0,19.1,3.41,85.2,99.0,5.8,3.8,2,Bachelors,Yes,No,Public,86.0,Excellent
+STU1539,58.0,1.0,1.25,32.9,56.0,6.8,5.1,18,High School,Yes,No,Private,29.3,At Risk
+STU1540,68.6,10.8,2.46,75.4,81.1,6.7,6.9,10,Bachelors,Yes,No,Public,68.5,Average
+STU1541,82.4,4.8,1.79,63.0,62.2,5.3,3.3,2,High School,Yes,No,Private,53.7,At Risk
+STU1542,86.4,24.8,2.91,76.7,71.3,7.8,7.0,5,High School,Yes,Yes,Private,85.8,Excellent
+STU1543,84.3,15.4,3.16,85.7,81.8,7.9,0.0,8,Masters,Yes,Yes,Public,81.7,Good
+STU1544,77.8,10.5,2.29,74.9,55.9,8.3,6.6,11,Bachelors,Yes,Yes,Public,65.7,Average
+STU1545,78.7,18.2,2.95,84.9,74.5,6.6,0.0,7,Bachelors,Yes,No,Public,73.8,Good
+STU1546,82.7,4.0,2.49,66.1,69.6,7.1,4.5,10,PhD,Yes,Yes,Private,69.9,Average
+STU1547,98.1,14.3,2.76,65.2,68.3,7.1,7.8,0,High School,Yes,No,Private,73.1,Good
+STU1548,77.2,17.4,2.41,60.9,81.8,9.0,7.1,8,High School,No,Yes,Public,59.4,Average
+STU1549,94.5,15.7,3.07,79.4,90.5,4.0,1.2,1,High School,Yes,No,Public,68.1,Average
+STU1550,98.2,8.2,3.53,92.8,84.7,6.0,1.6,3,High School,No,Yes,Public,88.9,Excellent
+STU1551,74.7,13.0,2.79,68.6,76.4,7.1,3.1,12,Masters,Yes,No,Public,62.8,Average
+STU1552,93.5,22.0,2.94,81.9,86.8,5.9,5.8,4,Masters,Yes,Yes,Private,87.2,Excellent
+STU1553,81.9,16.0,2.78,75.0,91.0,6.8,0.0,4,Bachelors,Yes,Yes,Public,89.6,Excellent
+STU1554,76.7,18.4,3.77,84.8,91.1,7.0,5.2,10,High School,Yes,Yes,Private,90.8,Excellent
+STU1555,62.1,9.5,3.19,74.0,77.0,6.3,6.2,15,Bachelors,Yes,No,Private,74.7,Good
+STU1556,70.2,9.1,2.9,63.3,83.5,7.2,4.3,8,High School,Yes,No,Private,61.8,Average
+STU1557,80.4,11.2,3.03,81.7,50.7,7.8,6.8,4,Masters,Yes,Yes,Public,82.1,Good
+STU1558,74.2,14.4,3.08,73.5,66.6,6.8,5.9,12,Bachelors,Yes,No,Public,69.3,Average
+STU1559,73.1,12.1,1.8,77.5,60.6,6.6,3.5,10,High School,Yes,No,Private,63.3,Average
+STU1560,92.0,11.1,2.39,62.4,67.3,6.9,0.0,1,Masters,Yes,No,Public,75.7,Good
+STU1561,70.0,6.7,2.4,75.8,72.2,7.1,5.6,11,Masters,No,No,Private,61.2,Average
+STU1562,84.6,8.5,2.76,83.3,82.9,5.1,2.2,7,Bachelors,No,Yes,Public,71.1,Good
+STU1563,85.2,15.6,2.66,75.3,97.8,7.6,3.4,5,Bachelors,Yes,No,Public,72.5,Good
+STU1564,68.9,3.5,2.06,56.4,66.7,6.6,6.7,9,Bachelors,Yes,No,Private,55.4,Average
+STU1565,89.9,16.0,2.98,74.2,90.4,8.6,9.6,7,High School,Yes,No,Private,71.9,Good
+STU1566,73.9,17.7,3.21,76.4,100.0,7.8,5.1,12,High School,Yes,Yes,Public,84.6,Good
+STU1567,93.3,7.2,2.34,70.4,70.8,8.4,6.9,2,Masters,Yes,No,Private,60.1,Average
+STU1568,70.3,5.5,2.79,74.2,89.3,5.9,0.7,11,PhD,Yes,Yes,Public,70.5,Good
+STU1569,100.0,15.0,2.83,66.5,83.8,6.7,6.0,1,Bachelors,No,No,Public,69.5,Average
+STU1570,83.3,16.1,3.94,100.0,97.8,5.7,5.0,4,Bachelors,Yes,Yes,Public,99.6,Excellent
+STU1571,78.9,11.3,1.9,63.0,70.3,6.3,9.0,9,Bachelors,Yes,Yes,Public,59.4,Average
+STU1572,80.9,15.4,2.84,76.6,80.4,8.5,3.5,5,Bachelors,Yes,No,Public,71.2,Good
+STU1573,84.0,14.5,2.54,67.8,80.1,8.8,4.5,6,High School,Yes,No,Public,65.0,Average
+STU1574,69.1,5.6,2.95,67.4,62.3,5.8,8.5,10,Bachelors,Yes,Yes,Public,56.0,Average
+STU1575,84.7,9.0,3.35,78.5,80.8,6.6,4.9,4,PhD,Yes,No,Public,82.4,Good
+STU1576,72.5,4.2,2.15,62.1,71.7,7.0,1.8,13,Masters,Yes,No,Public,48.2,At Risk
+STU1577,86.3,20.9,3.11,83.0,91.9,7.8,13.1,5,PhD,No,No,Public,78.4,Good
+STU1578,91.5,20.1,3.61,93.2,87.9,5.1,1.9,4,High School,Yes,No,Public,88.2,Excellent
+STU1579,74.4,2.4,2.32,65.3,72.8,5.3,5.0,6,Bachelors,Yes,Yes,Public,66.2,Average
+STU1580,100.0,11.1,3.56,91.7,91.7,7.7,6.3,0,Bachelors,No,Yes,Public,91.4,Excellent
+STU1581,60.7,7.6,1.81,55.1,64.9,4.9,6.0,16,High School,Yes,No,Public,41.6,At Risk
+STU1582,86.1,8.2,2.25,67.8,59.2,6.6,4.6,6,High School,Yes,Yes,Private,65.5,Average
+STU1583,77.7,5.3,1.84,59.3,68.2,7.3,4.6,5,Masters,Yes,No,Private,46.4,At Risk
+STU1584,75.2,18.8,1.92,73.6,70.5,7.6,4.5,10,Bachelors,Yes,No,Private,61.2,Average
+STU1585,76.2,16.1,3.48,88.4,100.0,6.9,1.7,10,Bachelors,Yes,No,Private,82.3,Good
+STU1586,95.0,23.7,4.0,95.4,100.0,6.7,11.9,4,High School,Yes,Yes,Public,92.9,Excellent
+STU1587,73.9,9.5,2.59,65.0,53.1,8.1,4.5,9,Bachelors,Yes,No,Private,52.0,At Risk
+STU1588,89.2,7.6,1.83,60.3,66.6,7.4,7.1,0,High School,Yes,No,Public,64.2,Average
+STU1589,86.0,10.8,3.09,77.8,71.2,6.4,4.2,4,High School,Yes,Yes,Private,77.6,Good
+STU1590,100.0,29.8,4.0,99.5,92.2,7.1,4.1,0,Bachelors,Yes,Yes,Private,100.0,Excellent
+STU1591,77.4,12.0,1.6,58.5,81.2,7.5,3.8,10,Bachelors,No,Yes,Private,54.5,At Risk
+STU1592,98.8,17.8,2.98,86.6,66.4,9.1,0.4,0,PhD,Yes,No,Public,82.7,Good
+STU1593,96.9,23.8,3.95,98.7,80.9,8.0,4.7,0,Bachelors,Yes,No,Public,100.0,Excellent
+STU1594,89.5,1.1,1.84,66.9,52.4,8.5,3.9,7,High School,Yes,No,Public,49.7,At Risk
+STU1595,66.7,13.0,1.5,53.3,67.4,6.4,8.8,13,High School,Yes,Yes,Public,51.4,At Risk
+STU1596,71.5,7.3,2.5,74.2,79.8,6.5,1.5,12,Masters,Yes,No,Private,60.1,Average
+STU1597,66.7,11.9,2.45,54.4,76.9,6.8,3.4,10,High School,Yes,Yes,Public,58.7,Average
+STU1598,100.0,9.3,3.25,90.8,98.3,6.9,2.4,0,High School,Yes,Yes,Public,95.4,Excellent
+STU1599,91.4,4.9,2.79,61.1,62.9,5.9,9.7,6,Bachelors,Yes,Yes,Public,67.6,Average
+STU1600,63.9,6.4,1.72,48.3,71.2,8.6,2.5,14,High School,Yes,No,Public,49.2,At Risk
+STU1601,97.6,11.7,3.12,83.1,80.3,8.1,6.9,1,Bachelors,Yes,No,Public,83.5,Good
+STU1602,83.3,1.4,2.69,63.0,79.3,6.7,8.2,4,Bachelors,Yes,No,Public,59.9,Average
+STU1603,100.0,21.2,3.44,80.5,78.1,7.8,4.7,0,High School,Yes,No,Public,83.8,Good
+STU1604,62.7,19.7,2.36,65.7,71.5,7.4,0.9,12,Masters,No,Yes,Private,54.0,At Risk
+STU1605,74.2,16.4,2.53,77.2,73.7,7.9,1.0,12,Bachelors,Yes,No,Private,62.2,Average
+STU1606,82.4,14.3,2.48,70.8,95.2,5.6,7.9,12,Bachelors,Yes,Yes,Private,70.0,Good
+STU1607,70.7,16.5,3.44,77.1,70.2,6.9,1.3,12,High School,Yes,No,Public,70.3,Good
+STU1608,95.4,19.0,3.1,80.3,83.0,7.0,6.4,1,Bachelors,Yes,No,Public,91.5,Excellent
+STU1609,65.2,10.5,1.94,63.5,49.4,7.8,5.6,9,High School,Yes,Yes,Public,62.9,Average
+STU1610,93.2,13.9,3.48,93.4,88.7,6.4,6.4,0,Bachelors,Yes,Yes,Public,89.1,Excellent
+STU1611,94.4,8.5,1.6,50.1,74.9,4.2,6.7,5,High School,Yes,Yes,Public,56.7,Average
+STU1612,80.8,15.4,2.29,83.8,93.3,5.9,2.3,5,PhD,Yes,Yes,Public,76.5,Good
+STU1613,66.1,9.1,2.16,55.7,57.7,7.0,2.2,12,High School,Yes,No,Private,53.8,At Risk
+STU1614,86.9,14.4,3.09,86.4,92.0,7.2,7.4,6,PhD,Yes,Yes,Public,91.3,Excellent
+STU1615,84.0,8.8,2.47,64.6,83.1,9.0,3.2,9,PhD,No,No,Private,68.4,Average
+STU1616,66.0,13.4,1.98,59.3,48.1,7.8,0.0,13,Bachelors,No,No,Public,45.3,At Risk
+STU1617,82.4,21.7,3.48,100.0,91.6,7.2,7.2,6,Bachelors,Yes,No,Public,98.1,Excellent
+STU1618,93.6,16.2,3.31,86.9,90.1,7.1,2.0,3,Bachelors,Yes,No,Private,77.2,Good
+STU1619,80.2,18.0,2.68,72.7,69.0,8.4,6.6,6,PhD,Yes,No,Private,80.1,Good
+STU1620,75.9,17.8,3.56,84.0,81.1,6.4,9.5,8,Bachelors,Yes,Yes,Private,82.6,Good
+STU1621,67.2,18.3,1.87,57.4,82.8,6.9,5.3,13,Bachelors,Yes,Yes,Private,61.5,Average
+STU1622,95.8,15.6,3.14,88.8,66.3,5.8,8.3,2,High School,Yes,No,Public,69.4,Average
+STU1623,87.9,28.9,3.43,91.0,79.0,8.7,5.7,8,Masters,Yes,No,Private,87.8,Excellent
+STU1624,69.9,4.8,2.73,58.9,71.1,7.6,10.1,12,High School,Yes,No,Private,61.7,Average
+STU1625,84.5,12.0,2.8,70.0,90.1,6.3,1.9,8,High School,Yes,Yes,Public,68.9,Average
+STU1626,77.6,12.5,2.79,70.5,66.1,7.0,5.2,7,High School,Yes,No,Public,70.5,Good
+STU1627,85.1,12.9,2.92,81.3,66.8,7.7,7.3,7,Bachelors,Yes,No,Public,75.1,Good
+STU1628,81.4,27.9,4.0,87.1,93.3,6.8,4.6,6,Masters,Yes,No,Private,98.8,Excellent
+STU1629,65.6,5.3,1.97,71.2,77.1,6.5,8.8,14,Masters,Yes,Yes,Private,60.5,Average
+STU1630,63.9,6.2,1.44,55.2,75.5,6.3,3.9,15,High School,Yes,Yes,Private,43.1,At Risk
+STU1631,94.8,25.5,4.0,86.4,79.8,7.5,11.6,2,Bachelors,Yes,No,Public,91.0,Excellent
+STU1632,100.0,27.6,4.0,95.7,100.0,6.7,11.8,4,Masters,Yes,No,Public,100.0,Excellent
+STU1633,67.5,6.9,2.24,75.4,62.9,6.6,6.1,15,Bachelors,Yes,Yes,Public,64.0,Average
+STU1634,68.8,10.6,1.93,51.4,67.9,5.6,6.9,14,High School,Yes,Yes,Public,48.7,At Risk
+STU1635,89.2,17.1,2.88,70.9,65.4,7.2,8.9,5,Bachelors,Yes,No,Public,83.6,Good
+STU1636,83.9,14.4,2.72,77.9,68.2,6.9,1.5,9,Bachelors,No,No,Public,73.9,Good
+STU1637,81.6,13.1,2.82,76.8,70.1,6.7,1.1,4,PhD,Yes,No,Public,77.4,Good
+STU1638,71.7,9.0,2.15,56.9,65.5,7.3,9.1,13,Bachelors,Yes,No,Public,54.3,At Risk
+STU1639,79.4,15.3,3.69,93.6,87.3,8.0,6.0,6,High School,Yes,Yes,Private,94.5,Excellent
+STU1640,85.8,18.2,2.82,89.0,88.3,7.9,4.5,4,Masters,Yes,Yes,Public,91.7,Excellent
+STU1641,80.6,6.4,1.82,60.5,62.3,7.7,5.2,8,High School,Yes,No,Public,42.7,At Risk
+STU1642,86.9,12.3,3.24,75.2,72.0,6.8,0.0,7,Masters,Yes,No,Public,75.4,Good
+STU1643,91.4,17.5,4.0,92.8,100.0,6.4,4.6,1,Bachelors,Yes,Yes,Private,97.5,Excellent
+STU1644,79.0,10.4,2.42,69.2,79.3,5.9,2.9,7,High School,No,No,Private,58.4,Average
+STU1645,80.9,12.5,2.21,62.0,86.1,6.4,8.0,7,Bachelors,Yes,Yes,Public,64.5,Average
+STU1646,77.4,12.2,2.06,75.7,69.4,7.1,8.3,8,High School,Yes,Yes,Private,59.9,Average
+STU1647,91.6,16.7,3.2,91.2,68.4,6.2,7.0,5,High School,Yes,No,Public,72.2,Good
+STU1648,72.0,7.5,1.51,54.5,59.5,7.2,6.4,17,Bachelors,Yes,Yes,Public,55.4,Average
+STU1649,91.4,10.9,2.81,83.3,92.7,6.0,0.6,4,Masters,Yes,Yes,Public,83.0,Good
+STU1650,91.5,17.8,2.87,87.9,75.5,5.2,7.0,2,Masters,Yes,No,Public,68.7,Average
+STU1651,100.0,20.1,3.64,100.0,95.4,8.0,7.2,0,Bachelors,Yes,No,Public,95.6,Excellent
+STU1652,72.1,10.3,2.84,80.3,67.5,6.6,9.1,10,High School,Yes,No,Public,71.0,Good
+STU1653,88.0,22.7,3.66,78.7,100.0,6.1,11.8,3,Bachelors,Yes,No,Public,82.5,Good
+STU1654,71.9,1.0,2.48,56.0,56.1,5.8,0.0,12,Bachelors,No,Yes,Public,50.6,At Risk
+STU1655,82.9,12.1,3.34,82.1,76.9,7.6,4.0,7,High School,Yes,No,Public,82.8,Good
+STU1656,74.5,18.9,2.78,75.6,87.1,8.7,2.9,9,Masters,Yes,Yes,Public,69.0,Average
+STU1657,70.6,1.3,2.31,72.4,50.3,6.6,5.7,15,PhD,Yes,Yes,Public,55.5,Average
+STU1658,79.2,18.8,3.31,94.2,92.6,6.9,5.2,7,High School,Yes,No,Public,84.2,Good
+STU1659,86.3,25.3,3.65,85.5,97.0,8.3,4.5,5,Masters,No,Yes,Public,83.2,Good
+STU1660,76.4,9.9,2.18,64.0,83.6,5.0,8.4,10,Bachelors,No,No,Public,47.3,At Risk
+STU1661,78.2,6.7,2.15,54.0,65.8,9.4,1.8,10,High School,No,No,Public,41.8,At Risk
+STU1662,83.6,18.0,2.46,69.6,76.2,9.9,2.0,9,Bachelors,No,No,Public,59.2,Average
+STU1663,96.6,6.8,2.85,70.6,57.9,4.0,2.0,2,High School,Yes,Yes,Public,66.4,Average
+STU1664,80.6,15.4,3.02,83.9,73.0,7.0,4.1,9,High School,Yes,Yes,Public,83.6,Good
+STU1665,78.7,9.6,2.91,67.2,67.4,6.3,1.4,7,PhD,Yes,No,Public,67.9,Average
+STU1666,67.5,3.2,1.97,37.8,65.0,6.8,5.0,14,Bachelors,Yes,No,Public,42.8,At Risk
+STU1667,70.6,2.1,1.89,43.5,69.1,6.6,4.7,13,High School,Yes,No,Public,38.6,At Risk
+STU1668,90.0,16.7,3.35,78.9,97.8,8.0,2.8,7,Bachelors,Yes,No,Public,85.3,Excellent
+STU1669,96.2,15.9,2.43,74.0,76.2,7.0,7.9,0,PhD,Yes,Yes,Private,79.6,Good
+STU1670,52.6,1.0,1.52,49.4,60.3,6.1,5.0,16,Bachelors,Yes,Yes,Public,34.7,At Risk
+STU1671,96.4,10.8,3.59,79.1,83.3,6.9,8.5,3,PhD,Yes,No,Public,92.5,Excellent
+STU1672,86.2,9.4,2.8,63.8,76.1,7.7,4.6,0,Masters,No,No,Public,55.3,Average
+STU1673,61.8,11.6,2.24,60.2,75.2,5.7,5.1,15,Bachelors,Yes,Yes,Private,47.6,At Risk
+STU1674,77.7,15.4,1.71,53.9,60.3,5.2,3.5,10,Masters,Yes,No,Public,53.3,At Risk
+STU1675,100.0,18.5,2.94,80.3,89.5,9.4,5.2,0,Bachelors,Yes,No,Private,82.3,Good
+STU1676,77.3,12.8,2.4,65.3,71.1,6.4,7.4,8,Masters,Yes,No,Public,55.8,Average
+STU1677,100.0,27.2,4.0,100.0,94.2,6.9,3.9,0,Bachelors,Yes,Yes,Public,99.6,Excellent
+STU1678,70.0,13.8,3.71,75.2,88.8,6.6,6.8,10,High School,Yes,No,Public,69.9,Average
+STU1679,74.0,13.0,3.56,80.0,90.9,7.7,2.7,9,High School,Yes,No,Private,82.8,Good
+STU1680,90.0,7.9,2.19,63.1,66.4,9.1,7.6,3,Bachelors,Yes,No,Private,67.6,Average
+STU1681,84.7,23.0,3.55,97.7,93.3,7.8,3.4,4,Masters,Yes,Yes,Private,100.0,Excellent
+STU1682,77.3,4.4,3.69,78.4,79.2,5.4,7.8,8,Masters,Yes,No,Public,62.6,Average
+STU1683,94.7,22.2,3.38,96.6,91.3,5.5,5.4,2,Bachelors,Yes,No,Private,86.0,Excellent
+STU1684,72.9,8.6,2.6,61.1,86.7,6.6,9.9,14,High School,Yes,No,Public,49.6,At Risk
+STU1685,74.1,9.2,1.91,63.5,81.5,6.8,1.6,9,High School,Yes,Yes,Public,66.3,Average
+STU1686,84.6,18.5,2.68,74.8,80.9,5.1,0.6,6,Masters,Yes,Yes,Public,76.3,Good
+STU1687,78.3,13.3,2.91,71.1,100.0,8.0,3.3,7,Bachelors,Yes,No,Private,74.9,Good
+STU1688,86.6,16.7,3.74,89.6,86.7,5.9,0.9,4,Masters,Yes,Yes,Public,90.2,Excellent
+STU1689,79.5,10.3,2.05,76.2,63.3,8.8,0.9,5,High School,Yes,Yes,Public,64.6,Average
+STU1690,87.1,13.0,2.81,67.6,66.3,9.2,7.1,2,Bachelors,Yes,No,Public,62.3,Average
+STU1691,95.8,12.4,3.38,83.2,78.8,6.8,5.2,0,PhD,No,Yes,Public,87.9,Excellent
+STU1692,73.9,4.8,2.44,48.6,51.9,7.6,3.7,10,High School,No,No,Public,43.7,At Risk
+STU1693,98.5,13.4,2.98,70.3,85.9,5.7,4.0,2,High School,Yes,No,Private,68.4,Average
+STU1694,55.8,8.6,1.0,39.7,48.9,7.8,3.3,14,Bachelors,Yes,No,Public,36.8,At Risk
+STU1695,91.4,9.6,2.3,68.5,77.2,6.5,10.3,2,Bachelors,Yes,Yes,Public,66.5,Average
+STU1696,65.1,11.5,2.22,61.0,73.3,5.8,2.9,11,PhD,No,No,Public,55.0,Average
+STU1697,74.2,1.4,1.03,44.2,47.6,6.8,1.1,9,PhD,Yes,No,Public,34.7,At Risk
+STU1698,67.9,5.7,2.48,53.9,73.8,6.6,7.7,14,Masters,Yes,No,Public,56.5,Average
+STU1699,92.3,16.4,2.19,67.4,75.6,6.7,4.5,2,High School,Yes,Yes,Public,72.6,Good
+STU1700,85.6,11.2,2.36,74.0,68.2,8.2,11.5,5,Bachelors,Yes,Yes,Public,64.0,Average
+STU1701,82.3,16.0,3.27,72.7,84.8,6.2,3.6,9,Masters,Yes,No,Public,76.3,Good
+STU1702,75.2,16.8,3.09,73.4,53.2,9.1,7.8,10,Bachelors,Yes,Yes,Private,72.0,Good
+STU1703,80.3,5.1,2.49,67.8,56.3,5.6,8.6,6,PhD,Yes,No,Public,61.4,Average
+STU1704,91.0,10.1,2.77,69.6,70.0,9.0,3.6,4,Bachelors,Yes,Yes,Public,76.2,Good
+STU1705,90.3,17.8,3.64,92.0,89.8,5.9,2.9,2,High School,Yes,Yes,Private,88.3,Excellent
+STU1706,74.1,8.6,1.91,48.3,58.3,7.1,7.5,11,Bachelors,Yes,No,Public,51.4,At Risk
+STU1707,81.1,10.1,2.36,72.6,63.3,6.5,7.0,8,Masters,No,No,Private,54.1,At Risk
+STU1708,87.9,24.9,3.21,84.9,71.6,6.7,0.8,2,High School,Yes,No,Private,82.4,Good
+STU1709,68.5,13.5,2.56,69.1,77.4,8.0,1.7,12,Bachelors,No,No,Private,60.2,Average
+STU1710,80.2,5.2,3.36,87.1,89.1,8.8,0.0,7,Masters,Yes,No,Public,83.6,Good
+STU1711,84.0,14.4,2.57,71.4,81.9,8.5,7.0,7,High School,Yes,No,Private,69.2,Average
+STU1712,98.9,16.3,3.41,81.4,85.5,6.6,4.4,2,Bachelors,No,Yes,Public,88.0,Excellent
+STU1713,87.7,8.5,2.47,78.7,51.7,7.3,4.7,6,Masters,Yes,Yes,Public,62.5,Average
+STU1714,88.9,14.1,1.82,82.4,71.7,6.2,0.0,4,Masters,Yes,Yes,Private,71.9,Good
+STU1715,82.8,11.9,3.15,71.8,71.7,6.0,1.8,8,Bachelors,Yes,No,Public,64.2,Average
+STU1716,78.4,7.3,1.11,54.0,61.2,5.8,3.7,7,PhD,Yes,No,Private,61.3,Average
+STU1717,62.7,8.7,1.77,65.8,62.3,6.6,3.1,12,PhD,Yes,No,Public,50.4,At Risk
+STU1718,86.4,13.6,3.59,86.6,99.5,7.4,5.6,0,Bachelors,Yes,No,Public,90.0,Excellent
+STU1719,71.6,7.2,2.55,69.4,82.4,4.9,7.0,11,High School,No,No,Public,56.6,Average
+STU1720,62.1,22.0,1.77,67.8,57.4,7.0,12.2,13,Masters,Yes,No,Private,49.0,At Risk
+STU1721,84.2,9.3,2.41,65.6,83.8,8.8,5.1,7,High School,Yes,No,Public,60.8,Average
+STU1722,93.3,18.5,3.83,94.6,96.2,8.4,8.7,0,Masters,No,No,Private,95.4,Excellent
+STU1723,68.8,1.0,1.0,43.6,46.0,6.4,2.6,11,Bachelors,Yes,Yes,Public,34.1,At Risk
+STU1724,74.2,6.8,2.42,57.7,70.8,5.5,0.0,11,Bachelors,Yes,No,Private,40.8,At Risk
+STU1725,76.3,4.6,2.32,57.6,66.7,7.6,4.1,7,Bachelors,Yes,Yes,Public,55.4,Average
+STU1726,99.4,17.6,3.24,80.3,79.2,4.4,0.2,1,Bachelors,Yes,No,Private,84.7,Good
+STU1727,84.0,19.0,2.8,84.7,85.5,8.4,5.2,5,PhD,No,No,Public,82.6,Good
+STU1728,92.2,18.6,2.92,88.8,88.2,6.9,2.8,3,High School,Yes,Yes,Public,93.0,Excellent
+STU1729,65.8,10.4,2.53,75.1,63.8,9.2,0.0,14,PhD,Yes,Yes,Private,58.9,Average
+STU1730,75.8,1.0,2.49,63.3,65.9,5.1,10.6,11,High School,Yes,No,Public,53.9,At Risk
+STU1731,91.8,23.3,2.49,80.4,75.5,8.2,3.5,3,Masters,Yes,No,Public,79.5,Good
+STU1732,76.5,7.9,2.74,78.2,84.7,7.0,0.1,7,PhD,Yes,Yes,Private,83.1,Good
+STU1733,87.1,22.3,2.85,83.4,83.3,6.7,8.0,4,Bachelors,No,Yes,Private,82.3,Good
+STU1734,74.8,16.8,3.2,81.7,77.7,5.5,2.9,11,High School,Yes,No,Private,62.5,Average
+STU1735,79.6,16.8,2.53,65.8,84.5,7.8,8.6,6,Masters,Yes,No,Private,74.9,Good
+STU1736,73.2,9.9,3.5,73.1,68.1,7.9,2.9,10,Masters,Yes,No,Private,68.9,Average
+STU1737,100.0,17.2,3.27,78.2,77.2,9.2,3.5,0,Bachelors,Yes,Yes,Public,82.0,Good
+STU1738,98.5,14.5,2.89,84.9,64.4,8.3,6.3,0,Bachelors,Yes,No,Public,73.5,Good
+STU1739,73.1,5.8,1.72,71.0,66.6,6.4,7.0,8,Masters,Yes,No,Private,66.9,Average
+STU1740,80.6,1.8,1.33,31.0,42.3,5.9,7.6,4,High School,Yes,No,Public,27.9,At Risk
+STU1741,88.8,8.3,2.95,86.7,89.8,5.5,4.9,5,Bachelors,No,No,Public,83.0,Good
+STU1742,100.0,23.4,3.54,92.1,94.2,8.8,6.8,2,Bachelors,Yes,No,Public,91.4,Excellent
+STU1743,71.3,8.0,1.86,66.7,73.3,6.2,7.5,8,High School,Yes,No,Public,51.0,At Risk
+STU1744,68.5,2.4,1.06,51.3,46.4,8.8,5.8,13,Masters,Yes,Yes,Private,47.7,At Risk
+STU1745,79.3,10.9,2.77,85.1,78.4,7.7,4.8,10,Bachelors,Yes,Yes,Public,77.2,Good
+STU1746,93.3,18.8,2.73,86.0,100.0,7.5,0.7,4,PhD,Yes,No,Private,86.9,Excellent
+STU1747,100.0,17.1,3.58,83.6,100.0,6.7,7.1,0,Bachelors,Yes,Yes,Private,87.3,Excellent
+STU1748,85.4,5.2,2.82,73.7,93.3,7.9,5.3,4,Bachelors,Yes,No,Public,70.0,Good
+STU1749,94.8,13.2,2.34,76.3,77.5,7.1,3.9,2,Bachelors,Yes,No,Public,76.6,Good
+STU1750,76.6,11.3,3.06,70.7,58.6,6.7,9.2,9,Bachelors,Yes,No,Public,58.1,Average
+STU1751,84.5,12.2,2.88,84.1,85.3,7.9,0.8,6,Masters,Yes,Yes,Public,77.9,Good
+STU1752,71.3,6.5,2.77,69.8,73.3,6.9,10.3,11,Bachelors,Yes,Yes,Public,61.4,Average
+STU1753,77.1,8.8,1.67,56.7,72.9,6.2,5.1,7,Masters,Yes,No,Public,54.9,At Risk
+STU1754,98.2,15.6,3.75,83.7,93.2,7.8,6.2,1,Bachelors,Yes,No,Private,98.9,Excellent
+STU1755,91.7,16.4,3.91,89.1,95.0,7.0,4.0,4,High School,Yes,Yes,Public,91.1,Excellent
+STU1756,84.7,14.7,3.12,79.4,91.6,7.7,0.0,6,High School,No,No,Public,71.1,Good
+STU1757,98.2,12.7,2.66,63.5,70.8,6.6,4.8,1,Masters,Yes,Yes,Public,87.5,Excellent
+STU1758,86.9,15.2,2.9,76.7,91.9,5.7,6.2,8,Bachelors,Yes,Yes,Private,76.7,Good
+STU1759,74.3,13.9,3.1,62.3,78.9,9.1,7.3,9,Bachelors,Yes,No,Public,64.0,Average
+STU1760,79.5,23.8,2.89,72.6,69.2,8.9,4.6,10,Bachelors,Yes,No,Public,69.6,Average
+STU1761,92.2,20.2,3.59,100.0,100.0,8.1,0.0,2,Bachelors,Yes,No,Private,94.9,Excellent
+STU1762,92.3,17.4,2.98,76.0,100.0,6.7,0.4,5,Masters,Yes,No,Public,80.4,Good
+STU1763,93.3,14.7,3.16,88.2,90.2,6.8,11.6,5,Bachelors,Yes,No,Public,87.1,Excellent
+STU1764,93.5,13.2,3.12,100.0,71.4,8.7,1.8,2,PhD,Yes,Yes,Public,92.2,Excellent
+STU1765,79.1,4.7,2.78,79.5,73.8,6.7,9.6,11,High School,Yes,No,Private,70.7,Good
+STU1766,69.9,9.3,2.04,64.6,64.4,6.4,2.3,12,Bachelors,Yes,Yes,Private,63.4,Average
+STU1767,74.8,15.4,2.98,83.4,92.3,9.3,4.6,8,High School,Yes,No,Public,76.6,Good
+STU1768,71.7,9.7,2.51,57.5,60.0,7.0,7.1,10,Masters,Yes,No,Private,59.8,Average
+STU1769,62.9,6.6,2.0,47.5,63.3,9.1,2.7,16,Bachelors,Yes,No,Private,48.3,At Risk
+STU1770,85.6,23.9,4.0,96.7,97.6,5.5,10.1,7,Bachelors,Yes,Yes,Private,89.5,Excellent
+STU1771,100.0,13.8,3.72,95.8,100.0,7.7,5.4,0,Masters,Yes,No,Private,100.0,Excellent
+STU1772,99.8,16.5,3.49,96.7,88.8,9.5,6.6,0,Bachelors,Yes,No,Private,90.2,Excellent
+STU1773,93.0,9.0,3.03,69.9,65.0,7.1,4.4,3,High School,Yes,No,Public,68.1,Average
+STU1774,93.8,27.0,4.0,97.9,98.4,6.8,7.2,1,Bachelors,Yes,No,Public,94.2,Excellent
+STU1775,89.1,17.0,2.39,76.2,89.4,5.8,10.1,8,High School,Yes,No,Private,64.6,Average
+STU1776,67.9,4.0,3.23,72.1,79.3,8.3,4.8,13,Masters,Yes,No,Public,69.7,Average
+STU1777,80.5,1.3,1.59,54.9,70.6,6.2,10.6,7,Masters,Yes,No,Public,57.5,Average
+STU1778,87.0,14.2,3.14,75.0,77.4,7.0,3.3,7,Masters,Yes,No,Private,73.8,Good
+STU1779,88.2,11.1,3.43,83.9,70.2,5.7,7.6,4,Masters,Yes,No,Private,80.9,Good
+STU1780,74.3,1.2,2.3,64.2,74.6,8.9,6.7,12,Masters,Yes,No,Private,55.3,Average
+STU1781,72.7,21.5,2.88,74.9,81.3,8.4,1.9,7,Bachelors,Yes,No,Private,79.4,Good
+STU1782,67.8,14.0,2.61,74.8,82.1,7.1,5.9,11,High School,Yes,No,Public,79.6,Good
+STU1783,90.9,23.2,3.85,100.0,100.0,5.8,5.2,5,Bachelors,Yes,No,Private,100.0,Excellent
+STU1784,94.7,13.9,3.25,89.2,76.8,8.9,2.6,5,PhD,Yes,No,Private,83.2,Good
+STU1785,88.3,16.3,2.58,68.2,72.6,6.7,6.3,3,PhD,Yes,No,Public,75.4,Good
+STU1786,71.8,12.4,2.89,73.6,82.2,5.8,5.7,9,Masters,No,No,Public,70.0,Good
+STU1787,73.5,11.9,2.94,64.2,72.8,5.1,5.0,11,High School,No,No,Private,58.3,Average
+STU1788,73.8,14.8,2.47,71.1,83.7,6.4,5.0,9,High School,Yes,No,Public,60.7,Average
+STU1789,69.6,1.0,1.97,47.1,64.8,5.4,4.9,11,Masters,No,No,Public,33.8,At Risk
+STU1790,68.5,19.5,2.29,74.9,66.5,6.4,4.1,14,High School,No,Yes,Public,69.1,Average
+STU1791,62.9,10.5,2.58,73.9,70.8,8.0,5.6,13,Bachelors,Yes,Yes,Public,72.8,Good
+STU1792,64.0,13.1,2.35,74.9,66.6,6.7,3.2,10,Bachelors,Yes,Yes,Public,64.9,Average
+STU1793,87.1,10.5,3.21,89.7,92.7,7.5,13.4,3,Bachelors,Yes,No,Private,84.0,Good
+STU1794,74.7,10.6,3.4,77.7,86.0,6.3,0.8,10,Bachelors,Yes,No,Public,78.4,Good
+STU1795,65.8,1.0,1.9,52.8,63.9,7.2,3.4,10,PhD,Yes,No,Private,37.5,At Risk
+STU1796,90.5,13.6,2.92,93.1,79.9,9.3,3.6,3,Masters,Yes,Yes,Public,83.2,Good
+STU1797,78.7,17.8,3.5,82.9,86.6,6.7,11.5,6,Bachelors,Yes,No,Public,90.2,Excellent
+STU1798,89.1,15.7,3.4,73.9,82.0,7.5,1.1,7,Bachelors,Yes,No,Public,79.0,Good
+STU1799,99.9,13.1,3.23,94.5,91.7,5.3,6.5,4,PhD,Yes,No,Private,83.4,Good
+STU1800,78.6,7.5,3.65,83.0,75.1,8.8,6.0,6,Bachelors,Yes,Yes,Private,80.6,Good
+STU1801,69.7,9.0,2.23,78.9,86.0,6.6,6.2,12,Bachelors,Yes,Yes,Public,74.2,Good
+STU1802,83.3,6.0,2.02,69.7,80.0,8.3,9.0,5,Masters,Yes,Yes,Private,53.2,At Risk
+STU1803,82.2,11.5,3.19,78.3,87.9,7.0,9.0,6,High School,Yes,No,Public,75.8,Good
+STU1804,95.2,21.7,3.15,94.6,85.8,7.8,3.8,5,High School,Yes,No,Public,87.1,Excellent
+STU1805,96.8,18.4,3.07,76.5,90.6,7.9,5.8,0,Masters,Yes,Yes,Private,80.0,Good
+STU1806,88.3,23.7,3.85,85.2,76.9,6.6,0.0,4,Bachelors,Yes,No,Public,86.5,Excellent
+STU1807,85.2,10.0,2.74,67.9,74.4,8.4,5.5,4,High School,Yes,Yes,Private,70.3,Good
+STU1808,74.3,8.5,1.78,42.3,65.9,6.2,2.7,12,High School,Yes,No,Public,42.4,At Risk
+STU1809,88.5,11.3,3.09,88.4,76.9,8.0,4.6,0,PhD,Yes,Yes,Private,86.1,Excellent
+STU1810,78.9,6.3,3.19,73.7,85.0,6.7,0.0,7,Bachelors,Yes,Yes,Public,66.5,Average
+STU1811,80.7,18.5,2.3,80.8,85.1,7.5,6.5,7,Bachelors,Yes,Yes,Public,71.4,Good
+STU1812,76.5,9.8,3.15,73.1,65.0,6.6,0.0,8,High School,No,No,Public,59.1,Average
+STU1813,90.5,17.5,3.22,88.3,73.8,7.2,5.7,5,PhD,Yes,No,Private,91.3,Excellent
+STU1814,68.5,7.3,2.57,64.5,87.2,5.9,1.4,14,Masters,No,No,Public,56.7,Average
+STU1815,85.8,9.4,3.06,72.8,79.1,7.4,2.6,3,Bachelors,Yes,Yes,Public,75.8,Good
+STU1816,88.8,10.5,3.08,78.3,77.4,7.2,8.8,8,Bachelors,Yes,No,Public,68.7,Average
+STU1817,66.7,16.8,2.62,75.8,72.7,6.5,7.0,10,Masters,No,No,Public,64.1,Average
+STU1818,94.9,15.5,2.75,76.3,79.5,7.0,8.8,4,Masters,No,No,Public,78.1,Good
+STU1819,100.0,15.9,3.2,82.0,81.2,7.3,10.0,0,Masters,Yes,Yes,Private,90.6,Excellent
+STU1820,81.3,14.0,2.39,62.8,70.8,6.4,2.8,6,PhD,Yes,No,Public,61.9,Average
+STU1821,90.8,16.0,2.59,80.3,98.3,7.0,9.8,3,Bachelors,Yes,No,Public,65.5,Average
+STU1822,95.0,22.9,3.36,84.8,95.0,5.9,0.7,2,Bachelors,Yes,No,Public,83.3,Good
+STU1823,57.2,1.4,2.26,56.6,72.4,9.8,7.5,17,Bachelors,Yes,No,Public,39.7,At Risk
+STU1824,47.4,1.0,1.66,42.4,38.9,8.3,3.7,18,Masters,Yes,No,Public,23.7,At Risk
+STU1825,68.5,1.0,1.36,42.4,53.6,7.4,2.3,12,High School,Yes,No,Public,31.3,At Risk
+STU1826,76.9,16.4,2.35,75.2,90.6,8.4,7.1,7,High School,Yes,Yes,Public,77.5,Good
+STU1827,74.0,13.9,3.06,84.3,82.3,4.8,8.1,8,Masters,Yes,Yes,Private,77.4,Good
+STU1828,80.4,6.2,1.87,68.8,32.9,4.2,8.0,6,Bachelors,Yes,No,Public,54.7,At Risk
+STU1829,97.9,17.6,3.59,98.4,97.5,6.6,5.9,0,Masters,Yes,Yes,Public,92.4,Excellent
+STU1830,46.2,1.0,1.21,51.9,69.1,5.5,5.6,20,High School,No,No,Public,26.3,At Risk
+STU1831,81.3,14.5,3.53,76.2,62.2,6.8,6.8,8,Bachelors,Yes,Yes,Private,67.9,Average
+STU1832,100.0,12.6,3.54,78.7,100.0,7.3,6.1,0,High School,Yes,Yes,Private,87.9,Excellent
+STU1833,62.7,10.3,2.46,62.3,38.4,8.2,6.9,18,Masters,Yes,Yes,Public,48.5,At Risk
+STU1834,86.6,13.0,2.5,80.7,83.4,5.8,5.8,1,Masters,Yes,No,Public,83.1,Good
+STU1835,71.2,18.2,2.48,75.0,70.0,7.6,7.8,12,Bachelors,Yes,No,Public,70.2,Good
+STU1836,79.3,12.8,2.62,76.4,45.1,7.1,0.2,8,Bachelors,Yes,No,Private,71.0,Good
+STU1837,89.1,9.6,2.51,52.0,79.0,7.5,4.8,6,High School,No,Yes,Public,58.3,Average
+STU1838,100.0,23.1,3.98,100.0,100.0,6.5,0.9,1,Masters,No,No,Public,92.5,Excellent
+STU1839,100.0,15.0,3.51,93.7,100.0,8.7,6.1,0,PhD,Yes,No,Public,89.5,Excellent
+STU1840,68.8,7.2,2.77,59.5,80.3,7.0,10.3,12,Masters,Yes,No,Public,59.3,Average
+STU1841,100.0,23.1,4.0,99.9,93.9,9.1,3.7,0,High School,Yes,No,Public,100.0,Excellent
+STU1842,74.6,3.4,3.1,71.2,59.8,6.2,5.6,11,Bachelors,Yes,Yes,Public,65.6,Average
+STU1843,99.2,20.7,4.0,98.5,100.0,8.0,7.5,0,High School,Yes,No,Private,98.4,Excellent
+STU1844,83.5,8.0,2.53,80.0,94.5,7.0,0.0,8,High School,Yes,No,Private,70.4,Good
+STU1845,87.5,14.0,2.44,78.3,90.7,6.7,3.6,5,High School,Yes,Yes,Public,76.5,Good
+STU1846,88.1,9.8,2.7,59.1,62.0,7.8,6.3,4,High School,Yes,No,Public,73.2,Good
+STU1847,100.0,29.2,4.0,96.6,96.2,6.8,0.0,0,High School,Yes,No,Private,100.0,Excellent
+STU1848,77.1,16.9,3.49,73.8,78.5,4.0,2.2,8,Masters,Yes,Yes,Private,76.3,Good
+STU1849,83.8,16.1,2.5,73.6,54.6,4.0,8.6,8,High School,Yes,No,Private,62.4,Average
+STU1850,91.9,17.4,2.99,95.3,88.6,8.6,8.3,9,Masters,Yes,Yes,Private,90.8,Excellent
+STU1851,89.3,7.9,2.92,69.5,78.1,8.5,6.4,6,PhD,Yes,Yes,Public,76.1,Good
+STU1852,77.4,9.7,2.15,58.0,58.6,9.3,7.9,8,Bachelors,Yes,No,Public,51.2,At Risk
+STU1853,77.1,11.0,3.76,79.0,95.3,7.1,5.9,10,Bachelors,Yes,No,Public,75.3,Good
+STU1854,91.0,15.0,3.87,86.3,84.3,5.6,6.9,5,Masters,Yes,No,Public,91.1,Excellent
+STU1855,81.0,16.9,3.13,80.5,75.4,6.6,4.2,6,High School,Yes,No,Public,76.3,Good
+STU1856,85.2,24.2,3.06,78.0,76.4,7.1,5.6,3,Bachelors,Yes,No,Public,86.4,Excellent
+STU1857,79.0,11.7,2.86,76.3,62.0,5.9,3.2,8,Bachelors,Yes,No,Public,75.9,Good
+STU1858,100.0,13.7,2.45,83.7,79.1,9.0,9.1,1,Masters,Yes,No,Public,80.7,Good
+STU1859,57.6,1.7,1.57,59.7,57.7,9.7,9.9,13,Masters,Yes,Yes,Private,44.8,At Risk
+STU1860,84.6,17.0,2.83,69.1,86.7,7.7,9.5,5,Masters,No,No,Public,87.9,Excellent
+STU1861,74.6,10.3,1.8,72.2,71.5,7.1,3.9,11,Masters,Yes,No,Public,62.7,Average
+STU1862,59.9,6.3,2.66,74.5,65.3,5.6,2.2,15,Bachelors,Yes,No,Public,50.9,At Risk
+STU1863,84.5,17.6,2.91,87.3,74.7,8.9,9.2,8,Masters,No,No,Public,73.7,Good
+STU1864,97.2,10.6,3.03,80.9,81.7,7.2,6.9,0,Masters,Yes,Yes,Public,92.8,Excellent
+STU1865,71.7,14.3,2.36,64.0,80.7,6.8,6.2,15,Bachelors,Yes,No,Public,54.7,At Risk
+STU1866,92.6,19.2,3.25,79.1,85.8,7.7,3.2,0,PhD,Yes,No,Public,82.2,Good
+STU1867,45.8,6.9,2.45,53.8,67.1,6.4,6.5,17,Masters,Yes,No,Private,53.8,At Risk
+STU1868,78.2,9.8,2.61,69.9,71.9,7.3,1.8,8,Bachelors,Yes,No,Public,63.9,Average
+STU1869,74.2,21.3,2.71,77.9,65.4,5.4,7.2,8,High School,Yes,No,Public,68.4,Average
+STU1870,74.2,9.1,2.76,81.1,82.7,8.4,9.5,10,High School,Yes,No,Private,74.8,Good
+STU1871,94.1,15.6,2.88,75.7,75.4,7.0,10.3,2,Masters,Yes,No,Public,72.9,Good
+STU1872,70.5,5.1,1.8,57.4,71.3,8.4,7.4,11,High School,Yes,No,Private,42.0,At Risk
+STU1873,86.6,24.3,2.56,79.0,85.9,6.9,0.9,4,Bachelors,Yes,Yes,Public,73.9,Good
+STU1874,79.1,17.3,2.79,72.2,75.6,6.9,5.8,9,Bachelors,Yes,Yes,Public,77.3,Good
+STU1875,48.7,1.4,1.83,54.6,54.9,5.7,11.8,19,Masters,Yes,No,Public,34.9,At Risk
+STU1876,55.2,6.5,1.32,49.3,52.4,8.0,2.5,19,Masters,No,No,Public,31.0,At Risk
+STU1877,90.5,14.1,2.83,78.7,61.4,6.1,5.0,3,Masters,Yes,Yes,Private,72.2,Good
+STU1878,61.1,9.7,2.75,73.3,79.5,6.5,9.6,13,Bachelors,Yes,Yes,Public,63.6,Average
+STU1879,74.2,15.9,2.04,70.3,79.2,7.1,7.1,7,High School,Yes,No,Public,71.1,Good
+STU1880,78.2,14.6,2.51,77.5,86.2,7.2,12.9,8,Bachelors,Yes,No,Public,65.6,Average
+STU1881,99.6,15.0,3.12,75.1,75.1,5.1,2.9,0,High School,Yes,No,Private,72.8,Good
+STU1882,97.0,17.1,3.51,96.1,100.0,6.8,2.1,0,Bachelors,Yes,No,Public,88.2,Excellent
+STU1883,67.5,9.9,1.84,62.2,62.5,8.0,9.0,13,PhD,Yes,No,Public,51.7,At Risk
+STU1884,83.8,8.8,2.26,62.2,56.9,6.7,1.5,3,Bachelors,Yes,No,Private,61.6,Average
+STU1885,66.0,8.3,2.61,65.9,56.6,6.8,4.6,15,Bachelors,Yes,No,Public,67.1,Average
+STU1886,93.5,11.4,3.28,82.7,63.7,7.3,5.0,3,Bachelors,Yes,Yes,Public,83.4,Good
+STU1887,80.4,26.2,3.5,95.7,100.0,7.0,8.4,7,Masters,No,No,Public,89.8,Excellent
+STU1888,88.0,6.3,2.45,62.9,87.2,5.9,7.1,3,Bachelors,No,Yes,Public,68.3,Average
+STU1889,57.1,3.7,1.25,56.7,57.7,7.1,6.6,18,Bachelors,No,Yes,Private,44.4,At Risk
+STU1890,58.3,3.9,2.08,54.7,51.1,8.2,4.0,16,High School,Yes,Yes,Public,41.4,At Risk
+STU1891,73.0,17.2,2.46,69.4,87.4,5.9,9.0,9,Bachelors,No,Yes,Private,78.8,Good
+STU1892,79.8,6.4,2.76,64.4,68.6,6.7,15.0,8,High School,Yes,No,Public,55.9,Average
+STU1893,74.1,7.9,2.67,61.4,71.0,5.5,7.3,7,Bachelors,Yes,No,Public,59.6,Average
+STU1894,87.3,8.8,3.16,68.4,92.8,8.2,5.5,2,Masters,Yes,No,Public,78.2,Good
+STU1895,74.1,13.1,2.71,74.5,81.3,7.0,1.2,8,High School,No,No,Public,67.3,Average
+STU1896,96.5,11.5,3.7,100.0,100.0,6.1,3.2,2,Bachelors,Yes,No,Public,100.0,Excellent
+STU1897,80.2,7.8,2.78,60.0,73.4,7.2,4.5,8,High School,Yes,Yes,Public,60.8,Average
+STU1898,74.1,1.0,2.09,48.9,65.0,5.7,3.5,12,High School,Yes,No,Public,44.7,At Risk
+STU1899,82.1,16.2,2.48,77.7,76.9,5.9,5.2,5,High School,Yes,No,Private,72.9,Good
+STU1900,70.3,3.8,2.55,58.1,43.4,5.4,10.7,12,High School,Yes,No,Public,49.1,At Risk
+STU1901,90.3,8.1,3.15,85.6,79.3,5.9,9.1,3,PhD,Yes,No,Public,77.1,Good
+STU1902,100.0,18.3,2.31,79.8,90.5,8.7,4.7,0,PhD,Yes,Yes,Public,82.8,Good
+STU1903,89.2,6.5,2.52,67.9,82.4,6.3,1.5,5,Masters,Yes,No,Public,69.5,Average
+STU1904,100.0,23.7,3.99,94.5,94.9,7.6,9.3,0,Bachelors,Yes,No,Public,100.0,Excellent
+STU1905,100.0,7.0,2.41,53.6,61.5,6.1,5.0,0,Masters,Yes,No,Private,57.3,Average
+STU1906,100.0,29.5,3.8,91.0,100.0,8.0,0.0,0,Masters,Yes,Yes,Public,100.0,Excellent
+STU1907,84.4,15.4,3.22,88.3,85.8,5.9,7.4,6,Bachelors,Yes,No,Public,85.2,Excellent
+STU1908,77.5,2.7,1.78,64.4,68.9,7.1,8.4,8,High School,Yes,No,Public,51.8,At Risk
+STU1909,73.5,9.2,2.61,81.1,80.4,7.2,0.0,9,Masters,Yes,No,Public,67.6,Average
+STU1910,68.9,10.9,2.33,68.4,58.7,9.8,2.6,9,PhD,Yes,No,Public,60.2,Average
+STU1911,71.1,8.4,2.57,50.6,78.8,7.8,4.9,11,High School,No,Yes,Public,57.8,Average
+STU1912,91.2,14.0,3.24,72.0,50.8,6.4,7.5,2,Bachelors,Yes,No,Public,63.7,Average
+STU1913,85.2,21.2,3.47,95.3,87.7,7.9,3.6,4,Bachelors,No,Yes,Public,92.8,Excellent
+STU1914,78.0,6.8,2.58,84.4,97.2,9.6,2.6,8,Bachelors,No,Yes,Private,75.2,Good
+STU1915,100.0,17.9,3.56,98.8,73.3,5.2,7.5,1,Masters,Yes,Yes,Public,81.5,Good
+STU1916,99.6,22.5,3.4,87.0,87.7,6.1,3.7,0,Bachelors,Yes,No,Public,90.6,Excellent
+STU1917,92.8,23.1,3.66,83.3,93.0,6.8,6.9,2,PhD,Yes,No,Public,95.1,Excellent
+STU1918,80.5,14.7,3.18,81.1,78.9,6.6,1.8,6,Masters,Yes,Yes,Public,83.1,Good
+STU1919,100.0,17.8,3.68,92.7,100.0,6.7,1.0,1,High School,Yes,Yes,Public,99.3,Excellent
+STU1920,73.0,1.0,2.09,68.5,63.0,5.6,7.5,6,Masters,Yes,No,Public,51.0,At Risk
+STU1921,64.8,6.8,2.87,71.7,76.2,8.7,6.0,15,Masters,Yes,No,Public,57.0,Average
+STU1922,71.8,10.5,2.39,69.3,76.9,5.5,8.1,7,Bachelors,Yes,Yes,Public,55.1,Average
+STU1923,84.5,12.9,2.63,74.3,79.4,6.9,3.5,3,Bachelors,Yes,No,Public,78.4,Good
+STU1924,84.2,10.8,2.56,81.9,100.0,8.3,2.7,5,Masters,Yes,Yes,Private,84.5,Good
+STU1925,88.8,16.9,2.75,82.3,77.8,7.1,9.4,8,Bachelors,Yes,No,Private,83.2,Good
+STU1926,100.0,16.1,3.95,90.3,99.7,6.0,0.5,3,High School,Yes,Yes,Private,89.9,Excellent
+STU1927,85.8,11.2,3.53,68.9,59.1,5.5,9.1,7,Bachelors,No,No,Public,68.5,Average
+STU1928,86.1,15.7,2.89,86.8,76.9,6.8,9.3,6,High School,Yes,No,Private,70.5,Good
+STU1929,74.0,8.8,2.87,62.8,87.0,6.2,7.9,7,Masters,Yes,No,Public,60.1,Average
+STU1930,80.3,19.8,3.27,87.6,65.4,7.3,3.1,8,High School,No,No,Public,77.2,Good
+STU1931,82.2,17.1,2.89,58.4,56.5,5.5,2.7,6,Bachelors,No,No,Private,62.8,Average
+STU1932,85.5,16.3,3.91,85.0,83.0,8.0,4.5,4,Bachelors,Yes,No,Private,96.2,Excellent
+STU1933,74.9,26.3,3.36,94.7,100.0,7.2,1.2,10,Masters,Yes,No,Public,88.5,Excellent
+STU1934,92.4,13.7,3.87,91.4,95.7,7.3,2.2,2,Bachelors,Yes,No,Private,88.0,Excellent
+STU1935,85.1,14.4,2.74,67.4,77.9,8.8,7.2,7,PhD,Yes,No,Public,65.2,Average
+STU1936,84.5,17.3,3.05,83.4,65.6,6.6,7.2,2,PhD,Yes,Yes,Public,79.4,Good
+STU1937,70.0,3.7,2.3,62.6,70.4,6.3,1.9,12,High School,Yes,Yes,Public,65.3,Average
+STU1938,85.6,14.0,3.1,80.6,83.7,6.5,7.3,4,Masters,Yes,Yes,Public,85.9,Excellent
+STU1939,80.3,12.3,3.48,74.6,70.1,6.9,6.6,7,High School,Yes,No,Private,79.7,Good
+STU1940,74.7,20.0,3.77,90.9,98.4,7.0,9.9,10,Masters,Yes,Yes,Public,88.7,Excellent
+STU1941,80.7,18.7,2.93,76.8,87.9,6.1,7.0,5,Bachelors,Yes,Yes,Public,79.4,Good
+STU1942,96.4,18.2,3.22,100.0,98.6,4.8,8.5,2,High School,Yes,No,Private,94.0,Excellent
+STU1943,100.0,6.9,4.0,88.7,89.0,6.5,6.7,0,High School,Yes,Yes,Private,88.2,Excellent
+STU1944,99.2,14.1,3.65,89.8,97.1,7.5,8.2,0,Bachelors,Yes,Yes,Private,94.4,Excellent
+STU1945,71.2,16.8,2.76,72.9,86.2,7.3,1.2,10,Masters,Yes,No,Private,68.6,Average
+STU1946,76.9,11.5,2.41,86.4,82.9,8.5,4.8,9,Masters,Yes,Yes,Private,75.3,Good
+STU1947,87.2,2.4,2.7,53.7,63.3,9.3,5.1,3,High School,Yes,No,Public,53.6,At Risk
+STU1948,58.7,5.4,1.57,51.1,32.2,8.0,4.4,16,Bachelors,Yes,Yes,Public,35.8,At Risk
+STU1949,90.1,15.3,2.93,74.9,74.7,8.7,6.6,3,Bachelors,No,No,Private,75.0,Good
+STU1950,45.0,1.0,1.0,26.0,38.4,8.0,7.2,20,Bachelors,Yes,No,Public,18.0,At Risk
+STU1951,67.9,9.7,1.88,53.8,63.8,9.1,6.4,15,High School,Yes,Yes,Public,48.5,At Risk
+STU1952,89.6,12.0,3.35,86.5,86.0,9.2,4.7,5,Bachelors,Yes,Yes,Public,79.7,Good
+STU1953,93.5,12.1,2.82,74.1,94.2,8.2,2.9,2,Masters,Yes,No,Public,78.4,Good
+STU1954,64.9,9.4,1.83,62.3,77.3,7.9,8.6,14,Bachelors,Yes,No,Public,51.0,At Risk
+STU1955,72.8,17.8,2.54,85.2,61.8,6.9,6.3,8,Masters,Yes,Yes,Private,77.9,Good
+STU1956,69.3,26.5,3.81,88.4,94.8,7.1,2.0,11,Bachelors,No,No,Public,89.5,Excellent
+STU1957,72.3,12.4,2.7,58.9,64.4,6.7,4.6,10,Bachelors,Yes,No,Public,52.9,At Risk
+STU1958,96.3,25.2,3.8,88.7,99.7,7.8,0.0,0,Bachelors,Yes,No,Public,100.0,Excellent
+STU1959,72.8,16.6,3.09,75.9,81.2,6.3,5.3,11,High School,Yes,Yes,Public,73.6,Good
+STU1960,87.0,9.2,2.81,67.0,48.2,6.9,4.6,4,High School,Yes,Yes,Public,68.3,Average
+STU1961,95.2,23.2,3.56,94.5,100.0,4.4,3.4,1,PhD,Yes,No,Public,89.5,Excellent
+STU1962,62.8,10.3,2.59,73.9,85.0,9.1,10.1,13,Masters,Yes,Yes,Public,71.3,Good
+STU1963,75.4,9.9,2.75,83.9,61.5,6.8,1.6,15,Masters,Yes,Yes,Public,69.8,Average
+STU1964,72.7,11.5,3.01,77.9,96.1,7.6,7.4,9,High School,Yes,Yes,Public,74.5,Good
+STU1965,86.1,15.1,3.04,67.9,74.2,8.8,12.0,2,High School,No,Yes,Public,65.2,Average
+STU1966,58.9,7.4,2.54,70.2,65.0,7.4,8.5,13,High School,Yes,No,Public,55.6,Average
+STU1967,80.1,1.0,3.69,84.9,70.4,8.8,5.1,9,PhD,No,Yes,Public,74.1,Good
+STU1968,73.1,10.5,1.84,66.7,86.7,5.7,1.7,13,Masters,Yes,No,Public,58.7,Average
+STU1969,92.6,20.0,3.1,81.2,86.7,9.9,1.0,2,Bachelors,No,Yes,Public,79.8,Good
+STU1970,83.4,15.2,2.65,81.7,79.9,8.4,3.9,9,PhD,Yes,No,Private,73.1,Good
+STU1971,77.3,11.3,2.4,68.9,87.1,7.3,3.1,10,High School,Yes,No,Private,62.1,Average
+STU1972,67.3,19.9,2.41,56.5,82.7,8.7,3.0,12,Bachelors,Yes,No,Public,57.1,Average
+STU1973,70.6,15.4,2.87,77.3,79.8,5.8,4.2,11,High School,Yes,No,Public,70.8,Good
+STU1974,82.0,17.7,2.76,85.4,95.6,6.8,4.9,7,Bachelors,Yes,No,Public,84.4,Good
+STU1975,73.4,13.2,2.42,85.6,92.9,8.8,6.7,12,PhD,Yes,Yes,Public,81.4,Good
+STU1976,67.7,9.9,2.3,60.1,70.2,5.0,1.4,13,Masters,Yes,No,Public,52.5,At Risk
+STU1977,97.0,13.9,3.63,88.6,90.8,7.7,3.1,0,High School,Yes,No,Public,91.0,Excellent
+STU1978,76.0,1.0,2.8,68.2,75.4,7.7,4.7,9,High School,Yes,Yes,Public,60.7,Average
+STU1979,61.3,4.5,2.28,62.9,76.2,9.4,4.6,18,Bachelors,Yes,No,Private,41.7,At Risk
+STU1980,83.3,18.4,2.96,78.2,76.7,5.3,10.9,7,High School,No,Yes,Private,70.4,Good
+STU1981,88.0,13.5,3.85,87.8,80.1,9.0,5.9,6,Bachelors,Yes,No,Private,83.5,Good
+STU1982,71.9,9.7,2.09,61.6,46.6,6.5,0.2,12,Bachelors,Yes,No,Private,46.1,At Risk
+STU1983,100.0,14.7,2.32,76.6,68.6,6.6,6.5,0,High School,Yes,No,Public,70.9,Good
+STU1984,82.2,22.1,2.9,84.6,80.5,5.7,6.9,7,High School,No,No,Public,75.7,Good
+STU1985,84.5,13.4,2.45,65.8,81.4,5.8,4.8,7,High School,Yes,No,Public,58.8,Average
+STU1986,91.2,17.9,3.2,86.3,100.0,7.6,1.4,5,PhD,Yes,No,Public,84.5,Good
+STU1987,69.9,9.0,2.04,56.5,68.6,5.8,10.6,12,Bachelors,No,No,Public,54.3,At Risk
+STU1988,80.3,21.2,2.87,72.8,72.4,8.0,1.9,6,Bachelors,Yes,No,Public,64.9,Average
+STU1989,65.5,4.0,3.39,57.4,67.5,6.3,7.2,14,Bachelors,No,No,Public,51.1,At Risk
+STU1990,73.3,8.8,2.78,74.5,86.7,5.7,5.8,10,Masters,Yes,No,Private,62.9,Average
+STU1991,79.7,20.7,3.58,90.3,98.4,6.5,7.1,7,High School,Yes,No,Public,83.0,Good
+STU1992,79.0,26.6,3.34,85.6,93.8,7.5,10.5,13,High School,Yes,Yes,Public,83.7,Good
+STU1993,90.1,22.2,3.49,88.0,92.4,6.8,6.9,1,Masters,No,No,Private,84.3,Good
+STU1994,83.8,17.6,3.59,90.8,100.0,7.1,3.5,8,Masters,No,No,Private,90.3,Excellent
+STU1995,86.3,15.9,2.85,84.2,66.9,7.9,8.6,4,High School,Yes,No,Public,83.2,Good
+STU1996,90.4,18.5,2.39,72.5,85.6,8.3,3.2,4,Bachelors,Yes,No,Public,78.2,Good
+STU1997,80.4,14.8,3.21,77.0,100.0,6.7,5.7,12,PhD,Yes,No,Private,85.1,Excellent
+STU1998,80.7,15.0,2.92,75.1,81.3,5.9,1.2,6,High School,Yes,No,Public,63.4,Average
+STU1999,66.4,18.9,2.85,85.5,71.6,7.2,2.0,11,High School,Yes,No,Public,71.6,Good
+STU2000,84.6,25.2,3.02,77.5,90.8,7.6,5.4,6,Bachelors,Yes,Yes,Private,88.6,Excellent
+STU2001,85.1,16.1,2.63,77.3,72.7,5.4,6.3,4,High School,Yes,No,Public,75.8,Good
+STU2002,83.2,9.9,2.39,74.3,56.4,6.1,0.0,8,Bachelors,Yes,No,Public,71.1,Good
+STU2003,72.1,10.9,2.65,52.7,80.7,6.3,6.7,10,Masters,No,No,Public,61.1,Average
+STU2004,96.9,18.4,3.41,91.4,95.8,6.9,2.7,2,Bachelors,Yes,No,Public,95.7,Excellent
+STU2005,68.4,12.5,3.23,81.6,74.9,6.2,9.2,10,Bachelors,Yes,Yes,Public,87.6,Excellent
+STU2006,73.7,15.4,2.93,73.4,77.8,7.9,4.1,7,Bachelors,Yes,No,Public,72.5,Good
+STU2007,94.1,11.3,3.06,74.7,75.4,5.3,1.7,2,Masters,Yes,No,Public,71.9,Good
+STU2008,93.9,17.1,2.8,72.0,72.6,5.3,5.4,0,High School,Yes,No,Public,73.8,Good
+STU2009,92.9,11.3,3.48,81.7,80.3,6.7,2.4,5,Bachelors,Yes,No,Private,76.0,Good
+STU2010,84.9,12.8,2.91,74.8,71.9,6.9,9.1,3,Masters,Yes,No,Private,74.5,Good
+STU2011,51.7,7.9,2.45,60.8,84.0,5.4,5.2,16,Bachelors,Yes,No,Public,43.2,At Risk
+STU2012,76.1,28.4,3.99,90.0,97.8,6.4,4.7,10,High School,No,Yes,Private,87.6,Excellent
+STU2013,78.9,8.8,3.03,84.9,78.5,6.6,7.0,7,Bachelors,Yes,Yes,Public,77.1,Good
+STU2014,64.7,2.6,2.56,54.3,69.5,6.6,2.1,11,Masters,Yes,No,Public,54.7,At Risk
+STU2015,63.2,5.8,1.97,47.0,74.7,7.3,1.2,18,High School,Yes,Yes,Public,51.0,At Risk
+STU2016,73.9,15.9,2.29,77.9,63.1,6.3,6.5,8,Masters,Yes,Yes,Public,65.9,Average
+STU2017,83.5,1.0,2.88,70.4,81.3,8.8,1.8,6,Masters,Yes,Yes,Public,76.1,Good
+STU2018,88.2,7.3,2.67,69.9,72.4,7.7,1.8,4,Bachelors,Yes,Yes,Public,71.0,Good
+STU2019,80.4,23.8,2.44,70.3,78.8,6.2,7.8,9,High School,No,No,Public,66.9,Average
+STU2020,98.3,18.4,2.67,84.1,87.9,7.2,6.8,1,Masters,Yes,Yes,Public,79.7,Good
+STU2021,85.0,9.6,3.07,73.1,77.7,7.2,1.3,4,High School,Yes,Yes,Public,70.7,Good
+STU2022,83.6,14.2,2.75,78.7,68.0,8.5,3.3,6,PhD,Yes,No,Public,79.2,Good
+STU2023,95.1,15.1,3.11,75.9,83.8,6.4,2.4,1,Masters,Yes,No,Public,80.6,Good
+STU2024,78.4,19.6,2.91,76.3,82.4,8.0,10.7,10,High School,Yes,Yes,Public,75.1,Good
+STU2025,89.4,11.8,1.31,39.0,37.0,7.1,8.0,2,Masters,Yes,No,Public,46.5,At Risk
+STU2026,82.3,13.1,2.73,85.3,79.3,8.8,3.9,10,Bachelors,Yes,Yes,Private,70.3,Good
+STU2027,66.9,1.0,1.7,51.4,64.8,8.6,7.0,11,Bachelors,Yes,No,Private,41.7,At Risk
+STU2028,87.0,16.7,3.07,90.7,100.0,7.3,1.0,5,Bachelors,Yes,Yes,Private,97.3,Excellent
+STU2029,98.9,9.8,3.61,87.4,74.0,6.8,3.1,0,Bachelors,Yes,No,Public,90.4,Excellent
+STU2030,98.0,13.1,3.52,92.3,83.6,7.7,5.5,0,Masters,Yes,Yes,Public,93.7,Excellent
+STU2031,77.6,10.4,3.67,81.3,79.4,6.9,6.6,7,Masters,No,No,Private,85.3,Excellent
+STU2032,96.4,6.9,2.58,76.6,82.2,9.0,4.9,0,High School,Yes,Yes,Public,68.1,Average
+STU2033,74.7,6.7,2.12,56.5,74.8,7.2,6.0,9,Bachelors,Yes,No,Public,50.9,At Risk
+STU2034,87.1,9.9,3.67,72.8,75.0,6.6,5.4,3,Masters,No,No,Public,84.0,Good
+STU2035,66.0,12.0,2.24,65.4,70.7,6.6,4.7,14,Bachelors,Yes,Yes,Public,63.5,Average
+STU2036,86.7,7.6,2.48,61.9,58.2,5.7,4.3,4,Bachelors,Yes,No,Public,57.6,Average
+STU2037,84.5,3.3,3.38,89.6,97.6,7.7,3.9,4,Bachelors,Yes,No,Public,80.9,Good
+STU2038,78.2,5.8,2.51,70.8,64.4,6.2,5.9,8,Masters,Yes,Yes,Public,60.8,Average
+STU2039,86.3,14.5,2.98,75.6,86.1,8.4,6.5,7,Bachelors,Yes,Yes,Public,80.0,Good
+STU2040,100.0,13.3,3.12,78.6,70.8,5.6,5.8,0,High School,Yes,Yes,Public,81.2,Good
+STU2041,91.7,15.5,2.76,77.8,62.2,7.2,1.5,3,Bachelors,Yes,Yes,Private,78.2,Good
+STU2042,90.7,14.6,3.1,79.5,85.4,8.4,2.1,1,High School,Yes,No,Public,72.8,Good
+STU2043,88.5,20.1,2.75,79.8,85.2,4.6,6.4,2,High School,Yes,No,Public,77.7,Good
+STU2044,79.5,13.4,3.24,76.8,83.9,9.4,9.8,5,High School,No,No,Public,66.5,Average
+STU2045,85.5,9.4,2.6,63.9,84.4,6.6,5.7,8,Masters,Yes,No,Public,61.4,Average
+STU2046,71.7,5.4,2.16,49.8,76.3,7.3,3.9,12,PhD,Yes,No,Private,59.4,Average
+STU2047,73.6,10.3,2.0,63.8,82.0,7.8,5.9,8,Bachelors,Yes,Yes,Public,75.7,Good
+STU2048,95.4,12.0,2.89,84.0,98.2,7.9,1.7,1,High School,Yes,No,Public,92.0,Excellent
+STU2049,69.0,9.5,2.31,63.5,73.7,7.4,9.3,10,Masters,Yes,No,Public,62.8,Average
+STU2050,85.4,13.9,3.5,92.6,82.2,8.2,5.8,4,High School,Yes,Yes,Public,86.9,Excellent
+STU2051,57.2,3.2,1.8,56.1,75.1,7.7,3.1,17,PhD,Yes,No,Public,46.1,At Risk
+STU2052,86.6,16.5,2.71,85.9,86.6,9.1,4.7,5,Bachelors,No,No,Private,79.4,Good
+STU2053,100.0,15.4,3.15,90.8,85.6,7.7,3.6,4,High School,Yes,No,Public,84.2,Good
+STU2054,100.0,22.0,3.36,94.8,89.1,9.4,9.3,2,Bachelors,No,No,Private,95.4,Excellent
+STU2055,83.4,7.5,2.45,58.3,55.1,8.1,4.6,9,Bachelors,Yes,Yes,Public,48.5,At Risk
+STU2056,86.9,19.2,3.25,85.3,90.7,5.0,5.7,6,Masters,Yes,No,Public,81.3,Good
+STU2057,85.4,9.8,3.05,86.0,87.4,10.0,7.0,5,High School,No,Yes,Private,80.5,Good
+STU2058,77.0,15.2,3.16,81.1,82.1,6.4,2.9,10,Masters,No,Yes,Public,71.5,Good
+STU2059,81.0,10.7,3.29,86.4,90.6,8.8,5.8,7,Masters,Yes,No,Private,80.4,Good
+STU2060,92.7,10.7,3.29,76.2,95.8,7.1,6.1,6,Masters,Yes,Yes,Public,86.7,Excellent
+STU2061,81.6,5.0,1.93,76.8,88.4,8.3,0.4,8,Masters,No,No,Public,69.4,Average
+STU2062,81.6,17.9,3.38,78.9,100.0,6.3,6.0,7,High School,Yes,No,Public,73.9,Good
+STU2063,66.3,13.5,2.65,53.5,62.8,7.8,5.1,13,Bachelors,Yes,No,Public,48.6,At Risk
+STU2064,79.2,15.0,3.4,82.9,94.7,6.8,5.6,11,Masters,Yes,No,Private,77.4,Good
+STU2065,80.9,21.4,2.66,56.2,65.2,8.9,5.3,5,Bachelors,Yes,No,Public,55.9,Average
+STU2066,100.0,16.7,3.09,70.4,60.9,7.6,6.0,3,High School,Yes,No,Public,67.7,Average
+STU2067,85.2,14.0,2.47,88.2,63.9,8.2,9.3,5,High School,Yes,No,Private,69.2,Average
+STU2068,68.8,18.6,3.03,75.5,96.0,4.6,1.5,9,High School,Yes,No,Public,76.2,Good
+STU2069,100.0,27.8,3.0,79.5,97.8,7.0,4.1,0,Masters,Yes,No,Private,89.0,Excellent
+STU2070,89.8,9.1,2.65,79.1,97.4,7.6,7.3,1,Bachelors,Yes,Yes,Private,82.3,Good
+STU2071,66.4,1.0,2.89,61.5,77.7,7.4,6.7,14,Masters,Yes,Yes,Public,53.1,At Risk
+STU2072,69.8,6.0,1.86,71.7,90.8,8.2,6.6,10,PhD,Yes,Yes,Public,68.5,Average
+STU2073,89.9,14.5,2.94,71.4,77.4,6.7,13.7,4,High School,Yes,No,Private,79.8,Good
+STU2074,73.4,6.5,2.29,66.9,61.5,7.2,7.1,12,Masters,Yes,Yes,Public,56.2,Average
+STU2075,62.5,10.1,2.39,50.4,55.6,8.5,8.7,13,High School,No,No,Public,52.7,At Risk
+STU2076,89.4,20.0,1.9,90.4,91.5,4.5,4.2,4,High School,Yes,No,Private,78.8,Good
+STU2077,74.0,20.7,3.13,82.9,86.8,7.8,2.1,8,High School,Yes,No,Public,78.6,Good
+STU2078,100.0,29.2,4.0,98.4,100.0,6.7,4.2,0,Bachelors,Yes,No,Private,100.0,Excellent
+STU2079,87.3,6.1,2.34,67.1,84.7,6.1,7.4,9,Bachelors,Yes,No,Public,64.3,Average
+STU2080,94.4,14.5,2.94,79.7,100.0,7.5,6.5,4,Bachelors,Yes,No,Private,93.9,Excellent
+STU2081,79.6,21.4,3.42,78.8,91.9,8.5,6.5,7,High School,Yes,No,Public,83.2,Good
+STU2082,88.7,12.8,2.77,69.5,72.8,8.3,4.5,3,High School,Yes,Yes,Public,75.5,Good
+STU2083,94.4,12.1,3.47,97.0,82.0,6.9,4.0,2,Bachelors,Yes,No,Private,88.3,Excellent
+STU2084,94.3,10.5,2.98,74.3,78.1,8.1,4.6,2,High School,Yes,Yes,Public,81.7,Good
+STU2085,90.8,10.6,3.07,66.8,87.0,8.1,7.4,3,Masters,Yes,Yes,Public,71.6,Good
+STU2086,88.3,8.0,2.75,71.0,89.2,7.0,7.8,5,PhD,Yes,Yes,Private,76.7,Good
+STU2087,76.7,1.0,2.33,68.6,67.0,6.3,2.1,7,Masters,Yes,No,Private,71.4,Good
+STU2088,71.3,1.0,2.8,65.2,81.5,6.4,7.6,9,Bachelors,Yes,No,Private,44.8,At Risk
+STU2089,88.4,15.1,3.55,87.4,93.8,8.1,3.2,5,Bachelors,Yes,Yes,Public,90.2,Excellent
+STU2090,77.5,9.1,2.14,73.4,72.7,7.1,6.7,6,Bachelors,Yes,No,Public,66.9,Average
+STU2091,66.0,15.3,2.68,69.4,80.0,5.9,4.6,14,PhD,Yes,Yes,Public,66.6,Average
+STU2092,73.5,14.4,3.25,88.8,95.1,5.2,10.1,10,PhD,Yes,Yes,Public,80.1,Good
+STU2093,86.2,17.8,3.71,86.6,100.0,8.1,3.9,2,Bachelors,Yes,Yes,Public,93.0,Excellent
+STU2094,85.7,10.5,2.8,82.5,91.8,6.5,5.8,6,Bachelors,Yes,Yes,Public,78.6,Good
+STU2095,89.4,9.5,2.9,72.6,71.4,7.5,7.1,1,Masters,Yes,No,Public,75.4,Good
+STU2096,92.0,20.1,3.85,89.8,88.7,8.5,2.5,4,High School,Yes,Yes,Public,89.1,Excellent
+STU2097,100.0,23.3,4.0,100.0,100.0,5.6,5.0,0,Bachelors,Yes,Yes,Public,100.0,Excellent
+STU2098,95.9,14.8,2.86,89.3,99.9,7.0,4.4,5,Bachelors,Yes,Yes,Public,87.5,Excellent
+STU2099,88.2,22.2,3.21,85.1,92.6,6.9,3.6,6,Masters,Yes,No,Public,89.3,Excellent
+STU2100,97.9,18.6,3.43,84.2,95.6,7.5,3.8,0,Bachelors,No,No,Private,84.9,Good
+STU2101,89.4,21.7,3.3,95.1,90.4,8.5,8.6,0,High School,No,No,Private,92.9,Excellent
+STU2102,99.1,13.6,2.88,82.5,81.2,5.6,3.3,0,High School,Yes,No,Public,82.2,Good
+STU2103,92.8,7.5,2.21,67.5,82.7,7.8,7.0,1,Bachelors,Yes,No,Private,71.5,Good
+STU2104,75.7,16.5,2.98,77.2,84.8,8.3,6.2,13,PhD,Yes,Yes,Private,73.3,Good
+STU2105,74.1,11.3,2.38,79.3,83.7,6.9,0.9,10,Masters,Yes,Yes,Public,67.9,Average
+STU2106,100.0,18.7,3.06,82.2,83.0,6.9,6.8,2,Bachelors,No,No,Public,90.6,Excellent
+STU2107,68.8,8.8,2.78,67.2,64.3,7.6,0.8,11,High School,Yes,Yes,Public,58.3,Average
+STU2108,79.3,7.9,2.42,67.1,61.0,7.5,7.1,8,Masters,Yes,No,Public,65.9,Average
+STU2109,98.0,15.2,4.0,97.2,98.9,7.8,3.6,1,Masters,Yes,No,Public,93.5,Excellent
+STU2110,79.8,19.3,3.4,87.3,100.0,7.7,5.2,10,Bachelors,Yes,Yes,Public,93.9,Excellent
+STU2111,99.2,21.6,3.96,100.0,100.0,6.0,1.2,1,Bachelors,No,No,Private,92.9,Excellent
+STU2112,67.1,9.3,2.8,78.1,77.2,8.2,5.6,11,High School,Yes,No,Public,61.9,Average
+STU2113,66.6,12.8,2.7,75.9,71.6,8.4,8.1,16,Masters,Yes,Yes,Public,63.8,Average
+STU2114,89.6,7.9,2.74,83.5,73.9,7.3,2.7,3,Bachelors,Yes,No,Private,73.4,Good
+STU2115,86.1,10.8,3.08,79.4,84.4,5.4,3.3,4,Bachelors,Yes,No,Private,77.6,Good
+STU2116,79.9,20.7,3.02,88.9,82.0,7.0,6.6,3,PhD,Yes,Yes,Private,90.0,Excellent
+STU2117,95.7,22.0,3.37,97.7,90.5,7.3,6.7,3,Bachelors,Yes,Yes,Private,92.9,Excellent
+STU2118,78.4,9.8,2.79,83.8,75.6,5.8,0.0,8,PhD,Yes,Yes,Private,74.9,Good
+STU2119,85.1,15.9,3.83,93.8,86.2,6.7,11.4,6,Bachelors,No,Yes,Public,80.5,Good
+STU2120,79.5,9.2,2.21,71.7,64.7,5.5,6.8,7,Bachelors,Yes,Yes,Private,68.3,Average
+STU2121,79.3,2.7,3.24,90.9,80.3,7.8,7.4,7,PhD,Yes,Yes,Public,84.4,Good
+STU2122,82.4,8.9,3.29,78.6,95.1,7.3,4.8,6,PhD,Yes,No,Public,79.7,Good
+STU2123,72.8,9.4,2.84,75.7,97.2,5.2,0.0,11,PhD,Yes,No,Public,69.7,Average
+STU2124,65.7,10.3,2.72,66.7,63.5,7.5,7.3,14,Masters,Yes,No,Public,70.2,Good
+STU2125,72.2,13.3,1.91,59.2,63.5,7.0,3.4,10,Bachelors,Yes,No,Public,54.7,At Risk
+STU2126,93.8,16.9,2.88,61.5,65.6,7.7,6.9,4,High School,Yes,No,Public,64.1,Average
+STU2127,100.0,19.5,3.05,95.7,95.6,6.6,4.5,0,Bachelors,Yes,No,Public,95.9,Excellent
+STU2128,69.3,7.8,3.31,68.6,85.9,6.2,5.9,11,PhD,No,No,Public,59.5,Average
+STU2129,66.1,13.4,2.78,73.4,81.4,6.2,2.8,13,Bachelors,Yes,No,Public,64.4,Average
+STU2130,63.2,2.1,2.05,46.0,57.7,6.5,7.9,12,Masters,Yes,No,Private,38.3,At Risk
+STU2131,88.4,8.3,2.04,72.0,73.9,7.1,1.5,5,PhD,Yes,No,Public,63.0,Average
+STU2132,78.1,10.5,2.16,61.1,68.3,7.3,12.2,6,PhD,Yes,No,Public,57.8,Average
+STU2133,87.9,20.0,2.56,67.2,68.4,6.9,12.1,3,PhD,No,Yes,Public,74.4,Good
+STU2134,96.9,9.1,3.6,90.1,92.3,6.6,10.3,0,Bachelors,Yes,Yes,Private,95.7,Excellent
+STU2135,84.8,10.5,2.59,64.2,60.4,6.7,9.2,5,Bachelors,Yes,No,Public,67.1,Average
+STU2136,80.9,18.8,3.59,81.6,79.9,10.0,4.9,10,PhD,No,Yes,Public,80.9,Good
+STU2137,91.0,9.8,3.85,85.3,67.4,6.2,8.8,3,High School,Yes,Yes,Public,80.5,Good
+STU2138,79.3,17.2,3.16,87.7,86.0,6.5,4.9,9,High School,Yes,Yes,Private,71.1,Good
+STU2139,89.0,16.3,3.17,79.4,79.5,10.0,0.4,8,PhD,Yes,Yes,Private,81.0,Good
+STU2140,74.7,12.8,3.15,72.4,84.2,7.6,9.9,10,Masters,Yes,No,Private,60.6,Average
+STU2141,98.2,19.5,4.0,92.8,77.7,5.5,8.7,0,Bachelors,Yes,No,Private,81.9,Good
+STU2142,65.5,2.1,1.51,50.6,38.8,8.1,5.1,12,High School,Yes,Yes,Public,38.6,At Risk
+STU2143,63.6,3.5,1.03,57.2,63.6,6.1,1.4,14,Bachelors,Yes,No,Public,40.8,At Risk
+STU2144,81.0,10.2,2.49,58.1,44.5,8.1,3.4,6,PhD,No,Yes,Public,55.7,Average
+STU2145,79.7,12.2,3.14,77.2,90.4,6.9,0.0,7,Bachelors,Yes,No,Public,82.5,Good
+STU2146,82.0,17.2,2.89,84.6,67.0,6.6,8.1,9,Bachelors,Yes,No,Private,78.3,Good
+STU2147,100.0,18.5,3.05,100.0,91.4,9.0,0.2,2,Bachelors,Yes,Yes,Private,92.9,Excellent
+STU2148,88.2,5.7,2.4,58.0,65.1,7.8,6.1,2,Masters,No,No,Public,66.1,Average
+STU2149,83.8,12.9,3.94,87.7,99.2,8.2,2.6,5,PhD,Yes,Yes,Public,99.7,Excellent
+STU2150,95.9,9.8,3.68,91.1,100.0,7.6,0.8,1,Bachelors,Yes,No,Public,92.6,Excellent
+STU2151,76.9,17.7,3.18,69.3,57.2,6.6,5.9,10,Bachelors,No,No,Public,61.7,Average
+STU2152,79.5,18.5,3.6,80.2,95.1,7.8,4.2,10,High School,Yes,No,Public,78.3,Good
+STU2153,93.6,16.5,2.99,80.8,62.8,8.5,7.8,7,Bachelors,Yes,Yes,Public,70.8,Good
+STU2154,61.9,4.0,2.61,72.2,76.4,7.3,1.3,14,High School,No,No,Public,54.3,At Risk
+STU2155,96.3,24.2,2.82,72.7,83.3,9.2,2.9,1,Bachelors,Yes,No,Public,72.9,Good
+STU2156,80.7,10.8,2.15,78.4,80.5,8.1,0.0,8,Bachelors,Yes,No,Public,65.7,Average
+STU2157,80.1,13.8,2.9,72.5,68.9,7.3,0.0,6,Bachelors,Yes,Yes,Private,74.8,Good
+STU2158,98.2,23.5,3.77,95.8,100.0,7.4,10.8,0,High School,Yes,No,Public,86.2,Excellent
+STU2159,66.4,1.0,1.93,58.9,37.8,7.3,11.7,12,High School,No,Yes,Public,32.4,At Risk
+STU2160,62.5,4.2,2.62,67.3,75.5,5.7,5.5,10,High School,Yes,Yes,Public,55.8,Average
+STU2161,78.4,8.5,2.75,68.5,61.4,7.0,2.6,8,Masters,Yes,No,Private,64.5,Average
+STU2162,79.9,24.2,2.3,74.0,60.2,7.4,4.3,7,High School,Yes,No,Public,67.0,Average
+STU2163,68.5,13.2,2.59,72.5,91.3,6.6,7.9,14,High School,Yes,Yes,Private,67.4,Average
+STU2164,67.7,13.4,2.19,68.8,61.5,7.5,3.6,12,PhD,Yes,No,Public,58.2,Average
+STU2165,86.1,14.0,3.19,78.5,86.7,7.1,5.9,3,High School,Yes,No,Public,72.0,Good
+STU2166,89.8,10.8,2.89,83.9,81.2,8.0,5.2,3,Masters,Yes,No,Public,77.4,Good
+STU2167,100.0,19.6,4.0,86.0,95.8,7.9,3.4,0,Bachelors,Yes,No,Private,94.1,Excellent
+STU2168,86.6,25.9,3.71,86.1,96.1,7.3,3.6,3,Masters,Yes,No,Private,91.8,Excellent
+STU2169,82.9,4.4,2.31,56.3,74.9,5.5,6.1,8,Bachelors,Yes,No,Private,55.8,Average
+STU2170,86.6,18.6,2.93,81.6,89.4,9.2,2.2,5,High School,Yes,Yes,Private,83.3,Good
+STU2171,78.8,8.7,1.83,53.0,70.3,6.9,6.6,10,Masters,Yes,Yes,Public,59.9,Average
+STU2172,72.8,1.0,1.72,48.1,59.7,7.0,3.7,7,Masters,Yes,No,Public,39.9,At Risk
+STU2173,84.3,10.9,2.75,66.9,74.8,6.7,5.6,6,Bachelors,Yes,Yes,Public,62.3,Average
+STU2174,72.9,11.5,2.86,82.6,67.0,6.5,9.5,9,Masters,Yes,No,Public,76.8,Good
+STU2175,75.8,11.6,2.68,66.7,90.2,8.9,4.7,11,Bachelors,Yes,No,Public,67.4,Average
+STU2176,51.3,9.0,1.12,42.8,61.2,8.7,8.1,20,PhD,Yes,Yes,Private,33.4,At Risk
+STU2177,78.6,5.7,2.61,69.9,66.0,7.6,0.0,9,Masters,No,Yes,Private,64.5,Average
+STU2178,84.9,7.8,2.69,83.1,73.9,7.0,3.7,8,High School,Yes,No,Private,77.4,Good
+STU2179,90.1,14.3,3.07,79.1,76.3,7.8,5.3,3,Masters,Yes,No,Public,89.1,Excellent
+STU2180,73.5,15.0,3.05,74.8,68.4,7.2,11.2,12,PhD,No,No,Private,68.7,Average
+STU2181,76.6,5.5,2.03,71.7,56.6,6.9,0.0,7,Masters,Yes,Yes,Private,67.1,Average
+STU2182,100.0,22.4,3.6,98.8,100.0,7.5,4.9,0,High School,Yes,No,Private,93.8,Excellent
+STU2183,75.9,5.6,1.87,64.9,67.5,6.6,9.7,11,Masters,Yes,Yes,Public,56.3,Average
+STU2184,86.8,17.3,3.02,77.4,91.7,7.4,2.8,2,Bachelors,Yes,No,Public,79.3,Good
+STU2185,84.7,13.3,3.08,79.7,53.1,7.3,4.5,7,Bachelors,Yes,Yes,Private,78.7,Good
+STU2186,88.6,1.0,1.88,51.9,69.2,7.8,6.2,5,Masters,Yes,Yes,Private,63.4,Average
+STU2187,70.1,5.6,2.11,57.0,73.1,6.4,5.8,13,Bachelors,Yes,No,Public,52.9,At Risk
+STU2188,86.9,14.7,3.28,93.7,77.0,7.9,10.1,5,Masters,Yes,Yes,Public,82.4,Good
+STU2189,80.0,24.7,3.58,96.5,86.2,6.1,6.6,8,Bachelors,Yes,No,Public,82.8,Good
+STU2190,75.9,15.0,2.76,74.2,71.6,6.4,9.3,10,High School,No,Yes,Public,74.7,Good
+STU2191,94.6,12.1,3.01,68.2,72.8,6.5,4.1,1,PhD,Yes,Yes,Private,80.5,Good
+STU2192,100.0,3.5,3.65,78.0,97.8,5.9,2.9,0,Bachelors,Yes,Yes,Public,84.3,Good
+STU2193,96.0,15.1,2.13,66.6,77.7,8.3,4.5,2,Bachelors,Yes,No,Public,67.8,Average
+STU2194,92.4,15.9,3.37,82.9,82.7,6.0,1.6,3,Bachelors,Yes,No,Public,82.8,Good
+STU2195,95.0,26.8,3.6,80.4,88.6,6.3,6.7,1,High School,No,Yes,Public,82.5,Good
+STU2196,100.0,17.9,3.52,87.0,83.9,8.5,4.0,0,Masters,Yes,No,Public,91.7,Excellent
+STU2197,67.7,9.0,2.02,73.6,67.3,6.4,3.1,15,Bachelors,Yes,No,Public,51.4,At Risk
+STU2198,69.0,12.6,2.28,72.6,84.4,6.9,6.7,11,PhD,Yes,No,Public,65.3,Average
+STU2199,78.6,17.7,3.44,89.2,95.6,5.9,1.7,7,PhD,Yes,No,Private,82.4,Good
+STU2200,85.6,6.3,2.47,59.5,53.1,8.1,7.6,2,Masters,Yes,No,Private,43.6,At Risk

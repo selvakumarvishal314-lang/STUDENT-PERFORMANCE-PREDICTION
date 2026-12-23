@@ -1,0 +1,50 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1. Create Virtual Environment (.venv)",
+      "type": "shell",
+      "command": "py -3 -m venv .venv",
+      "problemMatcher": []
+    },
+    {
+      "label": "2. Install Dependencies",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": ["-m", "pip", "install", "-r", "requirements.txt"],
+      "problemMatcher": []
+    },
+    {
+      "label": "3. Generate Dataset",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe -m src.generate_dataset",
+      "problemMatcher": []
+    },
+    {
+      "label": "4. Train Models & Generate Reports",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe -m src.train",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "5. Run Web App (http://localhost:5000)",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe app.py",
+      "problemMatcher": []
+    },
+    {
+      "label": "6. Run Tests",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe -m pytest -v",
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}

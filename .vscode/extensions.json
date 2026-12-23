@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-python.debugpy",
+    "ms-toolsai.jupyter",
+    "mechatroner.rainbow-csv",
+    "esbenp.prettier-vscode"
+  ]
+}

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Academic Performance Predictor</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 10L12 5 2 10l10 5 10-5z" />
+            <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5" />
+          </svg>
+        </div>
+        <div>
+          <h1>Student Academic Performance Predictor</h1>
+          <p class="subtitle">End-to-end ML dashboard &bull; Regression &amp; Risk Classification</p>
+        </div>
+      </div>
+      <div class="status-pill {{ 'ready' if models_ready else 'warn' }}">
+        <span class="dot"></span>
+        <span>{{ 'Models Loaded' if models_ready else 'Training Required' }}</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabbar" role="tablist">
+    <div class="container tabbar-inner">
+      <button class="tab-btn active" data-tab="predictor" role="tab" aria-selected="true">Predictor</button>
+      <button class="tab-btn" data-tab="batch" role="tab" aria-selected="false">Batch CSV</button>
+      <button class="tab-btn" data-tab="insights" role="tab" aria-selected="false">Model Insights</button>
+      <button class="tab-btn" data-tab="dataset" role="tab" aria-selected="false">Dataset Explorer</button>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+    {% if not models_ready %}
+    <div class="alert-banner">
+      Trained model files are not yet available. Run <code>python -m src.train</code> in your VS Code terminal, then refresh this page.
+    </div>
+    {% endif %}
+
+    <!-- TAB 1: PREDICTOR -->
+    <section id="tab-predictor" class="tab-panel active">
+      <div class="preset-bar">
+        <span class="preset-label">Quick Profiles:</span>
+        <button type="button" class="chip-btn" data-preset="excellent">High Achiever</button>
+        <button type="button" class="chip-btn" data-preset="average">Typical Student</button>
+        <button type="button" class="chip-btn" data-preset="risk">Needs Support</button>
+      </div>
+
+      <div class="predictor-grid">
+        <form id="predict-form" class="card form-card">
+          <div class="card-header">
+            <h2>Student Profile</h2>
+            <span class="muted">Adjust indicators to predict final exam score</span>
+          </div>
+
+          <div class="form-grid">
+            <div class="field">
+              <div class="field-top">
+                <label for="attendance_rate">Attendance Rate (%)</label>
+                <span class="val-badge" id="val-attendance_rate">85%</span>
+              </div>
+              <input type="range" id="attendance_rate" name="attendance_rate" min="30" max="100" step="0.5" value="85" />
+            </div>
+
+            <div class="field">
+              <div class="field-top">
+                <label for="study_hours_per_week">Study Hours / Week</label>
+                <span class="val-badge" id="val-study_hours_per_week">14 hrs</span>
+              </div>
+              <input type="range" id="study_hours_per_week" name="study_hours_per_week" min="0" max="40" step="0.5" value="14" />
+            </div>
+
+            <div class="field">
+              <div class="field-top">
+                <label for="previous_gpa">Previous GPA (0–4.0)</label>
+                <span class="val-badge" id="val-previous_gpa">3.10</span>
+              </div>
+              <input type="range" id="previous_gpa" name="previous_gpa" min="0.5" max="4.0" step="0.05" value="3.1" />
+            </div>
+
+            <div class="field">
+              <div class="field-top">
+                <label for="midterm_score">Midterm Score (0–100)</label>
+                <span class="val-badge" id="val-midterm_score">76</span>
+              </div>
+              <input type="range" id="midterm_score" name="midterm_score" min="10" max="100" step="0.5" value="76" />
+            </div>
+
+            <div class="field">
+              <div class="field-top">
+                <label for="assignment_completion">Assignment Completion (%)</label>
+                <span class="val-badge" id="val-assignment_completion">85%</span>
+              </div>
+              <input type="range" id="assignment_completion" name="assignment_completion" min="0" max="100" step="1" value="85" />
+            </div>
+
+            <div class="field">
+              <div class="field-top">
+                <label for="sleep_hours">Sleep Hours / Night</label>
+                <span class="val-badge" id="val-sleep_hours">7.5 hrs</span>
+              </div>
+              <input type="range" id="sleep_hours" name="sleep_hours" min="3" max="12" step="0.5" value="7.5" />
+            </div>
+
+            <div class="field">
+              <div class="field-top">
+                <label for="extracurricular_hours">Extracurricular / Week</label>
+                <span class="val-badge" id="val-extracurricular_hours">4 hrs</span>
+              </div>
+              <input type="range" id="extracurricular_hours" name="extracurricular_hours" min="0" max="20" step="0.5" value="4" />
+            </div>
+
+            <div class="field">
+              <div class="field-top">
+                <label for="absences">Absences (days)</label>
+                <span class="val-badge" id="val-absences">4</span>
+              </div>
+              <input type="range" id="absences" name="absences" min="0" max="30" step="1" value="4" />
+            </div>
+
+            <div class="field">
+              <label for="parental_education">Parental Education</label>
+              <select id="parental_education" name="parental_education">
+                {% for opt in categorical_options.parental_education %}
+                <option value="{{ opt }}" {% if opt == 'Bachelors' %}selected{% endif %}>{{ opt }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="internet_access">Internet Access at Home</label>
+              <select id="internet_access" name="internet_access">
+                {% for opt in categorical_options.internet_access %}
+                <option value="{{ opt }}" {% if opt == 'Yes' %}selected{% endif %}>{{ opt }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="tutoring">Tutoring / Extra Help</label>
+              <select id="tutoring" name="tutoring">
+                {% for opt in categorical_options.tutoring %}
+                <option value="{{ opt }}" {% if opt == 'No' %}selected{% endif %}>{{ opt }}</option>
+                {% endfor %}
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="school_type">School Type</label>
+              <select id="school_type" name="school_type">
+                {% for opt in categorical_options.school_type %}
+                <option value="{{ opt }}" {% if opt == 'Public' %}selected{% endif %}>{{ opt }}</option>
+                {% endfor %}
+              </select>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" id="predict-btn">Predict Performance</button>
+            <span id="predict-error" class="inline-error"></span>
+          </div>
+        </form>
+
+        <div class="results-column">
+          <div class="card score-card">
+            <div class="gauge-wrap">
+              <svg class="gauge" viewBox="0 0 180 180" aria-label="Predicted Score Gauge">
+                <circle class="gauge-bg" cx="90" cy="90" r="74" />
+                <circle class="gauge-fill" id="gauge-fill" cx="90" cy="90" r="74" />
+              </svg>
+              <div class="gauge-center">
+                <span class="gauge-score" id="pred-score">--</span>
+                <span class="gauge-unit">Predicted Score</span>
+              </div>
+            </div>
+            <div class="badge-row">
+              <span class="badge badge-neutral" id="pred-band">Band: --</span>
+              <span class="badge badge-neutral" id="pred-risk">Risk: --</span>
+              <span class="badge badge-neutral" id="pred-pass">Status: --</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Band Probability Breakdown</h3>
+            <div id="prob-bars" class="prob-list">
+              <p class="muted">Run a prediction to see classifier probabilities.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Personalized Study Recommendations</h3>
+            <ul id="rec-list" class="rec-list">
+              <li class="muted">Tailored advice will appear here after prediction.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: BATCH CSV -->
+    <section id="tab-batch" class="tab-panel">
+      <div class="card">
+        <div class="card-header row-between">
+          <div>
+            <h2>Batch Student Prediction</h2>
+            <p class="muted">Upload a CSV file with student indicators (up to 2,000 rows) to flag at-risk learners.</p>
+          </div>
+          <a class="btn btn-secondary" href="/api/sample-batch-csv">Download Sample CSV</a>
+        </div>
+
+        <label class="dropzone" for="batch-file" id="dropzone">
+          <input type="file" id="batch-file" accept=".csv" hidden />
+          <div class="dropzone-title">Drop a CSV file here, or click to browse</div>
+          <div class="dropzone-sub" id="dropzone-file">Required columns: attendance_rate, study_hours_per_week, previous_gpa, midterm_score, assignment_completion, sleep_hours, extracurricular_hours, absences, parental_education, internet_access, tutoring, school_type</div>
+        </label>
+
+        <div class="form-actions">
+          <button type="button" class="btn btn-primary" id="run-batch-btn" disabled>Run Batch Prediction</button>
+          <button type="button" class="btn btn-secondary" id="download-batch-btn" hidden>Download Results CSV</button>
+          <span id="batch-error" class="inline-error"></span>
+        </div>
+      </div>
+
+      <div id="batch-results" hidden>
+        <div class="kpi-grid" id="batch-kpis"></div>
+        <div class="card">
+          <div class="card-header row-between">
+            <h3>Prediction Preview</h3>
+            <span class="muted" id="batch-preview-note"></span>
+          </div>
+          <div class="table-wrap">
+            <table id="batch-table"></table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: MODEL INSIGHTS -->
+    <section id="tab-insights" class="tab-panel">
+      <div class="kpi-grid" id="insights-kpis"></div>
+
+      <div class="two-col">
+        <div class="card">
+          <h3>Regression Models <span class="muted">(Target: final_score)</span></h3>
+          <div class="table-wrap">
+            <table id="reg-table"></table>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Classification Models <span class="muted">(Target: performance_band)</span></h3>
+          <div class="table-wrap">
+            <table id="clf-table"></table>
+          </div>
+        </div>
+      </div>
+
+      <div class="charts-grid" id="charts-grid"></div>
+    </section>
+
+    <!-- TAB 4: DATASET EXPLORER -->
+    <section id="tab-dataset" class="tab-panel">
+      <div class="card">
+        <div class="card-header row-between wrap">
+          <div>
+            <h2>Dataset Explorer</h2>
+            <p class="muted" id="dataset-count">Loading student records…</p>
+          </div>
+          <div class="filter-bar">
+            <input type="text" id="ds-search" placeholder="Search Student ID (e.g. STU1012)" />
+            <select id="ds-band">
+              <option value="All">All Bands</option>
+              <option value="At Risk">At Risk</option>
+              <option value="Average">Average</option>
+              <option value="Good">Good</option>
+              <option value="Excellent">Excellent</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table id="ds-table"></table>
+        </div>
+
+        <div class="pagination">
+          <button type="button" class="btn btn-secondary" id="ds-prev">Previous</button>
+          <span id="ds-page-info" class="muted">Page 1 / 1</span>
+          <button type="button" class="btn btn-secondary" id="ds-next">Next</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      Built with Python, scikit-learn, Flask &amp; VS Code &bull; Note: bundled dataset is synthetic and modeled on educational research correlations.
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+{
+  "trained_at": "2026-12-23T11:57:57.835685+00:00",
+  "dataset": {
+    "rows": 1200,
+    "train_rows": 960,
+    "test_rows": 240,
+    "mean_score": 71.37,
+    "median_score": 72.15,
+    "std_score": 15.48,
+    "min_score": 18.0,
+    "max_score": 100.0,
+    "pass_rate": 91.4,
+    "band_distribution": {
+      "At Risk": 182,
+      "Average": 353,
+      "Good": 430,
+      "Excellent": 235
+    }
+  },
+  "regression": {
+    "best_model": "Linear Regression",
+    "best_r2": 0.876,
+    "models": [
+      {
+        "model": "Linear Regression",
+        "mae": 4.299,
+        "rmse": 5.431,
+        "r2": 0.876,
+        "cv_r2": 0.8847
+      },
+      {
+        "model": "Ridge Regression",
+        "mae": 4.299,
+        "rmse": 5.432,
+        "r2": 0.876,
+        "cv_r2": 0.8847
+      },
+      {
+        "model": "Gradient Boosting Regressor",
+        "mae": 4.377,
+        "rmse": 5.467,
+        "r2": 0.8744,
+        "cv_r2": 0.8663
+      },
+      {
+        "model": "Random Forest Regressor",
+        "mae": 4.616,
+        "rmse": 5.783,
+        "r2": 0.8594,
+        "cv_r2": 0.8507
+      }
+    ]
+  },
+  "classification": {
+    "best_model": "Logistic Regression",
+    "best_f1": 0.7839,
+    "models": [
+      {
+        "model": "Logistic Regression",
+        "accuracy": 0.7833,
+        "weighted_f1": 0.7839,
+        "cv_accuracy": 0.75
+      },
+      {
+        "model": "Random Forest Classifier",
+        "accuracy": 0.7667,
+        "weighted_f1": 0.767,
+        "cv_accuracy": 0.7583
+      },
+      {
+        "model": "Gradient Boosting Classifier",
+        "accuracy": 0.7333,
+        "weighted_f1": 0.7334,
+        "cv_accuracy": 0.7354
+      }
+    ],
+    "report": {
+      "At Risk": {
+        "precision": 0.8235294117647058,
+        "recall": 0.7777777777777778,
+        "f1-score": 0.8,
+        "support": 36.0
+      },
+      "Average": {
+        "precision": 0.7272727272727273,
+        "recall": 0.7887323943661971,
+        "f1-score": 0.7567567567567568,
+        "support": 71.0
+      },
+      "Excellent": {
+        "precision": 0.8444444444444444,
+        "recall": 0.8085106382978723,
+        "f1-score": 0.8260869565217391,
+        "support": 47.0
+      },
+      "Good": {
+        "precision": 0.7857142857142857,
+        "recall": 0.7674418604651163,
+        "f1-score": 0.7764705882352941,
+        "support": 86.0
+      },
+      "accuracy": 0.7833333333333333,
+      "macro avg": {
+        "precision": 0.7952402172990408,
+        "recall": 0.7856156677267409,
+        "f1-score": 0.7898285753784475,
+        "support": 240.0
+      },
+      "weighted avg": {
+        "precision": 0.7855989163342104,
+        "recall": 0.7833333333333333,
+        "f1-score": 0.7838845303103615,
+        "support": 240.0
+      }
+    }
+  },
+  "feature_importances": [
+    {
+      "feature": "midterm_score",
+      "importance": 19.14
+    },
+    {
+      "feature": "previous_gpa",
+      "importance": 12.69
+    },
+    {
+      "feature": "study_hours_per_week",
+      "importance": 8.58
+    },
+    {
+      "feature": "assignment_completion",
+      "importance": 8.3
+    },
+    {
+      "feature": "attendance_rate",
+      "importance": 8.02
+    },
+    {
+      "feature": "absences",
+      "importance": 6.48
+    },
+    {
+      "feature": "tutoring_No",
+      "importance": 5.0
+    },
+    {
+      "feature": "tutoring_Yes",
+      "importance": 5.0
+    },
+    {
+      "feature": "parental_education_PhD",
+      "importance": 4.91
+    },
+    {
+      "feature": "internet_access_No",
+      "importance": 4.81
+    },
+    {
+      "feature": "internet_access_Yes",
+      "importance": 4.81
+    },
+    {
+      "feature": "parental_education_High School",
+      "importance": 4.76
+    }
+  ],
+  "figures": [
+    "score_distribution.png",
+    "correlation_heatmap.png",
+    "actual_vs_predicted.png",
+    "feature_importance.png",
+    "confusion_matrix.png"
+  ]
+}
