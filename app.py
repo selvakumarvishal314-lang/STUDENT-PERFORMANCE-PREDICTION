@@ -1,18 +1,82 @@
-"""Flask web dashboard and REST API for Student Academic Performance Prediction."""
+
+"""Flask dashboard with student prediction and user authentication."""
 
 import io
 import json
 import os
 from pathlib import Path
+from datetime import timedelta
 
 import pandas as pd
-from flask import Flask, jsonify, render_template, request, send_file, send_from_directory
+from flask import (
+    Flask, jsonify, render_template, request,
+    send_file, send_from_directory, redirect, url_for
+)
+from flask_login import LoginManager, login_required, current_user
 
-from src.config import ALL_FEATURES, CATEGORICAL_OPTIONS, DATA_PATH, FIGURES_DIR, METRICS_PATH
+from src.config import (
+    ALL_FEATURES, CATEGORICAL_OPTIONS,
+    DATA_PATH, FIGURES_DIR, METRICS_PATH
+)
 from src.predict import load_models, predict_dataframe, predict_single
 
+from extensions import db, login_manager, mail, oauth
+from models import User
+from auth import auth_bp
+
+
 app = Flask(__name__)
-app.config["MAX_CONTENT_LENGTH"] = 5 * 1024 * 1024  # 5 MB CSV upload limit
+app.config["TEMPLATES_AUTO_RELOAD"] = True
+app.config["SECRET_KEY"] = os.environ.get("SECRET_KEY")
+if not app.config["SECRET_KEY"]:
+    raise RuntimeError("Set a secure SECRET_KEY environment variable.")
+
+app.config["MAX_CONTENT_LENGTH"] = 5 * 1024 * 1024
+app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///student_users.db"
+app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
+app.config["PERMANENT_SESSION_LIFETIME"] = timedelta(hours=8)
+app.config["SESSION_COOKIE_HTTPONLY"] = True
+app.config["SESSION_COOKIE_SAMESITE"] = "Lax"
+app.config["SESSION_COOKIE_SECURE"] = os.environ.get("COOKIE_SECURE", "0") == "1"
+
+# Email settings (configure with environment variables)
+app.config["MAIL_SERVER"] = os.environ.get("MAIL_SERVER", "smtp.gmail.com")
+app.config["MAIL_PORT"] = int(os.environ.get("MAIL_PORT", "587"))
+app.config["MAIL_USE_TLS"] = True
+app.config["MAIL_USERNAME"] = os.environ.get("MAIL_USERNAME")
+app.config["MAIL_PASSWORD"] = os.environ.get("MAIL_PASSWORD")
+app.config["MAIL_DEFAULT_SENDER"] = os.environ.get("MAIL_USERNAME")
+
+db.init_app(app)
+login_manager.init_app(app)
+mail.init_app(app)
+oauth.init_app(app)
+
+login_manager.login_view = "auth.login"
+
+
+@login_manager.user_loader
+def load_user(user_id):
+    return db.session.get(User, int(user_id))
+
+
+# Google OAuth configuration
+google_client_id = os.environ.get("GOOGLE_CLIENT_ID")
+google_client_secret = os.environ.get("GOOGLE_CLIENT_SECRET")
+
+if google_client_id and google_client_secret:
+    oauth.register(
+        name="google",
+        client_id=google_client_id,
+        client_secret=google_client_secret,
+        server_metadata_url=(
+            "https://accounts.google.com/.well-known/openid-configuration"
+        ),
+        client_kwargs={"scope": "openid email profile"},
+    )
+
+
+app.register_blueprint(auth_bp)
 
 
 def _ensure_artifacts_hint() -> bool:
@@ -24,6 +88,7 @@ def _ensure_artifacts_hint() -> bool:
 
 
 @app.route("/")
+@login_required
 def index():
     return render_template(
         "index.html",
@@ -34,16 +99,15 @@ def index():
 
 @app.route("/api/health")
 def health():
-    return jsonify(
-        {
-            "status": "ok",
-            "models_ready": _ensure_artifacts_hint(),
-            "dataset_ready": DATA_PATH.exists(),
-        }
-    )
+    return jsonify({
+        "status": "ok",
+        "models_ready": _ensure_artifacts_hint(),
+        "dataset_ready": DATA_PATH.exists(),
+    })
 
 
 @app.route("/api/metrics")
+@login_required
 def get_metrics():
     if not METRICS_PATH.exists():
         return (
@@ -55,6 +119,7 @@ def get_metrics():
 
 
 @app.route("/api/predict", methods=["POST"])
+@login_required
 def api_predict():
     payload = request.get_json(silent=True)
     if not isinstance(payload, dict):
@@ -69,9 +134,11 @@ def api_predict():
 
 
 @app.route("/api/predict-batch", methods=["POST"])
+@login_required
 def api_predict_batch():
     if "file" not in request.files:
         return jsonify({"error": "Please upload a CSV file using the 'file' field."}), 400
+
     upload = request.files["file"]
     if not upload.filename or not upload.filename.lower().endswith(".csv"):
         return jsonify({"error": "Only .csv files are supported."}), 400
@@ -105,25 +172,26 @@ def api_predict_batch():
     csv_buffer = io.StringIO()
     pred_df.to_csv(csv_buffer, index=False)
 
-    return jsonify(
-        {
-            "summary": summary,
-            "columns": pred_df.columns.tolist(),
-            "rows": pred_df.head(200).fillna("").to_dict(orient="records"),
-            "truncated": len(pred_df) > 200,
-            "csv_content": csv_buffer.getvalue(),
-        }
-    )
+    return jsonify({
+        "summary": summary,
+        "columns": pred_df.columns.tolist(),
+        "rows": pred_df.head(200).fillna("").to_dict(orient="records"),
+        "truncated": len(pred_df) > 200,
+        "csv_content": csv_buffer.getvalue(),
+    })
 
 
 @app.route("/api/sample-batch-csv")
+@login_required
 def sample_batch_csv():
     if not DATA_PATH.exists():
         return jsonify({"error": "Dataset not found. Run 'python -m src.generate_dataset'."}), 404
+
     df = pd.read_csv(DATA_PATH)
     cols = ["student_id"] + ALL_FEATURES
     sample = df[cols].head(12)
     buf = io.BytesIO(sample.to_csv(index=False).encode("utf-8"))
+
     return send_file(
         buf,
         mimetype="text/csv",
@@ -133,6 +201,7 @@ def sample_batch_csv():
 
 
 @app.route("/api/dataset")
+@login_required
 def get_dataset():
     if not DATA_PATH.exists():
         return jsonify({"error": "Dataset not found. Run 'python -m src.generate_dataset'."}), 404
@@ -143,8 +212,10 @@ def get_dataset():
     search = request.args.get("search", "").strip().lower()
 
     df = pd.read_csv(DATA_PATH)
+
     if band and band != "All":
         df = df[df["performance_band"] == band]
+
     if search:
         mask = df["student_id"].astype(str).str.lower().str.contains(search, na=False)
         df = df[mask]
@@ -155,19 +226,18 @@ def get_dataset():
     start = (page - 1) * page_size
     slice_df = df.iloc[start : start + page_size]
 
-    return jsonify(
-        {
-            "total": total,
-            "page": page,
-            "page_size": page_size,
-            "total_pages": total_pages,
-            "columns": df.columns.tolist(),
-            "rows": slice_df.to_dict(orient="records"),
-        }
-    )
+    return jsonify({
+        "total": total,
+        "page": page,
+        "page_size": page_size,
+        "total_pages": total_pages,
+        "columns": df.columns.tolist(),
+        "rows": slice_df.to_dict(orient="records"),
+    })
 
 
 @app.route("/figures/<path:filename>")
+@login_required
 def serve_figure(filename: str):
     target = Path(FIGURES_DIR) / filename
     if not target.exists():
@@ -175,8 +245,18 @@ def serve_figure(filename: str):
     return send_from_directory(FIGURES_DIR, filename)
 
 
+@app.context_processor
+def inject_user():
+    return {"logged_in_user": current_user}
+
+
+with app.app_context():
+    db.create_all()
+
+
 if __name__ == "__main__":
     debug_mode = os.environ.get("FLASK_DEBUG", "0") == "1"
     port = int(os.environ.get("PORT", "5000"))
     print(f"Starting Student Performance Prediction Dashboard at http://127.0.0.1:{port}")
     app.run(host="127.0.0.1", port=port, debug=debug_mode)
+

@@ -1,308 +1,681 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Student Academic Performance Predictor</title>
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d20">
+  <title>Student Academic Performance Prediction System</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
+
 <body>
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <div class="brand">
-        <div class="brand-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M22 10L12 5 2 10l10 5 10-5z" />
-            <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5" />
-          </svg>
+  <div class="app-layout">
+
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="sidebar-logo">🎓</div>
+        <span class="sidebar-brand-name" style="font-size: 12px; line-height: 1.4;">
+          Student Academic<br>Performance Prediction System
+        </span>
+      </div>
+
+      <div class="sidebar-section-label">WORKSPACE</div>
+
+      <nav class="sidebar-nav" role="tablist" aria-label="Dashboard navigation">
+
+        <button type="button" class="tab-btn active" data-tab="predictor" role="tab" aria-selected="true">
+          <span class="nav-icon">⌂</span>
+          <span class="nav-text">Dashboard</span>
+        </button>
+
+        <button type="button" class="tab-btn" data-tab="batch" role="tab" aria-selected="false">
+          <span class="nav-icon">▦</span>
+          <span class="nav-text">Batch Analytics</span>
+        </button>
+
+        <button type="button" class="tab-btn" data-tab="simulator" role="tab" aria-selected="false">
+          <span class="nav-icon">◈</span>
+          <span class="nav-text">What-If Simulator</span>
+        </button>
+
+        <button type="button" class="tab-btn" data-tab="insights" role="tab" aria-selected="false">
+          <span class="nav-icon">✧</span>
+          <span class="nav-text">AI Insights</span>
+        </button>
+
+        <button type="button" class="tab-btn" data-tab="dataset" role="tab" aria-selected="false">
+          <span class="nav-icon">▤</span>
+          <span class="nav-text">Student Records</span>
+        </button>
+
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="sidebar-ai-card">
+          <span class="ai-glow-icon">✦</span>
+          <strong>AI Intelligence</strong>
+          <small>Academic analytics platform</small>
         </div>
-        <div>
-          <h1>Student Academic Performance Predictor</h1>
-          <p class="subtitle">End-to-end ML dashboard &bull; Regression &amp; Risk Classification</p>
+        <div class="sidebar-version">AI STUDENT INTELLIGENCE · V1.0</div>
+      </div>
+    </aside>
+
+    <div class="app-main">
+
+      <header class="main-header">
+        <div class="header-title">
+          <div class="header-mobile-logo">🎓</div>
+          <div>
+            <h1>AI Student Intelligence</h1>
+            <p>Smart Academic Analytics & Machine Learning</p>
+          </div>
         </div>
-      </div>
-      <div class="status-pill {{ 'ready' if models_ready else 'warn' }}">
-        <span class="dot"></span>
-        <span>{{ 'Models Loaded' if models_ready else 'Training Required' }}</span>
-      </div>
-    </div>
-  </header>
 
-  <nav class="tabbar" role="tablist">
-    <div class="container tabbar-inner">
-      <button class="tab-btn active" data-tab="predictor" role="tab" aria-selected="true">Predictor</button>
-      <button class="tab-btn" data-tab="batch" role="tab" aria-selected="false">Batch CSV</button>
-      <button class="tab-btn" data-tab="insights" role="tab" aria-selected="false">Model Insights</button>
-      <button class="tab-btn" data-tab="dataset" role="tab" aria-selected="false">Dataset Explorer</button>
-    </div>
-  </nav>
+        <div class="header-actions">
 
-  <main class="container main-content">
-    {% if not models_ready %}
-    <div class="alert-banner">
-      Trained model files are not yet available. Run <code>python -m src.train</code> in your VS Code terminal, then refresh this page.
-    </div>
-    {% endif %}
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch theme" title="Switch theme">
+            <span id="theme-icon">🌙</span>
+            <span id="theme-label">Dark Mode</span>
+          </button>
 
-    <!-- TAB 1: PREDICTOR -->
-    <section id="tab-predictor" class="tab-panel active">
-      <div class="preset-bar">
-        <span class="preset-label">Quick Profiles:</span>
-        <button type="button" class="chip-btn" data-preset="excellent">High Achiever</button>
-        <button type="button" class="chip-btn" data-preset="average">Typical Student</button>
-        <button type="button" class="chip-btn" data-preset="risk">Needs Support</button>
-      </div>
-
-      <div class="predictor-grid">
-        <form id="predict-form" class="card form-card">
-          <div class="card-header">
-            <h2>Student Profile</h2>
-            <span class="muted">Adjust indicators to predict final exam score</span>
+          <div class="status-pill {{ 'ready' if models_ready else 'warn' }}">
+            <span class="status-dot"></span>
+            <span>{{ 'Models Loaded' if models_ready else 'Training Required' }}</span>
           </div>
 
-          <div class="form-grid">
-            <div class="field">
-              <div class="field-top">
-                <label for="attendance_rate">Attendance Rate (%)</label>
-                <span class="val-badge" id="val-attendance_rate">85%</span>
+          <details class="account-menu" id="account-menu">
+            <summary class="account-trigger">
+              <span class="account-avatar" id="header-avatar">👤</span>
+              <span class="account-name" id="header-account-name">{{ logged_in_user.name }}</span>
+              <span class="account-arrow">⌄</span>
+            </summary>
+
+            <div class="account-dropdown">
+              <div class="account-dropdown-header">
+                <div class="account-avatar large" id="dropdown-avatar">👤</div>
+                <div>
+                  <strong id="dropdown-name">{{ logged_in_user.name }}</strong>
+                  <small id="dropdown-email">{{ logged_in_user.email }}</small>
+                </div>
               </div>
-              <input type="range" id="attendance_rate" name="attendance_rate" min="30" max="100" step="0.5" value="85" />
+
+              <div class="account-divider"></div>
+
+              <button type="button" class="account-menu-item" id="open-profile">
+                <span>♙</span>
+                <div>
+                  <strong>My Profile</strong>
+                  <small>Edit your profile details</small>
+                </div>
+              </button>
+
+              <button type="button" class="account-menu-item" id="open-settings">
+                <span>⚙</span>
+                <div>
+                  <strong>Account Settings</strong>
+                  <small>Account preferences</small>
+                </div>
+              </button>
+
+              <button type="button" class="account-menu-item" id="open-appearance">
+                <span>☼</span>
+                <div>
+                  <strong>Appearance</strong>
+                  <small>Change dashboard theme</small>
+                </div>
+              </button>
+
+              <div class="account-divider"></div>
+
+              <form action="{{ url_for('auth.logout') }}" method="GET">
+                <button type="submit" class="account-menu-item logout-menu-item">
+                  <span>↪</span>
+                  <div>
+                    <strong>Logout</strong>
+                    <small>Sign out of your account</small>
+                  </div>
+                </button>
+              </form>
+          </details>
+
+        </div>
+      </header>
+
+      <main class="main-content">
+
+        {% if not models_ready %}
+        <div class="alert-banner">
+          <strong>Model files not found.</strong>
+          Run <code>python -m src.train</code> in your VS Code terminal and refresh.
+        </div>
+        {% endif %}
+
+        <!-- DASHBOARD -->
+        <section id="tab-predictor" class="tab-panel active" role="tabpanel">
+
+          <div class="dashboard-hero">
+            <div class="hero-content">
+              <span class="hero-eyebrow">✦ AI POWERED ACADEMIC PLATFORM</span>
+              <h2>Welcome to your<br><span>Student Intelligence Center</span></h2>
+              <p>
+                Analyse student indicators, predict academic performance
+                and discover meaningful study recommendations.
+              </p>
             </div>
 
-            <div class="field">
-              <div class="field-top">
-                <label for="study_hours_per_week">Study Hours / Week</label>
-                <span class="val-badge" id="val-study_hours_per_week">14 hrs</span>
-              </div>
-              <input type="range" id="study_hours_per_week" name="study_hours_per_week" min="0" max="40" step="0.5" value="14" />
-            </div>
-
-            <div class="field">
-              <div class="field-top">
-                <label for="previous_gpa">Previous GPA (0–4.0)</label>
-                <span class="val-badge" id="val-previous_gpa">3.10</span>
-              </div>
-              <input type="range" id="previous_gpa" name="previous_gpa" min="0.5" max="4.0" step="0.05" value="3.1" />
-            </div>
-
-            <div class="field">
-              <div class="field-top">
-                <label for="midterm_score">Midterm Score (0–100)</label>
-                <span class="val-badge" id="val-midterm_score">76</span>
-              </div>
-              <input type="range" id="midterm_score" name="midterm_score" min="10" max="100" step="0.5" value="76" />
-            </div>
-
-            <div class="field">
-              <div class="field-top">
-                <label for="assignment_completion">Assignment Completion (%)</label>
-                <span class="val-badge" id="val-assignment_completion">85%</span>
-              </div>
-              <input type="range" id="assignment_completion" name="assignment_completion" min="0" max="100" step="1" value="85" />
-            </div>
-
-            <div class="field">
-              <div class="field-top">
-                <label for="sleep_hours">Sleep Hours / Night</label>
-                <span class="val-badge" id="val-sleep_hours">7.5 hrs</span>
-              </div>
-              <input type="range" id="sleep_hours" name="sleep_hours" min="3" max="12" step="0.5" value="7.5" />
-            </div>
-
-            <div class="field">
-              <div class="field-top">
-                <label for="extracurricular_hours">Extracurricular / Week</label>
-                <span class="val-badge" id="val-extracurricular_hours">4 hrs</span>
-              </div>
-              <input type="range" id="extracurricular_hours" name="extracurricular_hours" min="0" max="20" step="0.5" value="4" />
-            </div>
-
-            <div class="field">
-              <div class="field-top">
-                <label for="absences">Absences (days)</label>
-                <span class="val-badge" id="val-absences">4</span>
-              </div>
-              <input type="range" id="absences" name="absences" min="0" max="30" step="1" value="4" />
-            </div>
-
-            <div class="field">
-              <label for="parental_education">Parental Education</label>
-              <select id="parental_education" name="parental_education">
-                {% for opt in categorical_options.parental_education %}
-                <option value="{{ opt }}" {% if opt == 'Bachelors' %}selected{% endif %}>{{ opt }}</option>
-                {% endfor %}
-              </select>
-            </div>
-
-            <div class="field">
-              <label for="internet_access">Internet Access at Home</label>
-              <select id="internet_access" name="internet_access">
-                {% for opt in categorical_options.internet_access %}
-                <option value="{{ opt }}" {% if opt == 'Yes' %}selected{% endif %}>{{ opt }}</option>
-                {% endfor %}
-              </select>
-            </div>
-
-            <div class="field">
-              <label for="tutoring">Tutoring / Extra Help</label>
-              <select id="tutoring" name="tutoring">
-                {% for opt in categorical_options.tutoring %}
-                <option value="{{ opt }}" {% if opt == 'No' %}selected{% endif %}>{{ opt }}</option>
-                {% endfor %}
-              </select>
-            </div>
-
-            <div class="field">
-              <label for="school_type">School Type</label>
-              <select id="school_type" name="school_type">
-                {% for opt in categorical_options.school_type %}
-                <option value="{{ opt }}" {% if opt == 'Public' %}selected{% endif %}>{{ opt }}</option>
-                {% endfor %}
-              </select>
+            <div class="hero-visual" aria-hidden="true">
+              <div class="hero-orbit orbit-one"></div>
+              <div class="hero-orbit orbit-two"></div>
+              <div class="hero-core">AI</div>
             </div>
           </div>
 
-          <div class="form-actions">
-            <button type="submit" class="btn btn-primary" id="predict-btn">Predict Performance</button>
-            <span id="predict-error" class="inline-error"></span>
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker">QUICK ACTIONS</span>
+              <h2>Student Profiles</h2>
+              <p>Choose a sample profile to start a prediction.</p>
+            </div>
           </div>
-        </form>
 
-        <div class="results-column">
-          <div class="card score-card">
-            <div class="gauge-wrap">
-              <svg class="gauge" viewBox="0 0 180 180" aria-label="Predicted Score Gauge">
-                <circle class="gauge-bg" cx="90" cy="90" r="74" />
-                <circle class="gauge-fill" id="gauge-fill" cx="90" cy="90" r="74" />
-              </svg>
-              <div class="gauge-center">
-                <span class="gauge-score" id="pred-score">--</span>
-                <span class="gauge-unit">Predicted Score</span>
+          <div class="preset-bar">
+            <button type="button" class="chip-btn" data-preset="excellent">✦ High Achiever</button>
+            <button type="button" class="chip-btn" data-preset="average">◈ Typical Student</button>
+            <button type="button" class="chip-btn" data-preset="risk">◎ Needs Support</button>
+          </div>
+
+          <div class="predictor-grid">
+
+            <form id="predict-form" class="card form-card">
+
+              <div class="card-header">
+                <div class="section-title-row">
+                  <div class="section-icon">⌁</div>
+                  <div>
+                    <h2>Student Profile</h2>
+                    <p class="muted">Enter student academic indicators</p>
+                  </div>
+                </div>
+                <span class="step-label">12 INPUTS</span>
+              </div>
+
+              <div class="form-grid">
+
+                <div class="field">
+                  <div class="field-top">
+                    <label for="attendance_rate">Attendance Rate (%)</label>
+                    <span class="val-badge" id="val-attendance_rate">85%</span>
+                  </div>
+                  <input type="range" id="attendance_rate" name="attendance_rate" min="30" max="100" step="0.5"
+                    value="85">
+                </div>
+
+                <div class="field">
+                  <div class="field-top">
+                    <label for="study_hours_per_week">Study Hours / Week</label>
+                    <span class="val-badge" id="val-study_hours_per_week">14 hrs</span>
+                  </div>
+                  <input type="range" id="study_hours_per_week" name="study_hours_per_week" min="0" max="40" step="0.5"
+                    value="14">
+                </div>
+
+                <div class="field">
+                  <div class="field-top">
+                    <label for="previous_gpa">Previous GPA (0–4.0)</label>
+                    <span class="val-badge" id="val-previous_gpa">3.10</span>
+                  </div>
+                  <input type="range" id="previous_gpa" name="previous_gpa" min="0.5" max="4.0" step="0.05" value="3.1">
+                </div>
+
+                <div class="field">
+                  <div class="field-top">
+                    <label for="midterm_score">Midterm Score (0–100)</label>
+                    <span class="val-badge" id="val-midterm_score">76</span>
+                  </div>
+                  <input type="range" id="midterm_score" name="midterm_score" min="10" max="100" step="0.5" value="76">
+                </div>
+
+                <div class="field">
+                  <div class="field-top">
+                    <label for="assignment_completion">Assignment Completion (%)</label>
+                    <span class="val-badge" id="val-assignment_completion">85%</span>
+                  </div>
+                  <input type="range" id="assignment_completion" name="assignment_completion" min="0" max="100" step="1"
+                    value="85">
+                </div>
+
+                <div class="field">
+                  <div class="field-top">
+                    <label for="sleep_hours">Sleep Hours / Night</label>
+                    <span class="val-badge" id="val-sleep_hours">7.5 hrs</span>
+                  </div>
+                  <input type="range" id="sleep_hours" name="sleep_hours" min="3" max="12" step="0.5" value="7.5">
+                </div>
+
+                <div class="field">
+                  <div class="field-top">
+                    <label for="extracurricular_hours">Extracurricular / Week</label>
+                    <span class="val-badge" id="val-extracurricular_hours">4 hrs</span>
+                  </div>
+                  <input type="range" id="extracurricular_hours" name="extracurricular_hours" min="0" max="20"
+                    step="0.5" value="4">
+                </div>
+
+                <div class="field">
+                  <div class="field-top">
+                    <label for="absences">Absences (days)</label>
+                    <span class="val-badge" id="val-absences">4</span>
+                  </div>
+                  <input type="range" id="absences" name="absences" min="0" max="30" step="1" value="4">
+                </div>
+
+                <div class="field">
+                  <label for="parental_education">Parental Education</label>
+                  <select id="parental_education" name="parental_education">
+                    {% for opt in categorical_options.parental_education %}
+                    <option value="{{ opt }}" {% if opt=='Bachelors' %}selected{% endif %}>{{ opt }}</option>
+                    {% endfor %}
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="internet_access">Internet Access at Home</label>
+                  <select id="internet_access" name="internet_access">
+                    {% for opt in categorical_options.internet_access %}
+                    <option value="{{ opt }}" {% if opt=='Yes' %}selected{% endif %}>{{ opt }}</option>
+                    {% endfor %}
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="tutoring">Tutoring / Extra Help</label>
+                  <select id="tutoring" name="tutoring">
+                    {% for opt in categorical_options.tutoring %}
+                    <option value="{{ opt }}" {% if opt=='No' %}selected{% endif %}>{{ opt }}</option>
+                    {% endfor %}
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="school_type">School Type</label>
+                  <select id="school_type" name="school_type">
+                    {% for opt in categorical_options.school_type %}
+                    <option value="{{ opt }}" {% if opt=='Public' %}selected{% endif %}>{{ opt }}</option>
+                    {% endfor %}
+                  </select>
+                </div>
+
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="predict-btn">
+                  ✧ Predict Performance
+                </button>
+                <span id="predict-error" class="inline-error"></span>
+              </div>
+
+            </form>
+
+            <div class="results-column">
+
+              <div class="card score-card">
+                <div class="result-heading">
+                  <div>
+                    <span class="section-kicker">AI MODEL OUTPUT</span>
+                    <h2>Performance Overview</h2>
+                  </div>
+                  <span class="live-indicator"><span></span> LIVE</span>
+                </div>
+
+                <div class="gauge-wrap">
+                  <svg class="gauge" viewBox="0 0 180 180">
+                    <circle class="gauge-bg" cx="90" cy="90" r="74"></circle>
+                    <circle class="gauge-fill" id="gauge-fill" cx="90" cy="90" r="74"></circle>
+                  </svg>
+                  <div class="gauge-center">
+                    <span class="gauge-score" id="pred-score">--</span>
+                    <span class="gauge-unit">Predicted Score</span>
+                  </div>
+                </div>
+
+                <div class="badge-row">
+                  <span class="badge badge-neutral" id="pred-band">Band: --</span>
+                  <span class="badge badge-neutral" id="pred-risk">Risk: --</span>
+                  <span class="badge badge-neutral" id="pred-pass">Status: --</span>
+                </div>
+              </div>
+
+              <div class="card">
+                <div class="section-title-row">
+                  <div class="section-icon">▥</div>
+                  <div>
+                    <h3>Band Probability Breakdown</h3>
+                    <p class="muted">Classifier probability distribution</p>
+                  </div>
+                </div>
+                <div id="prob-bars" class="prob-list">
+                  <p class="muted">Run a prediction to see classifier probabilities.</p>
+                </div>
+              </div>
+
+              <div class="card">
+                <div class="section-title-row">
+                  <div class="section-icon">✧</div>
+                  <div>
+                    <h3>Study Recommendations</h3>
+                    <p class="muted">Personalized areas to focus on</p>
+                  </div>
+                </div>
+                <ul id="rec-list" class="rec-list">
+                  <li class="muted">Recommendations will appear after prediction.</li>
+                </ul>
+              </div>
+
+            </div>
+          </div>
+        </section>
+        <!-- WHAT-IF SIMULATOR -->
+        <section id="tab-simulator" class="tab-panel" role="tabpanel">
+
+          <div class="page-banner">
+            <span class="section-kicker">ACADEMIC IMPROVEMENT TOOL</span>
+            <h2>What-If <span>Simulator</span></h2>
+            <p>
+              Explore how changes in student indicators affect predicted academic performance.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Adjust Student Indicators</h3>
+            <p class="muted">Change these values to compare predictions.</p>
+
+            <div class="form-grid">
+
+              <div class="field">
+                <label for="sim-attendance">Attendance Rate (%)</label>
+                <input type="range" id="sim-attendance" min="30" max="100" value="85">
+                <span id="sim-attendance-value">85%</span>
+              </div>
+
+              <div class="field">
+                <label for="sim-study">Study Hours / Week</label>
+                <input type="range" id="sim-study" min="0" max="40" value="14">
+                <span id="sim-study-value">14 hrs</span>
+              </div>
+
+              <div class="field">
+                <label for="sim-midterm">Midterm Score</label>
+                <input type="range" id="sim-midterm" min="10" max="100" value="76">
+                <span id="sim-midterm-value">76</span>
+              </div>
+
+            </div>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-primary" id="run-simulator">
+                Compare Prediction
+              </button>
+            </div>
+
+            <div id="simulator-result" class="simulator-result" hidden>
+              <h3>Simulation Result</h3>
+              <p>Current Score: <strong id="sim-current-score">--</strong></p>
+              <p>New Predicted Score: <strong id="sim-new-score">--</strong></p>
+              <p>Difference: <strong id="sim-difference">--</strong></p>
+              <p id="simulator-message" class="muted"></p>
+            </div>
+
+            <p id="simulator-error" class="inline-error"></p>
+
+          </div>
+        </section>
+
+        <!-- BATCH ANALYTICS -->
+        <section id="tab-batch" class="tab-panel" role="tabpanel">
+
+          <div class="page-banner">
+            <span class="section-kicker">MULTI-STUDENT ANALYSIS</span>
+            <h2>Batch <span>Analytics</span></h2>
+            <p>Upload student data and generate batch predictions.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-header row-between">
+              <div>
+                <h2>Batch Student Prediction</h2>
+                <p class="muted">Upload a CSV file with student indicators.</p>
+              </div>
+              <a class="btn btn-secondary" href="/api/sample-batch-csv">
+                ↓ Download Sample CSV
+              </a>
+            </div>
+
+            <label class="dropzone" for="batch-file" id="dropzone">
+              <input type="file" id="batch-file" accept=".csv" hidden>
+              <div class="upload-icon">↑</div>
+              <div class="dropzone-title">Drop your CSV file here</div>
+              <div class="dropzone-sub" id="dropzone-file">
+                Or click to browse. Required columns: attendance_rate,
+                study_hours_per_week, previous_gpa, midterm_score,
+                assignment_completion, sleep_hours, extracurricular_hours,
+                absences, parental_education, internet_access, tutoring, school_type.
+              </div>
+            </label>
+
+            <div class="form-actions">
+              <button type="button" class="btn btn-primary" id="run-batch-btn" disabled>
+                Run Batch Prediction
+              </button>
+              <button type="button" class="btn btn-secondary" id="download-batch-btn" hidden>
+                Download Results CSV
+              </button>
+              <span id="batch-error" class="inline-error"></span>
+            </div>
+          </div>
+
+          <div id="batch-results" hidden>
+            <div class="kpi-grid" id="batch-kpis"></div>
+            <div class="card">
+              <div class="card-header row-between">
+                <h3>Prediction Preview</h3>
+                <span class="muted" id="batch-preview-note"></span>
+              </div>
+              <div class="table-wrap">
+                <table id="batch-table"></table>
               </div>
             </div>
-            <div class="badge-row">
-              <span class="badge badge-neutral" id="pred-band">Band: --</span>
-              <span class="badge badge-neutral" id="pred-risk">Risk: --</span>
-              <span class="badge badge-neutral" id="pred-pass">Status: --</span>
+          </div>
+
+        </section>
+
+        <!-- AI INSIGHTS -->
+        <section id="tab-insights" class="tab-panel" role="tabpanel">
+
+          <div class="page-banner">
+            <span class="section-kicker">MODEL PERFORMANCE CENTER</span>
+            <h2>AI <span>Insights</span></h2>
+            <p>Explore model accuracy, regression results and analytical charts.</p>
+          </div>
+
+          <div class="kpi-grid" id="insights-kpis"></div>
+
+          <div class="two-col">
+            <div class="card">
+              <h3>Regression Models</h3>
+              <p class="muted">Target: final_score</p>
+              <div class="table-wrap">
+                <table id="reg-table"></table>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Classification Models</h3>
+              <p class="muted">Target: performance_band</p>
+              <div class="table-wrap">
+                <table id="clf-table"></table>
+              </div>
+            </div>
+          </div>
+
+          <div class="charts-grid" id="charts-grid"></div>
+        </section>
+
+        <!-- STUDENT RECORDS -->
+        <section id="tab-dataset" class="tab-panel" role="tabpanel">
+
+          <div class="page-banner">
+            <span class="section-kicker">DATA EXPLORER</span>
+            <h2>Student <span>Records</span></h2>
+            <p>Search and filter your available student dataset.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-header row-between wrap">
+              <div>
+                <h2>Student Dataset Explorer</h2>
+                <p class="muted" id="dataset-count">Loading student records…</p>
+              </div>
+
+              <div class="filter-bar">
+                <input type="text" id="ds-search" placeholder="Search Student ID (e.g. STU1012)">
+                <select id="ds-band">
+                  <option value="All">All Bands</option>
+                  <option value="At Risk">At Risk</option>
+                  <option value="Average">Average</option>
+                  <option value="Good">Good</option>
+                  <option value="Excellent">Excellent</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="table-wrap">
+              <table id="ds-table"></table>
+            </div>
+
+            <div class="pagination">
+              <button type="button" class="btn btn-secondary" id="ds-prev">
+                ← Previous
+              </button>
+              <span id="ds-page-info" class="muted">Page 1 / 1</span>
+              <button type="button" class="btn btn-secondary" id="ds-next">
+                Next →
+              </button>
+            </div>
+          </div>
+        </section>
+        <!-- MY PROFILE -->
+        <section id="tab-profile" class="tab-panel" role="tabpanel">
+
+          <div class="page-banner">
+            <span class="section-kicker">PERSONAL ACCOUNT</span>
+            <h2>My <span>Profile</span></h2>
+            <p>Manage your account information.</p>
+          </div>
+
+          <div class="card profile-card">
+            <div class="section-title-row">
+              <div class="section-icon">♙</div>
+              <div>
+                <h2>Profile Information</h2>
+                <p class="muted">
+                  Your account details are connected to your signed-in account.
+                </p>
+              </div>
+            </div>
+
+            <div class="profile-editor">
+
+              <div class="profile-photo-area">
+                <div class="profile-photo" id="profile-photo-preview">👤</div>
+                <label class="btn btn-secondary profile-upload-label" for="profile-photo-input">📷 Change Photo</label>
+                <input type="file" id="profile-photo-input" accept="image/png,image/jpeg,image/webp" hidden>
+                <small class="muted">JPG, PNG or WebP · Up to 2 MB</small>
+              </div>
+
+              <form id="profile-form" class="profile-form">
+
+                <div class="field">
+                  <label for="profile-name">Full Name</label>
+                  <input type="text" id="profile-name" maxlength="60" placeholder="Enter your name" autocomplete="name"
+                    value="{{ logged_in_user.name }}" required>
+                </div>
+
+                <div class="field">
+                  <label for="profile-email">Email Address</label>
+                  <input type="email" id="profile-email" maxlength="120" autocomplete="email"
+                    value="{{ logged_in_user.email }}" readonly>
+                </div>
+
+                <div class="profile-actions">
+                  <button type="submit" class="btn btn-primary" id="save-profile-btn">
+                    Save Profile
+                  </button>
+                  <button type="button" class="btn btn-secondary" id="reset-profile-btn">
+                    Reset
+                  </button>
+                </div>
+
+                <p id="profile-message" class="profile-message" role="status" aria-live="polite"></p>
+              </form>
             </div>
           </div>
 
           <div class="card">
-            <h3>Band Probability Breakdown</h3>
-            <div id="prob-bars" class="prob-list">
-              <p class="muted">Run a prediction to see classifier probabilities.</p>
+            <div class="section-title-row">
+              <div class="section-icon">🔐</div>
+              <div>
+                <h3>Account & Security</h3>
+                <p class="muted">Authentication status</p>
+              </div>
             </div>
+            <p class="muted">
+              You are signed in as <strong>{{ logged_in_user.name }}</strong>
+              ({{ logged_in_user.email }}).
+              Your account is protected by the Flask login session.
+              Your password is never displayed on this page.
+            </p>
+          </div>
+
+        </section>
+
+        <!-- ACCOUNT SETTINGS -->
+        <section id="tab-settings" class="tab-panel" role="tabpanel">
+
+          <div class="page-banner">
+            <span class="section-kicker">PREFERENCES</span>
+            <h2>Account <span>Settings</span></h2>
+            <p>Manage dashboard preferences.</p>
           </div>
 
           <div class="card">
-            <h3>Personalized Study Recommendations</h3>
-            <ul id="rec-list" class="rec-list">
-              <li class="muted">Tailored advice will appear here after prediction.</li>
-            </ul>
+            <h2>Appearance</h2>
+            <p class="muted">
+              Use the theme switch in the top header to change
+              between Light Mode and Dark Mode.
+            </p>
+            <button type="button" class="btn btn-primary" id="settings-theme-btn">
+              Switch Theme
+            </button>
           </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- TAB 2: BATCH CSV -->
-    <section id="tab-batch" class="tab-panel">
-      <div class="card">
-        <div class="card-header row-between">
-          <div>
-            <h2>Batch Student Prediction</h2>
-            <p class="muted">Upload a CSV file with student indicators (up to 2,000 rows) to flag at-risk learners.</p>
-          </div>
-          <a class="btn btn-secondary" href="/api/sample-batch-csv">Download Sample CSV</a>
-        </div>
+        </section>
 
-        <label class="dropzone" for="batch-file" id="dropzone">
-          <input type="file" id="batch-file" accept=".csv" hidden />
-          <div class="dropzone-title">Drop a CSV file here, or click to browse</div>
-          <div class="dropzone-sub" id="dropzone-file">Required columns: attendance_rate, study_hours_per_week, previous_gpa, midterm_score, assignment_completion, sleep_hours, extracurricular_hours, absences, parental_education, internet_access, tutoring, school_type</div>
-        </label>
+      </main>
 
-        <div class="form-actions">
-          <button type="button" class="btn btn-primary" id="run-batch-btn" disabled>Run Batch Prediction</button>
-          <button type="button" class="btn btn-secondary" id="download-batch-btn" hidden>Download Results CSV</button>
-          <span id="batch-error" class="inline-error"></span>
-        </div>
-      </div>
+      <footer class="footer">
+        <strong>AI Student Intelligence</strong> · Python · Flask · Scikit-learn
+        <br>
+        <span class="muted">
+          Note: The bundled dataset is synthetic and intended for project demonstration.
+        </span>
+      </footer>
 
-      <div id="batch-results" hidden>
-        <div class="kpi-grid" id="batch-kpis"></div>
-        <div class="card">
-          <div class="card-header row-between">
-            <h3>Prediction Preview</h3>
-            <span class="muted" id="batch-preview-note"></span>
-          </div>
-          <div class="table-wrap">
-            <table id="batch-table"></table>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- TAB 3: MODEL INSIGHTS -->
-    <section id="tab-insights" class="tab-panel">
-      <div class="kpi-grid" id="insights-kpis"></div>
-
-      <div class="two-col">
-        <div class="card">
-          <h3>Regression Models <span class="muted">(Target: final_score)</span></h3>
-          <div class="table-wrap">
-            <table id="reg-table"></table>
-          </div>
-        </div>
-        <div class="card">
-          <h3>Classification Models <span class="muted">(Target: performance_band)</span></h3>
-          <div class="table-wrap">
-            <table id="clf-table"></table>
-          </div>
-        </div>
-      </div>
-
-      <div class="charts-grid" id="charts-grid"></div>
-    </section>
-
-    <!-- TAB 4: DATASET EXPLORER -->
-    <section id="tab-dataset" class="tab-panel">
-      <div class="card">
-        <div class="card-header row-between wrap">
-          <div>
-            <h2>Dataset Explorer</h2>
-            <p class="muted" id="dataset-count">Loading student records…</p>
-          </div>
-          <div class="filter-bar">
-            <input type="text" id="ds-search" placeholder="Search Student ID (e.g. STU1012)" />
-            <select id="ds-band">
-              <option value="All">All Bands</option>
-              <option value="At Risk">At Risk</option>
-              <option value="Average">Average</option>
-              <option value="Good">Good</option>
-              <option value="Excellent">Excellent</option>
-            </select>
-          </div>
-        </div>
-
-        <div class="table-wrap">
-          <table id="ds-table"></table>
-        </div>
-
-        <div class="pagination">
-          <button type="button" class="btn btn-secondary" id="ds-prev">Previous</button>
-          <span id="ds-page-info" class="muted">Page 1 / 1</span>
-          <button type="button" class="btn btn-secondary" id="ds-next">Next</button>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      Built with Python, scikit-learn, Flask &amp; VS Code &bull; Note: bundled dataset is synthetic and modeled on educational research correlations.
     </div>
-  </footer>
+  </div>
 
   <script src="{{ url_for('static', filename='app.js') }}"></script>
+
 </body>
+
 </html>

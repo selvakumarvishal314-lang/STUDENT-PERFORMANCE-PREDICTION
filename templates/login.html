@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In | Student Academic Performance</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #101b3f, #3157a4);
+        }
+
+        .auth-card {
+            width: 100%;
+            max-width: 420px;
+            padding: 35px;
+            border-radius: 18px;
+            background: white;
+            box-shadow: 0 15px 45px rgba(0, 0, 0, .2);
+        }
+
+        .brand {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .brand h1 {
+            color: #23458c;
+            font-size: 23px;
+            margin-bottom: 8px;
+        }
+
+        .brand p {
+            color: #777;
+            font-size: 13px;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 22px;
+        }
+
+        .tabs button {
+            flex: 1;
+            padding: 11px;
+            border: 0;
+            border-radius: 8px;
+            cursor: pointer;
+            background: #edf1f8;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .tabs button.active {
+            background: #3157a4;
+            color: white;
+        }
+
+        .auth-form {
+            display: none;
+        }
+
+        .auth-form.active {
+            display: block;
+        }
+
+        label {
+            display: block;
+            margin: 14px 0 7px;
+            font-size: 13px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #d5dbea;
+            border-radius: 8px;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #3157a4;
+        }
+
+        .primary-btn {
+            width: 100%;
+            margin-top: 20px;
+            padding: 13px;
+            border: 0;
+            border-radius: 8px;
+            background: #3157a4;
+            color: white;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .google-btn {
+            display: block;
+            width: 100%;
+            margin-top: 14px;
+            padding: 12px;
+            border: 1px solid #d5dbea;
+            border-radius: 8px;
+            background: white;
+            color: #333;
+            text-align: center;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .links {
+            margin-top: 17px;
+            text-align: center;
+            font-size: 13px;
+        }
+
+        .links a {
+            color: #3157a4;
+            text-decoration: none;
+        }
+
+        .message {
+            margin-bottom: 12px;
+            color: #b42318;
+            font-size: 13px;
+            text-align: center;
+        }
+
+        .divider {
+            margin-top: 18px;
+            color: #888;
+            text-align: center;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="auth-card">
+
+        <div class="brand">
+            <h1>Student Academic<br>Performance Prediction</h1>
+            <p>AI Student Intelligence Dashboard</p>
+        </div>
+
+        <div class="tabs">
+            <button type="button" class="active" id="login-tab" onclick="showForm('login')">Login</button>
+
+            <button type="button" id="register-tab" onclick="showForm('register')">Register</button>
+        </div>
+
+        {% with messages = get_flashed_messages() %}
+        {% if messages %}
+        {% for message in messages %}
+        <p class="message">{{ message }}</p>
+        {% endfor %}
+        {% endif %}
+        {% endwith %}
+
+        <!-- LOGIN FORM -->
+        <form class="auth-form active" id="login-form" method="POST" action="{{ url_for('auth.login') }}">
+
+            <label>Email Address</label>
+            <input type="email" name="email" placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" name="password" placeholder="Enter your password" required>
+
+            <button class="primary-btn" type="submit">
+                Login
+            </button>
+
+            <div class="links">
+                <a href="{{ url_for('auth.forgot_password') }}">
+                    Forgot Password?
+                </a>
+            </div>
+
+            <div class="divider">OR</div>
+
+            <a class="google-btn" href="{{ url_for('auth.google_login') }}">
+                Continue with Google
+            </a>
+        </form>
+
+        <!-- REGISTER FORM -->
+        <form class="auth-form" id="register-form" method="POST" action="{{ url_for('auth.register') }}">
+
+            <label>Full Name</label>
+            <input type="text" name="name" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" name="email" placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" name="password" placeholder="Create a password" minlength="8" required>
+
+            <label>Confirm Password</label>
+            <input type="password" name="confirm_password" placeholder="Confirm your password" minlength="8" required>
+
+            <button class="primary-btn" type="submit">
+                Create Account
+            </button>
+
+            <div class="divider">OR</div>
+
+            <a class="google-btn" href="{{ url_for('auth.google_login') }}">
+                Register with Google
+            </a>
+        </form>
+
+    </div>
+
+    <script>
+        function showForm(type) {
+            document.querySelectorAll(".auth-form")
+                .forEach(form => form.classList.remove("active"));
+
+            document.querySelectorAll(".tabs button")
+                .forEach(button => button.classList.remove("active"));
+
+            document.getElementById(type + "-form")
+                .classList.add("active");
+
+            document.getElementById(type + "-tab")
+                .classList.add("active");
+        }
+    </script>
+</body>
+
+</html>
