@@ -23,6 +23,8 @@ NUMERIC_FEATURES = [
     "sleep_hours",
     "extracurricular_hours",
     "absences",
+    "weekly_practice_tests",
+    "project_completion_rate",
 ]
 
 CATEGORICAL_FEATURES = [
@@ -30,6 +32,7 @@ CATEGORICAL_FEATURES = [
     "internet_access",
     "tutoring",
     "school_type",
+    "class_participation",
 ]
 
 ALL_FEATURES = NUMERIC_FEATURES + CATEGORICAL_FEATURES
@@ -42,6 +45,7 @@ CATEGORICAL_OPTIONS = {
     "internet_access": ["Yes", "No"],
     "tutoring": ["Yes", "No"],
     "school_type": ["Public", "Private"],
+    "class_participation": ["Low", "Medium", "High"],
 }
 
 FEATURE_RANGES = {
@@ -53,6 +57,8 @@ FEATURE_RANGES = {
     "sleep_hours": (2.0, 14.0),
     "extracurricular_hours": (0.0, 30.0),
     "absences": (0.0, 60.0),
+    "weekly_practice_tests": (0.0, 10.0),
+    "project_completion_rate": (0.0, 100.0),
 }
 
 BAND_ORDER = ["At Risk", "Average", "Good", "Excellent"]

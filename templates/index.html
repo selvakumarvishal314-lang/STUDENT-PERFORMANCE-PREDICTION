@@ -5,17 +5,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080d20">
-  <title>Student Academic Performance Prediction System</title>
+  <title>AI Student Intelligence Dashboard</title>
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 
 <body>
   <div class="app-layout">
 
+    <!-- SIDEBAR -->
     <aside class="sidebar">
       <div class="sidebar-brand">
         <div class="sidebar-logo">🎓</div>
-        <span class="sidebar-brand-name" style="font-size: 12px; line-height: 1.4;">
+        <span class="sidebar-brand-name" style="font-size:12px;line-height:1.4;">
           Student Academic<br>Performance Prediction System
         </span>
       </div>
@@ -23,7 +24,6 @@
       <div class="sidebar-section-label">WORKSPACE</div>
 
       <nav class="sidebar-nav" role="tablist" aria-label="Dashboard navigation">
-
         <button type="button" class="tab-btn active" data-tab="predictor" role="tab" aria-selected="true">
           <span class="nav-icon">⌂</span>
           <span class="nav-text">Dashboard</span>
@@ -48,7 +48,6 @@
           <span class="nav-icon">▤</span>
           <span class="nav-text">Student Records</span>
         </button>
-
       </nav>
 
       <div class="sidebar-bottom">
@@ -57,12 +56,13 @@
           <strong>AI Intelligence</strong>
           <small>Academic analytics platform</small>
         </div>
-        <div class="sidebar-version">AI STUDENT INTELLIGENCE · V1.0</div>
+        <div class="sidebar-version">AI STUDENT INTELLIGENCE · V2.0</div>
       </div>
     </aside>
 
     <div class="app-main">
 
+      <!-- HEADER -->
       <header class="main-header">
         <div class="header-title">
           <div class="header-mobile-logo">🎓</div>
@@ -73,7 +73,6 @@
         </div>
 
         <div class="header-actions">
-
           <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch theme" title="Switch theme">
             <span id="theme-icon">🌙</span>
             <span id="theme-label">Dark Mode</span>
@@ -106,7 +105,7 @@
                 <span>♙</span>
                 <div>
                   <strong>My Profile</strong>
-                  <small>Edit your profile details</small>
+                  <small>View your profile information</small>
                 </div>
               </button>
 
@@ -114,7 +113,7 @@
                 <span>⚙</span>
                 <div>
                   <strong>Account Settings</strong>
-                  <small>Account preferences</small>
+                  <small>Account and security overview</small>
                 </div>
               </button>
 
@@ -122,7 +121,7 @@
                 <span>☼</span>
                 <div>
                   <strong>Appearance</strong>
-                  <small>Change dashboard theme</small>
+                  <small>Customize dashboard theme</small>
                 </div>
               </button>
 
@@ -137,8 +136,8 @@
                   </div>
                 </button>
               </form>
+            </div>
           </details>
-
         </div>
       </header>
 
@@ -197,7 +196,7 @@
                     <p class="muted">Enter student academic indicators</p>
                   </div>
                 </div>
-                <span class="step-label">12 INPUTS</span>
+                <span class="step-label">15 INPUTS</span>
               </div>
 
               <div class="form-grid">
@@ -279,14 +278,7 @@
                   </select>
                 </div>
 
-                <div class="field">
-                  <label for="internet_access">Internet Access at Home</label>
-                  <select id="internet_access" name="internet_access">
-                    {% for opt in categorical_options.internet_access %}
-                    <option value="{{ opt }}" {% if opt=='Yes' %}selected{% endif %}>{{ opt }}</option>
-                    {% endfor %}
-                  </select>
-                </div>
+
 
                 <div class="field">
                   <label for="tutoring">Tutoring / Extra Help</label>
@@ -304,6 +296,36 @@
                     <option value="{{ opt }}" {% if opt=='Public' %}selected{% endif %}>{{ opt }}</option>
                     {% endfor %}
                   </select>
+                </div>
+
+                <!-- NEW FEATURE 1 -->
+                <div class="field">
+                  <label for="class_participation">Class Participation</label>
+                  <select id="class_participation" name="class_participation">
+                    {% for opt in categorical_options.class_participation %}
+                    <option value="{{ opt }}" {% if opt=='Medium' %}selected{% endif %}>{{ opt }}</option>
+                    {% endfor %}
+                  </select>
+                </div>
+
+                <!-- NEW FEATURE 2 -->
+                <div class="field">
+                  <div class="field-top">
+                    <label for="weekly_practice_tests">Weekly Practice Tests</label>
+                    <span class="val-badge" id="val-weekly_practice_tests">4</span>
+                  </div>
+                  <input type="range" id="weekly_practice_tests" name="weekly_practice_tests" min="0" max="10" step="1"
+                    value="4">
+                </div>
+
+                <!-- NEW FEATURE 3 -->
+                <div class="field">
+                  <div class="field-top">
+                    <label for="project_completion_rate">Project Completion (%)</label>
+                    <span class="val-badge" id="val-project_completion_rate">80%</span>
+                  </div>
+                  <input type="range" id="project_completion_rate" name="project_completion_rate" min="0" max="100"
+                    step="1" value="80">
                 </div>
 
               </div>
@@ -427,7 +449,6 @@
             </div>
 
             <p id="simulator-error" class="inline-error"></p>
-
           </div>
         </section>
 
@@ -456,10 +477,12 @@
               <div class="upload-icon">↑</div>
               <div class="dropzone-title">Drop your CSV file here</div>
               <div class="dropzone-sub" id="dropzone-file">
-                Or click to browse. Required columns: attendance_rate,
-                study_hours_per_week, previous_gpa, midterm_score,
-                assignment_completion, sleep_hours, extracurricular_hours,
-                absences, parental_education, internet_access, tutoring, school_type.
+                Or click to browse. Required columns:
+                attendance_rate, study_hours_per_week, previous_gpa,
+                midterm_score, assignment_completion, sleep_hours,
+                extracurricular_hours, absences, parental_education,
+                internet_access, tutoring, school_type, class_participation,
+                weekly_practice_tests, project_completion_rate.
               </div>
             </label>
 
@@ -527,7 +550,7 @@
           <div class="page-banner">
             <span class="section-kicker">DATA EXPLORER</span>
             <h2>Student <span>Records</span></h2>
-            <p>Search and filter your available student dataset.</p>
+            <p>Search, filter and export your available student dataset.</p>
           </div>
 
           <div class="card">
@@ -536,6 +559,10 @@
                 <h2>Student Dataset Explorer</h2>
                 <p class="muted" id="dataset-count">Loading student records…</p>
               </div>
+
+              <button type="button" class="btn btn-primary" id="download-dataset-btn">
+                ↓ Download Records CSV
+              </button>
 
               <div class="filter-bar">
                 <input type="text" id="ds-search" placeholder="Search Student ID (e.g. STU1012)">
@@ -588,7 +615,9 @@
 
               <div class="profile-photo-area">
                 <div class="profile-photo" id="profile-photo-preview">👤</div>
-                <label class="btn btn-secondary profile-upload-label" for="profile-photo-input">📷 Change Photo</label>
+                <label class="btn btn-secondary profile-upload-label" for="profile-photo-input">
+                  📷 Change Photo
+                </label>
                 <input type="file" id="profile-photo-input" accept="image/png,image/jpeg,image/webp" hidden>
                 <small class="muted">JPG, PNG or WebP · Up to 2 MB</small>
               </div>
@@ -643,26 +672,194 @@
         <section id="tab-settings" class="tab-panel" role="tabpanel">
 
           <div class="page-banner">
-            <span class="section-kicker">PREFERENCES</span>
+            <span class="section-kicker">ACCOUNT MANAGEMENT</span>
             <h2>Account <span>Settings</span></h2>
-            <p>Manage dashboard preferences.</p>
+            <p>Manage your account information, security and preferences.</p>
           </div>
 
-          <div class="card">
-            <h2>Appearance</h2>
-            <p class="muted">
-              Use the theme switch in the top header to change
-              between Light Mode and Dark Mode.
-            </p>
-            <button type="button" class="btn btn-primary" id="settings-theme-btn">
-              Switch Theme
-            </button>
+          <div class="card" style="padding:28px;">
+            <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;">
+
+              <div class="profile-photo" id="settings-avatar" style="width:82px;height:82px;flex-shrink:0;">
+                👤
+              </div>
+
+              <div style="flex:1;min-width:180px;">
+                <span class="section-kicker">SIGNED IN ACCOUNT</span>
+                <h2 style="margin:6px 0;">{{ logged_in_user.name }}</h2>
+                <p class="muted">{{ logged_in_user.email }}</p>
+              </div>
+
+              <span class="badge badge-excellent">● Account Active</span>
+
+            </div>
+          </div>
+
+          <div class="section-heading" style="margin-top:28px;">
+            <div>
+              <span class="section-kicker">PERSONAL DETAILS</span>
+              <h2>Account Overview</h2>
+              <p>Your registered account information.</p>
+            </div>
+          </div>
+
+          <div class="two-col">
+
+            <div class="card">
+              <div class="section-title-row">
+                <div class="section-icon">♙</div>
+                <div>
+                  <h3>Personal Information</h3>
+                  <p class="muted">Registered account details</p>
+                </div>
+              </div>
+
+              <div style="margin-top:20px;">
+                <p class="muted">FULL NAME</p>
+                <h3>{{ logged_in_user.name }}</h3>
+              </div>
+
+              <div style="margin-top:20px;">
+                <p class="muted">EMAIL ADDRESS</p>
+                <h3 style="overflow-wrap:anywhere;">{{ logged_in_user.email }}</h3>
+              </div>
+
+              <button type="button" class="btn btn-secondary" id="settings-profile-btn" style="margin-top:22px;">
+                View My Profile →
+              </button>
+            </div>
+
+            <div class="card">
+              <div class="section-title-row">
+                <div class="section-icon">🔐</div>
+                <div>
+                  <h3>Security & Privacy</h3>
+                  <p class="muted">Account protection information</p>
+                </div>
+              </div>
+
+              <div style="margin-top:20px;">
+                <span class="badge badge-success">● Session Protected</span>
+              </div>
+
+              <p class="muted" style="margin-top:16px;">
+                Your account is protected by the application login session.
+                Your password is securely handled by the authentication system
+                and is never displayed on this page.
+              </p>
+
+              <div style="margin-top:18px;padding:15px;border-radius:12px;
+                background:var(--surface-2, rgba(120,130,160,0.08));">
+                <strong>Privacy Notice</strong>
+                <p class="muted" style="margin-top:6px;">
+                  Personal account information is shown only to the signed-in user.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="card" style="margin-top:22px;">
+            <div class="section-title-row">
+              <div class="section-icon">⚙</div>
+              <div>
+                <h3>Quick Settings</h3>
+                <p class="muted">Quick access to your dashboard preferences.</p>
+              </div>
+            </div>
+
+            <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px;">
+              <button type="button" class="btn btn-primary" id="settings-appearance-btn">
+                ☼ Appearance Settings
+              </button>
+
+              <button type="button" class="btn btn-secondary" id="settings-profile-shortcut">
+                ♙ My Profile
+              </button>
+            </div>
           </div>
 
         </section>
 
+        <!-- APPEARANCE SETTINGS -->
+        <section id="tab-appearance" class="tab-panel" role="tabpanel">
+
+          <div class="page-banner">
+            <span class="section-kicker">PERSONALIZATION CENTER</span>
+            <h2>Appearance <span>Settings</span></h2>
+            <p>Personalize your dashboard experience and visual preferences.</p>
+          </div>
+
+          <div class="card" style="padding:28px;">
+            <div class="section-title-row">
+              <div class="section-icon">☼</div>
+              <div>
+                <h2>Dashboard Theme</h2>
+                <p class="muted">
+                  Select the visual theme that you prefer.
+                </p>
+              </div>
+            </div>
+
+            <div class="two-col" style="margin-top:24px;">
+
+              <div style="border:1px solid var(--border-color, rgba(128,140,170,0.2));
+                border-radius:16px;padding:20px;">
+                <div style="height:105px;border-radius:12px;background:#10182e;
+                  display:flex;align-items:center;justify-content:center;
+                  color:#fff;font-size:25px;font-weight:800;">
+                  DARK
+                </div>
+                <h3 style="margin-top:16px;">Dark Mode</h3>
+                <p class="muted">A dark interface for comfortable viewing.</p>
+                <button type="button" class="btn btn-primary" id="choose-dark-theme" style="margin-top:12px;">
+                  Use Dark Mode
+                </button>
+              </div>
+
+              <div style="border:1px solid var(--border-color, rgba(128,140,170,0.2));
+                border-radius:16px;padding:20px;">
+                <div style="height:105px;border-radius:12px;background:#eef2ff;
+                  display:flex;align-items:center;justify-content:center;
+                  color:#26324c;font-size:25px;font-weight:800;">
+                  LIGHT
+                </div>
+                <h3 style="margin-top:16px;">Light Mode</h3>
+                <p class="muted">A bright and clean dashboard appearance.</p>
+                <button type="button" class="btn btn-secondary" id="choose-light-theme" style="margin-top:12px;">
+                  Use Light Mode
+                </button>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="card" style="margin-top:22px;">
+            <div class="section-title-row">
+              <div class="section-icon">✧</div>
+              <div>
+                <h3>Appearance Preview</h3>
+                <p class="muted">Your selected theme applies across the dashboard.</p>
+              </div>
+            </div>
+
+            <div style="display:flex;align-items:center;justify-content:space-between;
+              gap:15px;flex-wrap:wrap;margin-top:20px;">
+              <div>
+                <strong>Current Theme</strong>
+                <p class="muted" id="current-theme-name">Dark Mode</p>
+              </div>
+
+              <button type="button" class="btn btn-primary" id="appearance-theme-btn">
+                Toggle Theme
+              </button>
+            </div>
+          </div>
+
+        </section>
       </main>
 
+      <!-- FOOTER -->
       <footer class="footer">
         <strong>AI Student Intelligence</strong> · Python · Flask · Scikit-learn
         <br>
@@ -675,6 +872,79 @@
   </div>
 
   <script src="{{ url_for('static', filename='app.js') }}"></script>
+
+  <!-- SETTINGS PAGE NAVIGATION AND THEME CONTROLS -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+
+      const profileBtn = document.getElementById("settings-profile-btn");
+      const profileShortcut = document.getElementById("settings-profile-shortcut");
+      const appearanceBtn = document.getElementById("settings-appearance-btn");
+
+      function goToSection(section) {
+        document.getElementById("account-menu")?.removeAttribute("open");
+
+        if (typeof openDashboardSection === "function") {
+          openDashboardSection(section);
+        } else {
+          document.querySelectorAll(".tab-panel").forEach(panel => {
+            panel.classList.toggle("active", panel.id === `tab-${section}`);
+          });
+        }
+      }
+
+      profileBtn?.addEventListener("click", () => goToSection("profile"));
+      profileShortcut?.addEventListener("click", () => goToSection("profile"));
+      appearanceBtn?.addEventListener("click", () => goToSection("appearance"));
+
+      function setTheme(theme) {
+        if (typeof applyTheme === "function") {
+          applyTheme(theme);
+        } else {
+          document.documentElement.dataset.theme = theme;
+        }
+
+        try {
+          localStorage.setItem("student-dashboard-theme", theme);
+        } catch (error) {
+          console.warn("Could not save theme preference.");
+        }
+
+        const themeName = document.getElementById("current-theme-name");
+        if (themeName) {
+          themeName.textContent = theme === "dark" ? "Dark Mode" : "Light Mode";
+        }
+      }
+
+      document.getElementById("choose-dark-theme")?.addEventListener("click", () => {
+        setTheme("dark");
+      });
+
+      document.getElementById("choose-light-theme")?.addEventListener("click", () => {
+        setTheme("light");
+      });
+
+      // Theme toggle listener is handled in app.js.
+
+      const settingsAvatar = document.getElementById("settings-avatar");
+      const profilePreview = document.getElementById("profile-photo-preview");
+
+      if (settingsAvatar && profilePreview) {
+        if (profilePreview.querySelector("img")) {
+          settingsAvatar.innerHTML = profilePreview.innerHTML;
+        } else {
+          settingsAvatar.textContent = profilePreview.textContent;
+        }
+      }
+
+      const currentTheme = document.documentElement.dataset.theme || "dark";
+      const themeName = document.getElementById("current-theme-name");
+
+      if (themeName) {
+        themeName.textContent = currentTheme === "dark" ? "Dark Mode" : "Light Mode";
+      }
+    });
+  </script>
 
 </body>
 
