@@ -1636,3 +1636,56 @@ tbody tr:last-child td {
     border-radius: 20px;
     background: #29334e;
 }
+
+/* ===== PREMIUM BAND PROBABILITY DESIGN ===== */
+
+#prob-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 26px;
+}
+
+#prob-bars .prob-item {
+    display: grid;
+    grid-template-columns: 85px minmax(0, 1fr) 55px;
+    align-items: center;
+    gap: 13px;
+    width: 100%;
+}
+
+#prob-bars .prob-item>span:first-child {
+    color: var(--text-primary, #f1f5ff);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+#prob-bars .prob-track {
+    width: 100%;
+    height: 11px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: rgba(148, 163, 184, 0.16);
+}
+
+#prob-bars .prob-fill {
+    height: 100%;
+    border-radius: 20px;
+    transition: width 0.8s ease;
+    box-shadow: 0 0 12px currentColor;
+}
+
+#prob-bars .prob-pct {
+    text-align: right;
+    font-size: 14px;
+    font-weight: 700;
+    color: #ffffff;
+    font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 480px) {
+    #prob-bars .prob-item {
+        grid-template-columns: 72px minmax(0, 1fr) 48px;
+        gap: 9px;
+    }
+}
