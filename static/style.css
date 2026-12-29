@@ -1689,3 +1689,13 @@ tbody tr:last-child td {
         gap: 9px;
     }
 }
+
+/* ===== FIX: SHOW ONLY THE SELECTED PAGE ===== */
+
+main.main-content .tab-panel {
+    display: none !important;
+}
+
+main.main-content .tab-panel.active {
+    display: block !important;
+}
