@@ -4,232 +4,834 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sign In | Student Academic Performance</title>
+
+    <title>AI Intelligence | Student Performance</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <style>
         * {
-            box-sizing: border-box;
             margin: 0;
             padding: 0;
-            font-family: Arial, sans-serif;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        :root {
+            --cyan: #42e8ff;
+            --blue: #4776ff;
+            --purple: #9865ff;
+            --white: #ffffff;
         }
 
         body {
             min-height: 100vh;
+            overflow-x: hidden;
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 20px;
-            background: linear-gradient(135deg, #101b3f, #3157a4);
+            padding: 35px 20px;
+            color: white;
+            background: #050b1c;
+            position: relative;
         }
+
+        /* Animated background */
+
+        .background {
+            position: fixed;
+            inset: 0;
+            overflow: hidden;
+            z-index: -3;
+            background:
+                radial-gradient(ellipse at 15% 20%, #142c65 0%, transparent 45%),
+                radial-gradient(ellipse at 85% 75%, #24144d 0%, transparent 45%),
+                #050b1c;
+        }
+
+        .grid {
+            position: fixed;
+            inset: 0;
+            z-index: -2;
+            background-image:
+                linear-gradient(rgba(66, 232, 255, .045) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(66, 232, 255, .045) 1px, transparent 1px);
+            background-size: 48px 48px;
+            mask-image: linear-gradient(to bottom, black, transparent 90%);
+        }
+
+        #network {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .orb {
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(2px);
+            pointer-events: none;
+            z-index: -1;
+            animation: float 9s ease-in-out infinite;
+        }
+
+        .orb-one {
+            width: 280px;
+            height: 280px;
+            background: rgba(40, 112, 255, .18);
+            top: 5%;
+            left: 5%;
+            box-shadow: 0 0 100px rgba(40, 112, 255, .15);
+        }
+
+        .orb-two {
+            width: 240px;
+            height: 240px;
+            background: rgba(148, 76, 255, .15);
+            bottom: 5%;
+            right: 7%;
+            animation-delay: -4s;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translate(0, 0);
+            }
+
+            50% {
+                transform: translate(35px, -30px);
+            }
+        }
+
+        /* Main layout */
+
+        .main-container {
+            width: 100%;
+            max-width: 1120px;
+            display: grid;
+            grid-template-columns: 1fr 430px;
+            align-items: center;
+            gap: 75px;
+            animation: pageEnter 1s ease both;
+        }
+
+        @keyframes pageEnter {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Left information panel */
+
+        .hero {
+            padding: 20px 0;
+        }
+
+        .system-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            padding: 9px 15px;
+            border: 1px solid rgba(66, 232, 255, .3);
+            background: rgba(66, 232, 255, .07);
+            border-radius: 30px;
+            color: var(--cyan);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            margin-bottom: 28px;
+        }
+
+        .live-dot {
+            width: 7px;
+            height: 7px;
+            background: #45ffb0;
+            border-radius: 50%;
+            box-shadow: 0 0 12px #45ffb0;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            50% {
+                opacity: .35;
+                transform: scale(.7);
+            }
+        }
+
+        .hero h1 {
+            font-size: clamp(34px, 4.5vw, 57px);
+            line-height: 1.13;
+            font-weight: 800;
+            letter-spacing: -2px;
+            margin-bottom: 22px;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #42e8ff, #7592ff, #c18aff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero-description {
+            max-width: 480px;
+            color: #aab8d5;
+            line-height: 1.8;
+            font-size: 14px;
+            margin-bottom: 35px;
+        }
+
+        .feature-list {
+            display: grid;
+            gap: 17px;
+        }
+
+        .feature {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            color: #dce8ff;
+            font-size: 13px;
+            animation: featureEnter .8s ease both;
+        }
+
+        .feature:nth-child(2) {
+            animation-delay: .15s;
+        }
+
+        .feature:nth-child(3) {
+            animation-delay: .3s;
+        }
+
+        @keyframes featureEnter {
+            from {
+                opacity: 0;
+                transform: translateX(-15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .feature-icon {
+            width: 34px;
+            height: 34px;
+            display: grid;
+            place-items: center;
+            border: 1px solid rgba(66, 232, 255, .25);
+            border-radius: 10px;
+            background: rgba(66, 232, 255, .08);
+            color: var(--cyan);
+            font-size: 16px;
+        }
+
+        /* Animated AI visualization */
+
+        .ai-visual {
+            width: 260px;
+            height: 110px;
+            margin-top: 38px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            opacity: .85;
+        }
+
+        .visual-bar {
+            flex: 1;
+            height: var(--h);
+            border-radius: 5px 5px 0 0;
+            background: linear-gradient(to top, #4776ff, #42e8ff);
+            box-shadow: 0 0 18px rgba(66, 232, 255, .3);
+            transform-origin: bottom;
+            animation: barPulse 1.7s ease-in-out infinite alternate;
+            animation-delay: var(--delay);
+        }
+
+        @keyframes barPulse {
+            to {
+                transform: scaleY(.55);
+                opacity: .5;
+            }
+        }
+
+        /* Login card */
 
         .auth-card {
             width: 100%;
-            max-width: 420px;
-            padding: 35px;
-            border-radius: 18px;
-            background: white;
-            box-shadow: 0 15px 45px rgba(0, 0, 0, .2);
+            padding: 36px;
+            position: relative;
+            border-radius: 22px;
+            background: rgba(13, 24, 52, .82);
+            border: 1px solid rgba(111, 172, 255, .28);
+            backdrop-filter: blur(22px);
+            -webkit-backdrop-filter: blur(22px);
+            box-shadow:
+                0 25px 80px rgba(0, 0, 0, .4),
+                0 0 45px rgba(59, 112, 255, .12),
+                inset 0 1px 0 rgba(255, 255, 255, .08);
+            animation: cardFloat 6s ease-in-out infinite;
+        }
+
+        @keyframes cardFloat {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-7px);
+            }
+        }
+
+        .auth-card::before {
+            content: "";
+            position: absolute;
+            inset: -1px;
+            border-radius: 22px;
+            padding: 1px;
+            background: linear-gradient(135deg,
+                    rgba(66, 232, 255, .65),
+                    transparent 35%,
+                    transparent 65%,
+                    rgba(152, 101, 255, .55));
+            -webkit-mask:
+                linear-gradient(#fff 0 0) content-box,
+                linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
         }
 
         .brand {
             text-align: center;
-            margin-bottom: 25px;
+            margin-bottom: 27px;
         }
 
-        .brand h1 {
-            color: #23458c;
-            font-size: 23px;
+        .brand-logo {
+            width: 54px;
+            height: 54px;
+            margin: 0 auto 17px;
+            display: grid;
+            place-items: center;
+            border-radius: 16px;
+            color: #06152b;
+            font-size: 25px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #42e8ff, #8293ff);
+            box-shadow: 0 0 30px rgba(66, 232, 255, .3);
+            animation: logoGlow 3s ease-in-out infinite;
+        }
+
+        @keyframes logoGlow {
+            50% {
+                box-shadow: 0 0 40px rgba(66, 232, 255, .6);
+            }
+        }
+
+        .brand h2 {
+            font-size: 21px;
+            line-height: 1.4;
+            font-weight: 800;
+            color: white;
             margin-bottom: 8px;
         }
 
         .brand p {
-            color: #777;
-            font-size: 13px;
+            color: #94a9cb;
+            font-size: 11px;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
         }
+
+        /* Tabs */
 
         .tabs {
             display: flex;
-            gap: 10px;
-            margin-bottom: 22px;
+            gap: 7px;
+            padding: 5px;
+            border-radius: 11px;
+            background: rgba(2, 9, 25, .55);
+            margin-bottom: 23px;
         }
 
         .tabs button {
             flex: 1;
-            padding: 11px;
+            padding: 12px;
             border: 0;
             border-radius: 8px;
+            background: transparent;
+            color: #8fa4c8;
+            font-size: 13px;
+            font-weight: 700;
             cursor: pointer;
-            background: #edf1f8;
-            color: #333;
-            font-weight: bold;
+            transition: .3s ease;
         }
 
-        .tabs button.active {
-            background: #3157a4;
+        .tabs button:hover {
             color: white;
         }
 
+        .tabs button.active {
+            color: #07152a;
+            background: linear-gradient(100deg, #42e8ff, #809aff);
+            box-shadow: 0 4px 18px rgba(66, 232, 255, .2);
+        }
+
+        /* Forms */
+
         .auth-form {
             display: none;
+            animation: formEnter .4s ease;
         }
 
         .auth-form.active {
             display: block;
         }
 
+        @keyframes formEnter {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
         label {
             display: block;
-            margin: 14px 0 7px;
-            font-size: 13px;
-            font-weight: bold;
-            color: #333;
+            margin: 15px 0 8px;
+            color: #cbd8ef;
+            font-size: 12px;
+            font-weight: 600;
         }
 
-        input {
+        .input-wrap {
+            position: relative;
+        }
+
+        .input-wrap input {
             width: 100%;
-            padding: 12px;
-            border: 1px solid #d5dbea;
-            border-radius: 8px;
+            height: 47px;
+            padding: 0 14px;
             outline: none;
+            border: 1px solid rgba(145, 171, 215, .22);
+            border-radius: 9px;
+            background: rgba(3, 11, 29, .6);
+            color: white;
+            font-size: 13px;
+            transition: .3s ease;
         }
 
-        input:focus {
-            border-color: #3157a4;
+        .input-wrap input::placeholder {
+            color: #647a9e;
+        }
+
+        .input-wrap input:focus {
+            border-color: var(--cyan);
+            box-shadow: 0 0 0 3px rgba(66, 232, 255, .1);
+            background: rgba(10, 26, 55, .8);
         }
 
         .primary-btn {
             width: 100%;
-            margin-top: 20px;
-            padding: 13px;
+            height: 48px;
+            margin-top: 23px;
             border: 0;
-            border-radius: 8px;
-            background: #3157a4;
-            color: white;
-            font-size: 15px;
-            font-weight: bold;
+            border-radius: 9px;
+            color: #06152b;
+            font-size: 14px;
+            font-weight: 800;
+            letter-spacing: .4px;
+            background: linear-gradient(100deg, #42e8ff, #8295ff);
             cursor: pointer;
+            transition: .3s ease;
+            box-shadow: 0 8px 25px rgba(66, 140, 255, .2);
         }
 
-        .google-btn {
-            display: block;
-            width: 100%;
-            margin-top: 14px;
-            padding: 12px;
-            border: 1px solid #d5dbea;
-            border-radius: 8px;
-            background: white;
-            color: #333;
-            text-align: center;
-            text-decoration: none;
-            font-weight: bold;
+        .primary-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(66, 232, 255, .3);
+            filter: brightness(1.08);
+        }
+
+        .primary-btn:active {
+            transform: scale(.98);
         }
 
         .links {
             margin-top: 17px;
             text-align: center;
-            font-size: 13px;
+            font-size: 12px;
         }
 
         .links a {
-            color: #3157a4;
+            color: var(--cyan);
             text-decoration: none;
+            transition: .2s;
         }
 
-        .message {
-            margin-bottom: 12px;
-            color: #b42318;
-            font-size: 13px;
-            text-align: center;
+        .links a:hover {
+            color: white;
+            text-decoration: underline;
         }
 
         .divider {
-            margin-top: 18px;
-            color: #888;
-            text-align: center;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 20px 0;
+            color: #8293b2;
+            font-size: 11px;
+        }
+
+        .divider::before,
+        .divider::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background: rgba(145, 171, 215, .2);
+        }
+
+        .google-btn {
+            width: 100%;
+            min-height: 46px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            border: 1px solid rgba(145, 171, 215, .25);
+            border-radius: 9px;
+            background: rgba(255, 255, 255, .05);
+            color: white;
+            text-decoration: none;
             font-size: 13px;
+            font-weight: 600;
+            transition: .3s ease;
+        }
+
+        .google-btn:hover {
+            background: rgba(66, 232, 255, .1);
+            border-color: var(--cyan);
+            transform: translateY(-2px);
+        }
+
+        .google-icon {
+            font-size: 17px;
+            font-weight: 800;
+            color: #42e8ff;
+        }
+
+        .message {
+            padding: 11px;
+            margin-bottom: 15px;
+            border: 1px solid rgba(255, 100, 100, .25);
+            border-radius: 8px;
+            background: rgba(255, 70, 70, .08);
+            color: #ff9999;
+            font-size: 12px;
+            text-align: center;
+        }
+
+        .footer-note {
+            margin-top: 23px;
+            text-align: center;
+            color: #7185a8;
+            font-size: 10px;
+            letter-spacing: .4px;
+        }
+
+        /* Responsive */
+
+        @media (max-width: 850px) {
+            .main-container {
+                max-width: 450px;
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .hero {
+                text-align: center;
+                padding: 5px 0;
+            }
+
+            .hero-description {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .feature-list {
+                display: none;
+            }
+
+            .ai-visual {
+                display: none;
+            }
+
+            .system-tag {
+                margin-bottom: 15px;
+            }
+
+            .hero h1 {
+                font-size: 31px;
+                letter-spacing: -1px;
+            }
+
+            .hero-description {
+                font-size: 12px;
+                margin-bottom: 0;
+            }
+
+            .auth-card {
+                padding: 29px 24px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            body {
+                padding: 20px 13px;
+            }
+
+            .auth-card {
+                padding: 25px 19px;
+            }
+
+            .brand h2 {
+                font-size: 19px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                scroll-behavior: auto !important;
+            }
         }
     </style>
 </head>
 
 <body>
-    <div class="auth-card">
 
-        <div class="brand">
-            <h1>Student Academic<br>Performance Prediction</h1>
-            <p>AI Student Intelligence Dashboard</p>
-        </div>
+    <div class="background"></div>
+    <div class="grid"></div>
+    <canvas id="network"></canvas>
 
-        <div class="tabs">
-            <button type="button" class="active" id="login-tab" onclick="showForm('login')">Login</button>
+    <div class="orb orb-one"></div>
+    <div class="orb orb-two"></div>
 
-            <button type="button" id="register-tab" onclick="showForm('register')">Register</button>
-        </div>
+    <main class="main-container">
 
-        {% with messages = get_flashed_messages() %}
-        {% if messages %}
-        {% for message in messages %}
-        <p class="message">{{ message }}</p>
-        {% endfor %}
-        {% endif %}
-        {% endwith %}
+        <!-- LEFT AI INTRODUCTION -->
 
-        <!-- LOGIN FORM -->
-        <form class="auth-form active" id="login-form" method="POST" action="{{ url_for('auth.login') }}">
+        <section class="hero">
 
-            <label>Email Address</label>
-            <input type="email" name="email" placeholder="Enter your email" required>
-
-            <label>Password</label>
-            <input type="password" name="password" placeholder="Enter your password" required>
-
-            <button class="primary-btn" type="submit">
-                Login
-            </button>
-
-            <div class="links">
-                <a href="{{ url_for('auth.forgot_password') }}">
-                    Forgot Password?
-                </a>
+            <div class="system-tag">
+                <span class="live-dot"></span>
+                AI POWERED SYSTEM
             </div>
 
-            <div class="divider">OR</div>
+            <h1>
+                Understand<br>
+                Student <span class="gradient-text">Performance.</span>
+            </h1>
 
-            <a class="google-btn" href="{{ url_for('auth.google_login') }}">
-                Continue with Google
-            </a>
-        </form>
+            <p class="hero-description">
+                An intelligent academic prediction platform
+                designed to analyze student performance,
+                identify learning patterns and provide
+                meaningful academic insights.
+            </p>
 
-        <!-- REGISTER FORM -->
-        <form class="auth-form" id="register-form" method="POST" action="{{ url_for('auth.register') }}">
+            <div class="feature-list">
 
-            <label>Full Name</label>
-            <input type="text" name="name" placeholder="Enter your name" required>
+                <div class="feature">
+                    <div class="feature-icon">✦</div>
+                    <span>Machine Learning Based Predictions</span>
+                </div>
 
-            <label>Email Address</label>
-            <input type="email" name="email" placeholder="Enter your email" required>
+                <div class="feature">
+                    <div class="feature-icon">⌁</div>
+                    <span>Smart Academic Performance Analysis</span>
+                </div>
 
-            <label>Password</label>
-            <input type="password" name="password" placeholder="Create a password" minlength="8" required>
+                <div class="feature">
+                    <div class="feature-icon">◈</div>
+                    <span>Personalized Learning Recommendations</span>
+                </div>
 
-            <label>Confirm Password</label>
-            <input type="password" name="confirm_password" placeholder="Confirm your password" minlength="8" required>
+            </div>
 
-            <button class="primary-btn" type="submit">
-                Create Account
-            </button>
+            <div class="ai-visual">
+                <div class="visual-bar" style="--h:35%;--delay:0s"></div>
+                <div class="visual-bar" style="--h:55%;--delay:.2s"></div>
+                <div class="visual-bar" style="--h:78%;--delay:.4s"></div>
+                <div class="visual-bar" style="--h:48%;--delay:.6s"></div>
+                <div class="visual-bar" style="--h:90%;--delay:.8s"></div>
+                <div class="visual-bar" style="--h:65%;--delay:1s"></div>
+                <div class="visual-bar" style="--h:100%;--delay:1.2s"></div>
+                <div class="visual-bar" style="--h:58%;--delay:1.4s"></div>
+            </div>
 
-            <div class="divider">OR</div>
+        </section>
 
-            <a class="google-btn" href="{{ url_for('auth.google_login') }}">
-                Register with Google
-            </a>
-        </form>
+        <!-- AUTHENTICATION CARD -->
 
-    </div>
+        <section class="auth-card">
+
+            <div class="brand">
+
+                <div class="brand-logo">AI</div>
+
+                <h2>
+                    Student Academic<br>
+                    Performance Prediction
+                </h2>
+
+                <p>Student Intelligence Dashboard</p>
+
+            </div>
+
+            <div class="tabs">
+
+                <button type="button" class="active" id="login-tab" onclick="showForm('login')">
+                    Login
+                </button>
+
+                <button type="button" id="register-tab" onclick="showForm('register')">
+                    Register
+                </button>
+
+            </div>
+
+            {% with messages = get_flashed_messages() %}
+            {% if messages %}
+            {% for message in messages %}
+            <p class="message">{{ message }}</p>
+            {% endfor %}
+            {% endif %}
+            {% endwith %}
+
+            <!-- LOGIN FORM -->
+
+            <form class="auth-form active" id="login-form" method="POST" action="{{ url_for('auth.login') }}">
+
+                <label>Email Address</label>
+
+                <div class="input-wrap">
+                    <input type="email" name="email" placeholder="Enter your email" autocomplete="email" required>
+                </div>
+
+                <label>Password</label>
+
+                <div class="input-wrap">
+                    <input type="password" name="password" placeholder="Enter your password"
+                        autocomplete="current-password" required>
+                </div>
+
+                <button class="primary-btn" type="submit">
+                    LOGIN TO DASHBOARD →
+                </button>
+
+                <div class="links">
+                    <a href="{{ url_for('auth.forgot_password') }}">
+                        Forgot Password?
+                    </a>
+                </div>
+
+                <div class="divider">OR CONTINUE WITH</div>
+
+                <a class="google-btn" href="{{ url_for('auth.google_login') }}">
+
+                    <span class="google-icon">G</span>
+                    Continue with Google
+
+                </a>
+
+            </form>
+
+            <!-- REGISTER FORM -->
+
+            <form class="auth-form" id="register-form" method="POST" action="{{ url_for('auth.register') }}">
+
+                <label>Full Name</label>
+
+                <div class="input-wrap">
+                    <input type="text" name="name" placeholder="Enter your full name" autocomplete="name" required>
+                </div>
+
+                <label>Email Address</label>
+
+                <div class="input-wrap">
+                    <input type="email" name="email" placeholder="Enter your email" autocomplete="email" required>
+                </div>
+
+                <label>Password</label>
+
+                <div class="input-wrap">
+                    <input type="password" name="password" placeholder="Create a password" minlength="8"
+                        autocomplete="new-password" required>
+                </div>
+
+                <label>Confirm Password</label>
+
+                <div class="input-wrap">
+                    <input type="password" name="confirm_password" placeholder="Confirm your password" minlength="8"
+                        autocomplete="new-password" required>
+                </div>
+
+                <button class="primary-btn" type="submit">
+                    CREATE ACCOUNT →
+                </button>
+
+                <div class="divider">OR CONTINUE WITH</div>
+
+                <a class="google-btn" href="{{ url_for('auth.google_login') }}">
+
+                    <span class="google-icon">G</span>
+                    Register with Google
+
+                </a>
+
+            </form>
+
+            <div class="footer-note">
+                AI STUDENT INTELLIGENCE SYSTEM
+            </div>
+
+        </section>
+
+    </main>
 
     <script>
+
+        /* Login / Register switching */
+
         function showForm(type) {
+
             document.querySelectorAll(".auth-form")
                 .forEach(form => form.classList.remove("active"));
 
@@ -242,7 +844,105 @@
             document.getElementById(type + "-tab")
                 .classList.add("active");
         }
+
+
+        /* Animated neural network background */
+
+        const canvas = document.getElementById("network");
+        const ctx = canvas.getContext("2d");
+
+        let particles = [];
+        let width = 0;
+        let height = 0;
+
+        function resizeCanvas() {
+
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+            width = window.innerWidth;
+            height = window.innerHeight;
+
+            canvas.width = width * dpr;
+            canvas.height = height * dpr;
+
+            canvas.style.width = width + "px";
+            canvas.style.height = height + "px";
+
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+            particles = [];
+
+            const count = Math.min(
+                Math.floor((width * height) / 14000),
+                85
+            );
+
+            for (let i = 0; i < count; i++) {
+
+                particles.push({
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    vx: (Math.random() - .5) * .35,
+                    vy: (Math.random() - .5) * .35,
+                    radius: Math.random() * 1.8 + .7
+                });
+
+            }
+        }
+
+        function animateNetwork() {
+
+            ctx.clearRect(0, 0, width, height);
+
+            for (let i = 0; i < particles.length; i++) {
+
+                const p = particles[i];
+
+                p.x += p.vx;
+                p.y += p.vy;
+
+                if (p.x < 0 || p.x > width) p.vx *= -1;
+                if (p.y < 0 || p.y > height) p.vy *= -1;
+
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+                ctx.fillStyle = "rgba(66,232,255,.75)";
+                ctx.fill();
+
+                for (let j = i + 1; j < particles.length; j++) {
+
+                    const q = particles[j];
+
+                    const dx = p.x - q.x;
+                    const dy = p.y - q.y;
+
+                    const distance = Math.sqrt(dx * dx + dy * dy);
+
+                    if (distance < 125) {
+
+                        ctx.beginPath();
+                        ctx.moveTo(p.x, p.y);
+                        ctx.lineTo(q.x, q.y);
+
+                        ctx.strokeStyle =
+                            `rgba(66,180,255,${(1 - distance / 125) * .18})`;
+
+                        ctx.lineWidth = .7;
+                        ctx.stroke();
+                    }
+                }
+            }
+
+            requestAnimationFrame(animateNetwork);
+        }
+
+        resizeCanvas();
+        animateNetwork();
+
+        window.addEventListener("resize", resizeCanvas);
+
     </script>
+
 </body>
 
 </html>

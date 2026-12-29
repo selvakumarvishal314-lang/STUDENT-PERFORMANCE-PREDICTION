@@ -277,8 +277,8 @@
                     {% endfor %}
                   </select>
                 </div>
-
-
+                <!-- Hidden field: kept for backend prediction only -->
+                <input type="hidden" id="internet_access" name="internet_access" value="Yes">
 
                 <div class="field">
                   <label for="tutoring">Tutoring / Extra Help</label>
@@ -397,6 +397,7 @@
             </div>
           </div>
         </section>
+
         <!-- WHAT-IF SIMULATOR -->
         <section id="tab-simulator" class="tab-panel" role="tabpanel">
 

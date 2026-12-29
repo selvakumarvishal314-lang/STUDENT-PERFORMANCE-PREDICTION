@@ -1,3 +1,4 @@
+
 # Python
 __pycache__/
 *.py[cod]
@@ -7,6 +8,17 @@ __pycache__/
 .venv/
 venv/
 env/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Database and private files
+instance/
+*.db
+*.sqlite
+*.sqlite3
 
 # Testing / tooling
 .pytest_cache/
